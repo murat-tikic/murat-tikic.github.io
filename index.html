@@ -1,16 +1,24 @@
 <!DOCTYPE html>
 <html lang="de">
 <meta charset="utf-8">
+<script>
+/* Effekte: Standard folgt der Systemeinstellung, der Schalter oben (oder ?effekte / ?ruhig) übersteuert sie */
+(function(){var q=location.search,w=null;try{w=localStorage.getItem('mt_fx');}catch(e){}
+if(/[?&]effekte\b/.test(q))w='an';if(/[?&]ruhig\b/.test(q))w='aus';
+try{if(/[?&](effekte|ruhig)\b/.test(q))localStorage.setItem('mt_fx',w);}catch(e){}
+window.MT_RUHIG=w==='aus'||(w!=='an'&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+if(!window.MT_RUHIG)document.documentElement.classList.add('fx-an');})();
+</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Murat Tikic — Enterprise Sales: Hunter, Farmer, Tool-Builder</title>
-<meta name="description" content="B2B-Vertrieb in Wien: Neugeschäft und Bestandsausbau in einer Hand — 7+ Jahre, zwölf Branchen, Kunden wie Hitachi Rail, Fresenius, Hilti und L'Oréal. Und die Vertriebssoftware dazu baue ich selbst.">
+<title>Murat Tikic — Senior Key Account Manager · IT- &amp; AI-Lösungsvertrieb · DACH</title>
+<meta name="description" content="IT- und AI-Lösungsvertrieb in Wien: Neukundengewinnung und Bestandsausbau, AI-Automatisierung und Sicherheitslösungen — mit technischer Tiefe und selbst gebauten Werkzeugen.">
 <meta name="google-site-verification" content="A-XYwDyqSL-FymBUs9aH6AK4hnuq8T7VHFWNPDXQQCo" />
 <link rel="canonical" href="https://murat-tikic.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230EA394'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23fff'%3EMT%3C/text%3E%3C/svg%3E">
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Murat Tikic — Enterprise Sales: Hunter, Farmer, Tool-Builder">
-<meta property="og:description" content="Neugeschäft und Bestandsausbau in einer Hand — 7+ Jahre B2B-Vertrieb, zwölf Branchen. Und die Vertriebssoftware dazu baue ich selbst.">
+<meta property="og:title" content="Murat Tikic — Senior Key Account Manager · IT- &amp; AI-Lösungsvertrieb · DACH">
+<meta property="og:description" content="Vertrieb mit technischer Tiefe: AI-Automatisierung und Sicherheitslösungen. Hunter und Farmer, mit eigener Werkzeugkiste.">
 <meta property="og:url" content="https://murat-tikic.github.io/">
 <meta property="og:locale" content="de_AT">
 <meta property="og:locale:alternate" content="en_US">
@@ -20,10 +28,10 @@
 <meta property="og:image:alt" content="Murat Tikic — Hunter und Farmer im B2B-Vertrieb, mit eigener Werkzeugkiste">
 <meta name="twitter:image" content="https://murat-tikic.github.io/assets/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Murat Tikic — Enterprise Sales: Hunter, Farmer, Tool-Builder">
-<meta name="twitter:description" content="Neugeschäft und Bestandsausbau in einer Hand — 7+ Jahre B2B-Vertrieb, zwölf Branchen. Und die Vertriebssoftware dazu baue ich selbst.">
+<meta name="twitter:title" content="Murat Tikic — Senior Key Account Manager · IT- &amp; AI-Lösungsvertrieb · DACH">
+<meta name="twitter:description" content="Vertrieb mit technischer Tiefe: AI-Automatisierung und Sicherheitslösungen. Hunter und Farmer, mit eigener Werkzeugkiste.">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Murat Tikic","jobTitle":"Senior Key Account Manager / Enterprise Account Executive","url":"https://murat-tikic.github.io/","sameAs":["https://linkedin.com/in/murat-tikic"],"knowsLanguage":[{"@type":"Language","name":"German"},{"@type":"Language","name":"English"},{"@type":"Language","name":"Turkish"}],"knowsAbout":["Enterprise B2B Sales","New Business Development","Key Account Management","Solution Selling","Framework Agreements","Sales Automation","EU AI Act","GDPR"],"address":{"@type":"PostalAddress","addressLocality":"Wien","addressCountry":"AT"}}
+{"@context":"https://schema.org","@type":"Person","name":"Murat Tikic","jobTitle":"Senior Key Account Manager","worksFor":{"@type":"Organization","name":"IVM Technical Consultants"},"url":"https://murat-tikic.github.io/","sameAs":["https://linkedin.com/in/murat-tikic"],"knowsLanguage":[{"@type":"Language","name":"German"},{"@type":"Language","name":"English"},{"@type":"Language","name":"Turkish"}],"knowsAbout":["IT Solution Sales","AI Automation","Security Solutions","Enterprise B2B Sales","New Business Development","Key Account Management","Solution Selling","Framework Agreements","Sales Automation","EU AI Act","GDPR"],"address":{"@type":"PostalAddress","addressLocality":"Wien","addressCountry":"AT"}}
 </script>
 <style>
   :root{
@@ -364,8 +372,8 @@
 
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
-    .aurora span,.grad,.portrait,.portrait .ring,.modal-card{animation:none!important}
-    .reveal,.node{opacity:1!important;transform:none!important;transition:none!important}
+    html:not(.fx-an) .aurora span,html:not(.fx-an) .grad,html:not(.fx-an) .portrait,html:not(.fx-an) .portrait .ring,html:not(.fx-an) .modal-card{animation:none!important}
+    html:not(.fx-an) .reveal,html:not(.fx-an) .node{opacity:1!important;transform:none!important;transition:none!important}
   }
   @media (max-width:900px){
     .hero-grid{grid-template-columns:1fr;gap:40px}
@@ -384,7 +392,7 @@
   @media (max-width:520px){.stats{grid-template-columns:1fr}.arc{grid-template-columns:1fr}}
 </style>
 
-<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><defs><symbol id="i-train-front" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3.1V7a4 4 0 0 0 8 0V3.1" /> <path d="m9 15-1-1" /> <path d="m15 15 1-1" /> <path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z" /> <path d="m8 19-2 3" /> <path d="m16 19 2 3" /></symbol><symbol id="i-shield-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></symbol><symbol id="i-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /></symbol><symbol id="i-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" /> <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" /> <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" /> <path d="M4 22h16" /> <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" /> <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></symbol><symbol id="i-car-front" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8" /> <path d="M7 14h.01" /> <path d="M17 14h.01" /> <rect width="18" height="8" x="3" y="10" rx="2" /> <path d="M5 18v2" /> <path d="M19 18v2" /></symbol><symbol id="i-heart-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /> <path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27" /></symbol><symbol id="i-candy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 7v10.9" /> <path d="M14 6.1V17" /> <path d="M16 7V3a1 1 0 0 1 1.707-.707 2.5 2.5 0 0 0 2.152.717 1 1 0 0 1 1.131 1.131 2.5 2.5 0 0 0 .717 2.152A1 1 0 0 1 21 8h-4" /> <path d="M16.536 7.465a5 5 0 0 0-7.072 0l-2 2a5 5 0 0 0 0 7.07 5 5 0 0 0 7.072 0l2-2a5 5 0 0 0 0-7.07" /> <path d="M8 17v4a1 1 0 0 1-1.707.707 2.5 2.5 0 0 0-2.152-.717 1 1 0 0 1-1.131-1.131 2.5 2.5 0 0 0-.717-2.152A1 1 0 0 1 3 16h4" /></symbol><symbol id="i-hammer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-9.373 9.373a1 1 0 0 1-3.001-3L12 9" /> <path d="m18 15 4-4" /> <path d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172v-.344a2 2 0 0 0-.586-1.414l-1.657-1.657A6 6 0 0 0 12.516 3H9l1.243 1.243A6 6 0 0 1 12 8.485V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5" /></symbol><symbol id="i-shirt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z" /></symbol><symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /></symbol><symbol id="i-cup-soda" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 8 1.75 12.28a2 2 0 0 0 2 1.72h4.54a2 2 0 0 0 2-1.72L18 8" /> <path d="M5 8h14" /> <path d="M7 15a6.47 6.47 0 0 1 5 0 6.47 6.47 0 0 0 5 0" /> <path d="m12 8 1-6h2" /></symbol><symbol id="i-dices" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect width="12" height="12" x="2" y="10" rx="2" ry="2" /> <path d="m17.92 14 3.5-3.5a2.24 2.24 0 0 0 0-3l-5-4.92a2.24 2.24 0 0 0-3 0L10 6" /> <path d="M6 18h.01" /> <path d="M10 14h.01" /> <path d="M15 6h.01" /> <path d="M18 9h.01" /></symbol><symbol id="i-crosshair" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /> <line x1="22" x2="18" y1="12" y2="12" /> <line x1="6" x2="2" y1="12" y2="12" /> <line x1="12" x2="12" y1="6" y2="2" /> <line x1="12" x2="12" y1="22" y2="18" /></symbol><symbol id="i-sprout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3" /> <path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" /> <path d="M5 21h14" /></symbol><symbol id="i-badge-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="m16 9-5.5 5.5L8 12" /></symbol></defs></svg>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><defs><symbol id="i-train-front" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3.1V7a4 4 0 0 0 8 0V3.1" /> <path d="m9 15-1-1" /> <path d="m15 15 1-1" /> <path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z" /> <path d="m8 19-2 3" /> <path d="m16 19 2 3" /></symbol><symbol id="i-shield-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></symbol><symbol id="i-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /></symbol><symbol id="i-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" /> <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" /> <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" /> <path d="M4 22h16" /> <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" /> <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></symbol><symbol id="i-car-front" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8" /> <path d="M7 14h.01" /> <path d="M17 14h.01" /> <rect width="18" height="8" x="3" y="10" rx="2" /> <path d="M5 18v2" /> <path d="M19 18v2" /></symbol><symbol id="i-heart-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /> <path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27" /></symbol><symbol id="i-candy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 7v10.9" /> <path d="M14 6.1V17" /> <path d="M16 7V3a1 1 0 0 1 1.707-.707 2.5 2.5 0 0 0 2.152.717 1 1 0 0 1 1.131 1.131 2.5 2.5 0 0 0 .717 2.152A1 1 0 0 1 21 8h-4" /> <path d="M16.536 7.465a5 5 0 0 0-7.072 0l-2 2a5 5 0 0 0 0 7.07 5 5 0 0 0 7.072 0l2-2a5 5 0 0 0 0-7.07" /> <path d="M8 17v4a1 1 0 0 1-1.707.707 2.5 2.5 0 0 0-2.152-.717 1 1 0 0 1-1.131-1.131 2.5 2.5 0 0 0-.717-2.152A1 1 0 0 1 3 16h4" /></symbol><symbol id="i-hammer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-9.373 9.373a1 1 0 0 1-3.001-3L12 9" /> <path d="m18 15 4-4" /> <path d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172v-.344a2 2 0 0 0-.586-1.414l-1.657-1.657A6 6 0 0 0 12.516 3H9l1.243 1.243A6 6 0 0 1 12 8.485V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5" /></symbol><symbol id="i-shirt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z" /></symbol><symbol id="i-cup-soda" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 8 1.75 12.28a2 2 0 0 0 2 1.72h4.54a2 2 0 0 0 2-1.72L18 8" /> <path d="M5 8h14" /> <path d="M7 15a6.47 6.47 0 0 1 5 0 6.47 6.47 0 0 0 5 0" /> <path d="m12 8 1-6h2" /></symbol><symbol id="i-dices" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect width="12" height="12" x="2" y="10" rx="2" ry="2" /> <path d="m17.92 14 3.5-3.5a2.24 2.24 0 0 0 0-3l-5-4.92a2.24 2.24 0 0 0-3 0L10 6" /> <path d="M6 18h.01" /> <path d="M10 14h.01" /> <path d="M15 6h.01" /> <path d="M18 9h.01" /></symbol><symbol id="i-crosshair" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /> <line x1="22" x2="18" y1="12" y2="12" /> <line x1="6" x2="2" y1="12" y2="12" /> <line x1="12" x2="12" y1="6" y2="2" /> <line x1="12" x2="12" y1="22" y2="18" /></symbol><symbol id="i-sprout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3" /> <path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" /> <path d="M5 21h14" /></symbol><symbol id="i-badge-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="m16 9-5.5 5.5L8 12" /></symbol></defs></svg>
 
 <div class="progress" id="progress"></div>
 
@@ -395,6 +403,7 @@
   <button class="lang" data-lang="en" aria-label="EN – English">
     <svg width="18" height="12" viewBox="0 0 60 30" aria-hidden="true"><rect width="60" height="30" fill="#012169"/><path d="M0,0 60,30 M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30 M60,0 0,30" stroke="#C8102E" stroke-width="4"/><path d="M30,0 30,30 M0,15 60,15" stroke="#fff" stroke-width="10"/><path d="M30,0 30,30 M0,15 60,15" stroke="#C8102E" stroke-width="6"/></svg>EN
   </button>
+  <button class="fxbtn" type="button" id="fxBtn"><i aria-hidden="true">✦</i><span data-i18n="fx">Effekte</span></button>
 </div>
 
 <div class="aurora" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
@@ -409,26 +418,21 @@
     <div class="hero-grid">
       <div>
         <div class="hero-name">Murat Tikic<span class="dot">.</span></div>
-        <div class="eyebrow" data-i18n="hero_eyebrow">Enterprise Account Executive · DACH · Workforce &amp; AI Solutions</div>
+        <div class="eyebrow" data-i18n="hero_eyebrow">Senior Key Account Manager · IT- &amp; AI-Lösungsvertrieb · DACH</div>
         <h1 data-i18n="hero_h1">Hunter und Farmer. <span class="grad">Mit eigener Werkzeugkiste.</span></h1>
         <p class="lead" data-i18n="hero_roles" style="margin-bottom:10px">Hunter im Neugeschäft, Farmer im Account-Ausbau. Titel je nach Arbeitgeber: Account Director, Key Account Manager.</p>
-        <p class="lead" data-i18n="hero_bridge">Sieben Jahre B2B-Vertrieb, gelernt in der Personalvermittlung: Bedarf verstehen, Rahmenverträge schließen, Projekte liefern. <b>Seit 2025 baue ich die Software, die diese Arbeit trägt</b> — und verkaufe nichts mehr, was ich nicht selbst durchdrungen habe.</p>
+        <p class="lead" data-i18n="hero_bridge">B2B-Vertrieb mit technischer Tiefe: Bedarf verstehen, Rahmen- und Werkverträge schließen, AI-Automatisierung und Sicherheitslösungen vertreiben. <b>Seit 2025 baue ich eigene Werkzeuge für diese Arbeit</b> — und kann deshalb mit Technik und Fachbereich auf Augenhöhe sprechen.</p>
         <div style="display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px" aria-label="Sprachen">
           <span class="tag" data-i18n="lang_de">Deutsch · Muttersprache</span><span class="tag" data-i18n="lang_en">Englisch · fließend</span><span class="tag" data-i18n="lang_tr">Türkisch · Muttersprache</span>
         </div>
         <div class="cta">
-          <a class="btn primary" id="cvBtn" href="cv.html" data-cv-de="cv.html" data-cv-en="cv-en.html" target="_blank" rel="noopener" data-i18n="btn_cv">Lebenslauf ansehen →</a>
-          <button class="btn ghost js-contact" type="button" data-i18n="btn_talk">Gespräch anfragen</button>
-        </div>
-        <div class="cvrow" aria-label="Lebenslauf">
-          <span class="cvl" data-i18n="cv_row">Lebenslauf</span>
-          <a href="cv.html" target="_blank" rel="noopener">Deutsch</a><a href="assets/Murat_Tikic_CV_DE.pdf" target="_blank" rel="noopener">PDF</a>
-          <span class="sep">·</span>
-          <a href="cv-en.html" target="_blank" rel="noopener">English</a><a href="assets/Murat_Tikic_CV_EN.pdf" target="_blank" rel="noopener">PDF</a>
+          <button class="btn primary js-contact" type="button" data-i18n="btn_talk">Kontakt aufnehmen</button>
+          <a class="btn ghost" href="#werdegang" data-i18n="btn_path">Zum Werdegang ↓</a>
         </div>
       </div>
       <div class="portrait">
         <div class="ring"></div>
+        <span class="sat s1" data-i18n="sat1">AI-Automatisierung</span><span class="sat s2" data-i18n="sat2">Security-Lösungen</span><span class="sat s3">IT-Consulting</span>
         <div class="frame"><img src="assets/portrait.webp" width="820" height="820" alt="Murat Tikic, Portrait" decoding="async"></div>
         <div class="badge" data-i18n="badge"><b>7+ Jahre</b> B2B-Vertrieb</div>
         <a class="li" href="https://linkedin.com/in/murat-tikic" target="_blank" rel="noopener" aria-label="LinkedIn-Profil von Murat Tikic">
@@ -443,14 +447,15 @@
 
   <!-- ZAHLEN — die vier Kennzahlen aus dem CV -->
   <section class="numbers">
+    <div class="zv" aria-hidden="true" data-i18n="zv">Was am Ende zählt.</div>
     <div class="wrap reveal">
       <div class="sec-label" data-i18n="num_label">Track Record</div>
-      <h2 data-i18n="num_h2">Vier Zahlen, alle aus meinem Lebenslauf.</h2>
+      <h2 data-i18n="num_h2">Vier Zahlen aus meiner Praxis.</h2>
       <div class="stats">
         <div class="stat"><div class="fig">~€<span data-count="500">500</span><span class="u">K</span></div><div class="lab" data-i18n="num1">Umsatz in betreuten Bestandskunden (IVM)</div></div>
         <div class="stat"><div class="fig">~<span data-count="2">2</span><span class="u"> / <span data-i18n="per_month">Monat</span></span></div><div class="lab" data-i18n="num2">Neukunden per Outbound (IVM)</div></div>
         <div class="stat"><div class="fig">€<span data-count="300">300</span><span class="u">K</span></div><div class="lab" data-i18n="num3">Umsatz der von null aufgebauten Niederlassung Wiener Neustadt (Adecco)</div></div>
-        <div class="stat"><div class="fig">€<span data-count="5">5</span><span class="u">M+</span></div><div class="lab" data-i18n="num4">DACH-Geschäft (Elevate): Österreich €1,2M + Deutschland €3M + Schweiz Rest</div></div>
+        <div class="stat"><div class="fig">€<span data-count="5">5</span><span class="u">M+</span></div><div class="lab" data-i18n="num4">DACH-Geschäft im Millionenbereich (Elevate)</div></div>
       </div>
     </div>
   </section>
@@ -459,8 +464,8 @@
   <section>
     <div class="wrap reveal">
       <div class="sec-label" data-i18n="ref_label">Kundenportfolio</div>
-      <h2 data-i18n="ref_h2">Für diese Häuser habe ich geliefert.</h2>
-      <p class="prose" style="margin-bottom:30px" data-i18n="ref_p">Sieben Jahre, zwölf Branchen, ein Muster: komplexer Bedarf, technische Entscheider, lange Zyklen. <b>Vom Schienenfahrzeugbau bis zur Modemarke — verkauft wird in jeder Branche anders.</b></p>
+      <h2 data-i18n="ref_h2">Eine Auswahl der Unternehmen, die ich betreut habe.</h2>
+      <p class="prose" style="margin-bottom:30px" data-i18n="ref_p">Elf Branchen, ein Muster: erklärungsbedürftiger Bedarf, mehrere Entscheider, Geduld bis zum Abschluss. <b>Vom Schienenfahrzeugbau bis zur Modemarke — verkauft wird in jeder Branche anders.</b></p>
       <div class="pf-grid">
         <div class="pf">
           <div class="shot"><img src="assets/logos/hitachi-rail.svg" alt="Hitachi Rail"></div>
@@ -503,29 +508,27 @@
           <div class="biz"><svg aria-hidden="true"><use href="#i-shirt"/></svg><span data-i18n="biz_fashion">Mode</span></div>
         </div>
         <div class="pf">
-          <div class="shot"><span class="wordmark">Worldcoin</span></div>
-          <div class="biz"><svg aria-hidden="true"><use href="#i-globe"/></svg><span data-i18n="biz_web3">Digitale Identität</span></div>
-        </div>
-        <div class="pf">
           <div class="shot"><span class="wordmark">Novomatic</span></div>
           <div class="biz"><svg aria-hidden="true"><use href="#i-dices"/></svg><span data-i18n="biz_gaming">Gaming</span></div>
         </div>
       </div>
-      <p class="pf-note" data-i18n="ref_note">Ausschnitt — die größten Namen aus sieben Jahren.</p>
+      <p class="pf-note" data-i18n="ref_note">Ausschnitt aus meinen bisherigen Stationen.</p>
+      <p class="pf-legal" data-i18n="ref_legal">Die genannten Marken gehören ihren jeweiligen Inhabern. Die Darstellung beschreibt meine Kundenbetreuung und impliziert keine Partnerschaft oder Empfehlung.</p>
     </div>
   </section>
 
   <!-- HUNTER & FARMER — the two motions, made explicit -->
   <section class="panel">
+    <div class="kin" aria-hidden="true"><span>Hunter · Hunter · Hunter · Hunter</span><span>Farmer · Farmer · Farmer · Farmer</span></div>
     <div class="wrap reveal">
       <div class="sec-label" data-i18n="mode_label">Zwei Rollen, eine Person</div>
       <h2 data-i18n="mode_h2">Die meisten können eins von beidem.</h2>
-      <p class="prose" style="margin-bottom:38px" data-i18n="mode_intro">Jagen und entwickeln sind gegensätzliche Arbeitsweisen: Die eine braucht Ausdauer gegen Ablehnung, die andere Geduld über Jahre. <b>Ich habe beide Seiten verantwortet — und für beide eigene Werkzeuge gebaut.</b></p>
+      <p class="prose" style="margin-bottom:38px" data-i18n="mode_intro">Jagen und entwickeln sind gegensätzliche Arbeitsweisen: Die eine braucht Ausdauer gegen Ablehnung, die andere Geduld über Jahre. <b>Ich habe beide Seiten verantwortet.</b></p>
       <div class="modes">
         <div class="mode hunt">
           <div class="mh"><svg aria-hidden="true"><use href="#i-crosshair"/></svg><h3 data-i18n="hunt_h">Hunter</h3></div>
           <div class="mrole" data-i18n="hunt_role">Neugeschäft</div>
-          <p data-i18n="hunt_p">Von der leeren Liste zum unterschriebenen Vertrag. Zwei Standorte habe ich von null aufgebaut — Österreich für Elevate Global, die Niederlassung Wiener Neustadt für Adecco.</p>
+          <p data-i18n="hunt_p">Von der leeren Liste zum unterschriebenen Vertrag. Für Elevate habe ich den Standort Österreich aufgebaut, für Adecco die Niederlassung Wiener Neustadt aufgebaut und geleitet.</p>
           <ul>
             <li data-i18n="hunt_l1">Marktanalyse und Zielkundenrecherche</li>
             <li data-i18n="hunt_l2">Kaltakquise bis zum richtigen Entscheider</li>
@@ -533,7 +536,7 @@
           </ul>
           <div class="mproof">
             <div class="fig"><span class="u">~</span><span data-count="2">2</span> / <span data-i18n="per_month">Monat</span></div>
-            <div class="lab" data-i18n="hunt_proof">Neukunden pro Monat per Outbound (IVM) — mit Recherche-Vorarbeit durch mein eigenes System</div>
+            <div class="lab" data-i18n="hunt_proof">Neukunden pro Monat per Outbound (IVM)</div>
           </div>
         </div>
         <div class="mode farm">
@@ -541,13 +544,13 @@
           <div class="mrole" data-i18n="farm_role">Bestandsausbau</div>
           <p data-i18n="farm_p">Aus einem Auftrag einen Rahmenvertrag machen, aus einer Abteilung einen Konzern. Bestandskunden wachsen nur, wenn die Lieferung stimmt — deshalb hört meine Verantwortung nicht beim Abschluss auf.</p>
           <ul>
-            <li data-i18n="farm_l1">Rahmenverträge, Cross- und Upselling</li>
-            <li data-i18n="farm_l2">Deckungsbeitrag je Account steuern</li>
-            <li data-i18n="farm_l3">Liefer- und Qualitätsverantwortung, C-Level-Reporting</li>
+            <li data-i18n="farm_l1">Rahmen- und Werkverträge, Cross- und Upselling</li>
+            <li data-i18n="farm_l2">Account-Planung, Forecast und Abrechnung</li>
+            <li data-i18n="farm_l3">Konditions- und Vertragsverhandlung auf Entscheiderebene</li>
           </ul>
           <div class="mproof">
             <div class="fig">~€<span data-count="500">500</span>K</div>
-            <div class="lab" data-i18n="farm_proof">Umsatz in betreuten Bestandskunden (IVM; Industrie &amp; Bahn) — ein Ansprechpartner bis C-Level</div>
+            <div class="lab" data-i18n="farm_proof">Umsatz in betreuten Bestandskunden (IVM; Industrie &amp; Mittelstand)</div>
           </div>
         </div>
       </div>
@@ -556,25 +559,23 @@
 
   <!-- THE TURN: 2025 -->
   <section>
-    <div class="wrap reveal sticky-grid">
+    <div class="wrap reveal sticky-grid" id="werdegang">
       <div class="sticky-head">
         <div class="sec-label" data-i18n="who_label">Werdegang</div>
         <h2 data-i18n="who_h2">Von der Werkbank in den B2B-Vertrieb. Und dann ins Selbstbauen.</h2>
-        <p class="prose" data-i18n="who_p">Ich komme aus der Personalvermittlung. Dort lernt man das Handwerk, auf das es im Softwarevertrieb ankommt: Bedarf auseinandernehmen, Anforderung und Lösung zusammenbringen, Vertrag, Lieferung, Governance.
-        <b>2025 habe ich angefangen, genau diesen Prozess als Software zu bauen</b> — Recherche, Qualifizierung, Nachfassen, Compliance-Prüfung. Seitdem verkaufe ich Technologie nicht mehr aus der Broschüre, sondern aus der eigenen Werkstatt.</p>
+        <p class="prose" data-i18n="who_p">Ich habe an der Werkbank gelernt, wie Technik funktioniert, im Studium, wie Unternehmen rechnen, und im Vertrieb, wie Entscheidungen fallen. <b>2025 habe ich angefangen, Teile meines Vertriebsprozesses als Software zu bauen</b> — Recherche, Qualifizierung, Compliance-Prüfung. Diese Praxis bringe ich in Gespräche über IT- und AI-Lösungen mit.</p>
         <div class="vt-year" id="vtYear" aria-hidden="true">2001</div>
       </div>
       <div class="vt" id="vt">
         <div class="vt-line" aria-hidden="true"><i></i></div>
         <div class="vt-orb" id="vtOrb" aria-hidden="true"></div>
-        <article class="vt-item"><div class="vt-yr">2001 – 2009</div><h3 data-i18n="vt1t">Werkbank</h3><p data-i18n="vt1d">Werkzeugmechaniker bei Audi und Daimler, gelernt bei Audi.</p><div class="vt-proof" data-i18n="vt1p">Ich kenne die Werkhalle von innen.</div></article>
-        <article class="vt-item"><div class="vt-yr">2009 – 2015</div><h3 data-i18n="vt2t">Wirtschaft verstehen</h3><p data-i18n="vt2d">Diplom-Kaufmann (BWL) und MBA E-Business &amp; E-Entrepreneurship, Universität Duisburg-Essen.</p><div class="vt-proof" data-i18n="vt2p">Zahlen, Recht und Digitalisierung als Fundament.</div></article>
-        <article class="vt-item"><div class="vt-yr">2014 – 2018</div><h3 data-i18n="vt3t">Verkaufen gelernt</h3><p data-i18n="vt3d">Verkaufsberater bei Sky, ORS, LG Electronics und MediaMarktSaturn.</p><div class="vt-proof" data-i18n="vt3p">Abschluss unter Zeitdruck, jeden Tag.</div></article>
-        <article class="vt-item"><div class="vt-yr">2018 – 2021</div><h3 data-i18n="vt4t">Vertrieb systematisch machen</h3><p data-i18n="vt4d">Breakthrough Service: Projektmanager &amp; Sales Enablement Lead, österreichweite Trainings für LG.</p><div class="vt-proof" data-i18n="vt4p">+70 % Umsatzwachstum durch Enablement und CRM-Prozesse.</div></article>
-        <article class="vt-item"><div class="vt-yr">2021 – 2023</div><h3 data-i18n="vt5t">Enterprise aufbauen</h3><p data-i18n="vt5d">Elevate Global DACH, zuletzt Account Director: Standort Österreich aufgebaut, DACH-Team geführt, Ausschreibungen für ÖBB und WKO.</p><div class="vt-proof" data-i18n="vt5p">DACH-Geschäft über €5M (Österreich €1,2M, Deutschland €3M, Schweiz Rest) · COVID-Teststation St. Pölten auf ~150 Mitarbeitende.</div></article>
-        <article class="vt-item"><div class="vt-yr">2023 – 2025</div><h3 data-i18n="vt6t">Die Kundenseite</h3><p data-i18n="vt6d">Heinemann (Travel Retail): HR Business Partner für ~500 Mitarbeitende an drei Flughäfen, ATOSS eingeführt.</p><div class="vt-proof" data-i18n="vt6p">Kundenseite verstehen: HR, Compliance und Vertriebsteams von innen. Ich weiß, was HR und Einkauf intern brauchen, um zu entscheiden.</div></article>
-        <article class="vt-item"><div class="vt-yr">2025 – 2026</div><h3 data-i18n="vt7t">Aufbauen und bauen</h3><p data-i18n="vt7d">Adecco: Niederlassung Wiener Neustadt als alleiniger Key Account Manager aufgebaut. Parallel Mitgestaltung bei Wired Geist (EU-gehostete KI-Automatisierungsplattform): Frontend per Vibe Coding, Ideen für Prozessketten.</p><div class="vt-proof" data-i18n="vt7p">€300K Umsatz von null.</div></article>
-        <article class="vt-item dest"><div class="vt-yr">2026 → heute</div><h3 data-i18n="vt8t">Verkaufen und bauen in einer Person</h3><p data-i18n="vt8d">IVM: Senior Key Account Manager für IT, Engineering &amp; AI Solutions in Industrie und Bahn. Discovery mit HR und Geschäftsführung, Prozess- und Kompetenzanalyse, AI-Integrations-Consulting für HR-Prozesse und Workflow-Automatisierung (mit Expertenteam). Eigene Werkzeuge: SalesGeist, TalentBridge.</p><div class="vt-proof" data-i18n="vt8p">Umsatz Bestandskunden ~€500K · ~2 Neukunden/Monat.</div></article>
+        <article class="vt-item"><div class="vt-yr">2001 – 2009</div><h3 data-i18n="vt1t">Werkbank</h3><p data-i18n="vt1d">Berufsausbildung Werkzeugmechaniker (Stanz- und Umformtechnik) bei der Audi AG (2001 – 2004), danach Werkzeugmechaniker bei Audi AG und Mercedes-Benz Daimler AG (2004 – 2009).</p><div class="vt-proof" data-i18n="vt1p">Ich kenne die Werkhalle von innen.</div></article>
+        <article class="vt-item"><div class="vt-yr">2009 – 2015</div><h3 data-i18n="vt2t">Wirtschaft verstehen</h3><p data-i18n="vt2d">Diplom-Kaufmann (BWL) &amp; MBA E-Business and E-Entrepreneurship, Universität Duisburg-Essen.</p><div class="vt-proof" data-i18n="vt2p">Zahlen, Recht und Digitalisierung als Fundament.</div></article>
+        <article class="vt-item"><div class="vt-yr">2014 – 09/2021</div><h3 data-i18n="vt3t">Verkaufen von Grund auf</h3><p data-i18n="vt3d">Breakthrough Service GmbH, Wien: Verkaufspromoter → Trainer (österreichweit) → Teamleiter → Projektleiter (ab 12/2018).</p><div class="vt-proof" data-i18n="vt3p">Schnittstelle zu rund 100 Elektronikmärkten, Führung von rund 20 Mitarbeitenden.</div></article>
+        <article class="vt-item"><div class="vt-yr">10/2021 – 11/2023</div><h3 data-i18n="vt4t">Standort aufbauen</h3><p data-i18n="vt4d">Account Director, Elevate Staffing Austria / Elevate Global DACH, Wien: Standort Österreich aufgebaut, internes Vertriebsteam für Österreich und Deutschland geleitet, Konzernkunden betreut, Ausschreibungen in Österreich und Deutschland.</p><div class="vt-proof" data-i18n="vt4p">DACH-Geschäft im Millionenbereich · Testzentrum St. Pölten vom Erstkontakt bis zum Vollbetrieb mit rund 150 Mitarbeitenden.</div></article>
+        <article class="vt-item"><div class="vt-yr">11/2023 – 02/2025</div><h3 data-i18n="vt5t">Die Kundenseite</h3><p data-i18n="vt5d">HR Business Partner, Gebr. Heinemann, Flughäfen Wien, Linz und Salzburg: rund 300 Personen, Sales-Trainings im Shop-Betrieb, Rollout von ATOSS mit CRM-Anbindung.</p><div class="vt-proof" data-i18n="vt5p">Ich kenne die Kundenseite: wie intern abgewogen und entschieden wird.</div></article>
+        <article class="vt-item"><div class="vt-yr">02/2025 – 04/2026</div><h3 data-i18n="vt6t">Niederlassung leiten</h3><p data-i18n="vt6d">Key Account Manager, Adecco, Wiener Neustadt: Aufbau und Leitung der Niederlassung als Hunter und Farmer – Neukundenakquise, Rahmenverträge, Budgetplanung und Marktpotenzialanalysen.</p><div class="vt-proof" data-i18n="vt6p">€300K Umsatz von null.</div></article>
+        <article class="vt-item dest"><div class="vt-yr" data-i18n="vt7y">04/2026 – heute</div><h3 data-i18n="vt7t">IT, AI und Security verkaufen</h3><p data-i18n="vt7d">Senior Key Account Manager, IVM Technical Consultants, Wien (technischer und IT-Dienstleister): Aufbau eines IT-Consulting-Angebots (AI-Automatisierung, Freelancer im Werkvertrag, Expertenteam), Vertrieb von AI-Automatisierung und Sicherheitslösungen, Neukundengewinnung, Rahmen- und Werkverträge, Ausschreibungen.</p><div class="vt-proof" data-i18n="vt7p">Umsatz Bestandskunden ~€500K · ~2 Neukunden/Monat.</div></article>
       </div>
     </div>
   </section>
@@ -583,7 +584,7 @@
   <section class="panel">
     <div class="wrap reveal">
       <div class="sec-label" data-i18n="chain_label">Was dadurch zusammenkommt</div>
-      <h2 data-i18n="chain_h2">Ein Deal läuft durch fünf Stationen. Ich halte alle fünf.</h2>
+      <h2 data-i18n="chain_h2">Ein Deal läuft durch fünf Stationen. Ich begleite alle fünf.</h2>
       <div class="chain">
         <div class="step">
           <div class="no">1</div>
@@ -598,71 +599,75 @@
         <div class="step">
           <div class="no">3</div>
           <div class="st" data-i18n="ch3t">Lösung definieren</div>
-          <div class="sd" data-i18n="ch3d">Gemeinsam mit der Technik: Umfang, Architektur, Umsetzungsplan.</div>
+          <div class="sd" data-i18n="ch3d">Gemeinsam mit den Spezialisten: Umfang, Lösungsweg, Umsetzungsplan.</div>
         </div>
         <div class="step">
           <div class="no">4</div>
           <div class="st" data-i18n="ch4t">Vertrag schließen</div>
-          <div class="sd" data-i18n="ch4d">Rahmenvertrag, Compliance, Preis — inklusive EU AI Act und DSGVO.</div>
+          <div class="sd" data-i18n="ch4d">Rahmen- oder Werkvertrag, Compliance, Preis — mit Blick auf EU AI Act und DSGVO.</div>
         </div>
         <div class="step">
           <div class="no">5</div>
-          <div class="st" data-i18n="ch5t">Liefern und automatisieren</div>
-          <div class="sd" data-i18n="ch5d">Umsetzung begleiten, danach den wiederkehrenden Teil in Software gießen.</div>
+          <div class="st" data-i18n="ch5t">Liefern und ausbauen</div>
+          <div class="sd" data-i18n="ch5d">Umsetzung begleiten und den Kunden weiterentwickeln.</div>
         </div>
       </div>
-      <p class="chain-note" data-i18n="chain_note">In den meisten Organisationen sind das vier verschiedene Rollen: SDR, Account Executive, Solution Engineer, Customer Success. <b>Ich bringe die Kette in einer Person mit — und die Software, die sie schneller macht.</b></p>
+      <p class="chain-note" data-i18n="chain_note">In vielen Organisationen verteilt sich das auf vier Rollen: SDR, Account Executive, Solution Engineer, Customer Success. <b>Ich halte den Faden von der ersten Recherche bis zum Ausbau — gemeinsam mit den Spezialisten.</b></p>
     </div>
   </section>
 
   <!-- WORKS -->
   <section>
+    <div class="quer">
     <div class="wrap reveal sticky-grid">
       <div class="sticky-head">
-        <div class="sec-label" data-i18n="works_label">Selbst gebaut</div>
-        <h2 data-i18n="works_h2">Fünf Engpässe, fünf Werkzeuge.</h2>
-        <p class="prose" data-i18n="works_intro">Keines davon ist aus einer Produktidee entstanden, sondern aus einer Stelle, an der meine eigene Arbeit zu langsam war. <b>Sie laufen im Tagesgeschäft.</b> Sie sind nebenberuflich als Labor entstanden und fließen heute in meine Kundenarbeit ein — mein Labor für das, was ich bei IVM an Kunden verkaufe: KI-Integration und Automatisierung für HR-Prozesse.</p>
+        <div class="sec-label" data-i18n="works_label">Eigene Projekte · 2025 – 2026</div>
+        <h2 data-i18n="works_h2">Werkzeuge, die ich für meinen Vertriebsalltag gebaut habe.</h2>
+        <p class="prose" data-i18n="works_intro">Jedes ist an einer Stelle entstanden, an der meine eigene Arbeit zu langsam war — <b>in meiner Freizeit entwickelt.</b> Sie zeigen, wie ich Technik verstehe: indem ich sie selbst baue. Dazu kommt die Mitgestaltung von Wired Geist (2025 – 2026), einer EU-gehosteten KI-Automatisierungsplattform: Frontend und Prozessketten.</p>
       </div>
       <div class="cards">
-        <div class="card">
-          <div class="kicker" data-i18n="k_hunter">Station 1 · Bedarf erkennen</div>
-          <h3>SalesGeist</h3>
-          <p data-i18n="hunter_p">Findet und qualifiziert Firmen und Ansprechpartner, belegt jeden Fakt mit Quelle und lässt einen zweiten Agenten gegenprüfen. Prüft zusätzlich auf Compliance-Pflichten und offene Förderungen — als Gesprächsaufhänger. Von der Recherche bis zur Kundenreise (kalt → warm → heiß → Kunde) mit Dashboard und Forecast. Versendet wird nie automatisch, sondern immer per Klick. <b>Live bei einer ersten Pilotkundin im Einsatz (Case Study).</b></p>
-          <!-- TODO(Murat): Case-Study-Link zu SalesGeist ergänzen (kein Link vorhanden) -->
-          <div class="tags"><span class="tag">Multi-Agent</span><span class="tag">Claude Code</span><span class="tag" data-i18n="t_beleg">Belegpflicht</span><span class="tag" data-i18n="t_comp">Compliance-Prüfer</span></div>
-        </div>
-        <div class="card">
-          <div class="kicker" data-i18n="k_tb">Aus der Personalvermittlung</div>
-          <h3>TalentBridge</h3>
-          <p data-i18n="tb_p">Gleicht Kandidatenprofile gegen Stellenanforderungen ab und zeigt per Ampel, wo es passt und wo nicht — zweisprachig, DE und EN.</p>
-          <div class="tags"><span class="tag">LLM-Matching</span><span class="tag">DE/EN</span><span class="tag" data-i18n="t_demo">Demo-Modus</span></div>
-        </div>
-        <div class="card">
-          <div class="kicker" data-i18n="k_ws">Station 4 · Vertrag &amp; Compliance</div>
+        <div class="card ws">
+          <span class="siegel" aria-hidden="true" data-i18n="siegel">Quellen&shy;belegt</span>
+          <div class="kicker" data-i18n="k_ws">Compliance-Werkzeug</div>
           <h3>WächterScan</h3>
           <p data-i18n="ws_p">Prüft Geschäftspartner gegen offizielle Sanktions- und PEP-Listen und begründet jedes Urteil mit der Quelle.</p>
           <div class="tags"><span class="tag" data-i18n="t_sanc">Sanktionslisten</span><span class="tag" data-i18n="t_eulaw">EU-Recht</span><span class="tag">RAG</span></div>
         </div>
         <div class="card">
+          <div class="kicker" data-i18n="k_hunter">Station 1 · Bedarf erkennen</div>
+          <h3>SalesGeist</h3>
+          <p data-i18n="hunter_p">Findet und qualifiziert Firmen und Ansprechpartner, belegt jeden Fakt mit Quelle und lässt einen zweiten Agenten gegenprüfen. Prüft zusätzlich auf Compliance-Pflichten und offene Förderungen — als Gesprächsaufhänger. Von der Recherche bis zur Kundenreise (kalt → warm → heiß → Kunde) mit Dashboard und Forecast. Versendet wird nie automatisch, sondern immer per Klick. <b>In einem Pilotprojekt praktisch erprobt.</b></p>
+          <div class="eu"><svg aria-hidden="true"><use href="#i-shield-check"/></svg><span data-i18n="sg_eu">Datenschutz: läuft auf EU-Infrastruktur (Hetzner).</span></div>
+          <div class="tags"><span class="tag">Multi-Agent</span><span class="tag">Claude Code</span><span class="tag" data-i18n="t_beleg">Belegpflicht</span><span class="tag" data-i18n="t_comp">Compliance-Prüfer</span></div>
+        </div>
+        <div class="card">
+          <div class="kicker" data-i18n="k_tb">Profil-Abgleich</div>
+          <h3>TalentBridge</h3>
+          <p data-i18n="tb_p">Parst Lebensläufe, gleicht Profile gegen Stellenanforderungen ab und zeigt per Ampel, wo es passt und wo nicht — zweisprachig, DE und EN.</p>
+          <div class="tags"><span class="tag">LLM-Matching</span><span class="tag">DE/EN</span></div>
+        </div>
+        <div class="card">
           <div class="kicker" data-i18n="k_reach">Werkzeug für meine Agenten</div>
           <h3>reach-core</h3>
-          <p data-i18n="reach_p">Gibt meinen Agenten freien Internetzugriff ohne API-Schlüssel und ohne laufende Kosten: Websuche, Seiten lesen, GitHub-Suche, YouTube-Transkripte.</p>
-          <div class="tags"><span class="tag">Python</span><span class="tag">CLI</span><span class="tag" data-i18n="t_free">Kostenlos</span></div>
+          <p data-i18n="reach_p">Gibt meinen Agenten Internetzugriff ohne API-Schlüssel: Websuche, Seiten lesen, GitHub-Suche, YouTube-Transkripte.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">CLI</span></div>
         </div>
         <div class="card">
           <div class="kicker" data-i18n="k_markt">Station 1 · Markt verstehen</div>
           <h3 data-i18n="markt_h">Beleg-Prüfer</h3>
-          <p data-i18n="markt_p">Marktanalyse nur mit Beweis: Jede Zahl braucht Quelle, wörtliches Zitat und Rohdatei, sonst fliegt sie raus. Zuletzt 1.255 von 1.259 Belegen bestanden die automatische Prüfung.</p>
+          <p data-i18n="markt_p">Marktanalyse nur mit Beweis: Jede Zahl braucht Quelle, wörtliches Zitat und Rohdatei, sonst fliegt sie raus.</p>
           <div class="tags"><span class="tag" data-i18n="t_quelle">Quellenprüfung</span><span class="tag">Multi-Agent</span><span class="tag" data-i18n="t_markt">Marktdaten AT</span></div>
         </div>
       </div>
+    </div>
+    <div class="qbalken" aria-hidden="true"><i></i></div>
     </div>
     <div class="wrap reveal" style="margin-top:clamp(36px,5vw,58px)">
       <p class="pullquote" data-i18n="proof_close">Ich verkaufe keine Technologie, die ich nur <span class="hl">erklären</span> kann.</p>
     </div>
   </section>
 
-  <div class="mq" aria-hidden="true"><div class="mq-track"><span>Claude Code</span><span>Multi-Agent</span><span>n8n</span><span>Python</span><span>Salesforce</span><span>HubSpot</span><span>Ausschreibungen</span><span>Rahmenverträge</span><span>EU AI Act</span><span>DSGVO</span><span>Outbound</span><span>Forecast</span><span>SalesGeist</span><span>TalentBridge</span><span>Claude Code</span><span>Multi-Agent</span><span>n8n</span><span>Python</span><span>Salesforce</span><span>HubSpot</span><span>Ausschreibungen</span><span>Rahmenverträge</span><span>EU AI Act</span><span>DSGVO</span><span>Outbound</span><span>Forecast</span><span>SalesGeist</span><span>TalentBridge</span></div></div>
+  <div class="mq" aria-hidden="true"><div class="mq-track"><span>Claude Code</span><span>Multi-Agent</span><span>n8n</span><span>Python</span><span>Salesforce</span><span>HubSpot</span><span data-i18n="mq_tender">Ausschreibungen</span><span data-i18n="mq_frame">Rahmenverträge</span><span>EU AI Act</span><span data-i18n="mq_gdpr">DSGVO</span><span>Outbound</span><span>Forecast</span><span>SalesGeist</span><span>TalentBridge</span><span>Claude Code</span><span>Multi-Agent</span><span>n8n</span><span>Python</span><span>Salesforce</span><span>HubSpot</span><span data-i18n="mq_tender">Ausschreibungen</span><span data-i18n="mq_frame">Rahmenverträge</span><span>EU AI Act</span><span data-i18n="mq_gdpr">DSGVO</span><span>Outbound</span><span>Forecast</span><span>SalesGeist</span><span>TalentBridge</span></div></div>
 
   <!-- TOOLKIT: depth, not a tag cloud -->
   <section class="panel">
@@ -675,7 +680,7 @@
         <div class="band d1">
           <div>
             <div class="bt" data-i18n="d1t">Täglich im Einsatz</div>
-            <div class="bd" data-i18n="d1d">Damit baue und betreibe ich meine eigenen Systeme — seit 2025 fast jeden Tag.</div>
+            <div class="bd" data-i18n="d1d">Damit baue und betreibe ich meine eigenen Werkzeuge.</div>
           </div>
           <div class="chips">
             <span class="chip">Claude Code</span><span class="chip">Claude API</span><span class="chip">MCP-Server</span>
@@ -689,7 +694,7 @@
         <div class="band d2">
           <div>
             <div class="bt" data-i18n="d2t">Sicher im Griff</div>
-            <div class="bd" data-i18n="d2d">Setze ich ein, wenn ein Projekt es braucht — gebaut, zum Laufen gebracht, im Einsatz gehabt.</div>
+            <div class="bd" data-i18n="d2d">Setze ich ein, wenn ein Projekt es braucht — gebaut und zum Laufen gebracht.</div>
           </div>
           <div class="chips">
             <span class="chip">FastAPI</span><span class="chip">RAG / Embeddings</span><span class="chip">Gemini &amp; OpenAI SDK</span>
@@ -708,14 +713,14 @@
           <div class="chips">
             <span class="chip">Salesforce</span><span class="chip">HubSpot</span><span class="chip">SAP HANA</span>
             <span class="chip">EU AI Act</span><span class="chip">DSGVO</span><span class="chip">Rahmenverträge</span>
-            <span class="chip">Sanktions- &amp; PEP-Screening</span><span class="chip">Deckungsbeitragsrechnung</span>
-            <span class="chip" data-i18n="d3_law">Dipl.-Kfm. &amp; MBA E-Business</span><span class="chip" data-i18n="ch_tender">Ausschreibungs- &amp; Angebotsmanagement (ÖBB, WKO)</span><span class="chip" data-i18n="ch_fc">Pipeline &amp; Forecast</span><span class="chip" data-i18n="ch_mapping">Account Mapping &amp; Cross-Selling</span><span class="chip">BMD</span><span class="chip">ATOSS</span>
+            <span class="chip">Sanktions- &amp; PEP-Screening</span>
+            <span class="chip" data-i18n="d3_law">Dipl.-Kfm. &amp; MBA E-Business</span><span class="chip" data-i18n="ch_tender">Ausschreibungs- &amp; Angebotsmanagement (AT &amp; DE)</span><span class="chip" data-i18n="ch_fc">Pipeline &amp; Forecast</span><span class="chip" data-i18n="ch_mapping">Account Mapping &amp; Cross-Selling</span><span class="chip">BMD</span><span class="chip">ATOSS</span>
           </div>
         </div>
       </div>
 
       <div class="certs">
-        <div class="cl" data-i18n="certs_label">Zertifikate und Kurse · Anthropic Claude Academy</div>
+        <div class="cl" data-i18n="certs_label">Zertifizierungen · Anthropic Claude Academy (Claude Code, AI Fluency, MCP)</div>
         <div class="cert-row">
           <a class="cert" href="https://academy.claude.com/verify/d481b6ae8b0c1cfd0e5e9dbf9552b630" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-badge-check"/></svg>Claude Code 101</a>
           <a class="cert" href="https://academy.claude.com/verify/a05bc48cc2ee1afb98d9a50335e572a9" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-badge-check"/></svg>Claude Code in Action</a>
@@ -724,41 +729,38 @@
           <!-- TODO(Murat): Verify-Link zu "Building Effective Human-Agent Teams" ergänzen -->
           <span class="cert"><svg aria-hidden="true"><use href="#i-badge-check"/></svg>Building Effective Human-Agent Teams</span>
         </div>
-        <div class="cl" style="margin-top:22px" data-i18n="certs_label2">Weitere Kurse</div>
+        <div class="cl" style="margin-top:22px" data-i18n="certs_label2">Weitere Zertifizierungen</div>
         <div class="cert-row">
           <!-- TODO(Murat): Zertifikats-Links ergänzen, falls vorhanden -->
-          <span class="cert"><svg aria-hidden="true"><use href="#i-badge-check"/></svg>Salesforce Trailhead · Sales Fundamentals</span>
-          <span class="cert"><svg aria-hidden="true"><use href="#i-badge-check"/></svg>HubSpot Academy · Inbound Sales</span>
-          <span class="cert"><svg aria-hidden="true"><use href="#i-badge-check"/></svg>Google · Digital Marketing</span>
+          <span class="cert"><svg aria-hidden="true"><use href="#i-badge-check"/></svg>Salesforce Trailhead</span>
+          <span class="cert"><svg aria-hidden="true"><use href="#i-badge-check"/></svg>HubSpot Academy</span>
+          <span class="cert"><svg aria-hidden="true"><use href="#i-badge-check"/></svg>Google Digital Marketing</span>
         </div>
-        <p class="honest" data-i18n="honest">Was ich nicht bin: Softwarearchitekt für Systeme mit tausend Nutzern. <b>Ich baue Werkzeuge, die meine eigene Arbeit tragen — und ich weiß genau, wo diese Grenze verläuft.</b> Genau das macht mich in technischen Gesprächen glaubwürdig: Ich kann mitreden, ohne zu behaupten, was ich nicht liefern kann.</p>
+        <p class="honest" data-i18n="honest"><b>Meine Rolle: Vertrieb mit technischer Tiefe – die Architektur großer Systeme verantworten Spezialisten.</b> Ich verstehe den Bedarf, spreche die Sprache beider Seiten und bringe die richtigen Menschen zusammen.</p>
       </div>
     </div>
   </section>
 
   <!-- CONTACT -->
   <section class="contact">
+    <canvas class="funken" aria-hidden="true"></canvas>
     <div class="wrap reveal">
       <div class="sec-label" style="justify-content:center" data-i18n="c_label">Kontakt</div>
-      <h2 data-i18n="c_h2">Sprechen wir über Ergebnisse.</h2>
-      <p class="csub" data-i18n="c_sub">Vertrieb mit Substanz und echter technischer Kompetenz? Zwanzig Minuten zeigen, ob wir zueinander passen.</p>
-      <div class="big"><button class="btn primary js-contact" type="button" data-i18n="btn_talk2">Gespräch anfragen →</button></div>
-      <div class="cvcards">
-        <div class="cvcard"><div class="k" data-i18n="cvc_de">Lebenslauf · Deutsch</div><div class="r"><a href="cv.html" target="_blank" rel="noopener" data-i18n="cv_view">Ansehen</a><a href="assets/Murat_Tikic_CV_DE.pdf" target="_blank" rel="noopener">PDF</a></div></div>
-        <div class="cvcard"><div class="k" data-i18n="cvc_en">Résumé · English</div><div class="r"><a href="cv-en.html" target="_blank" rel="noopener" data-i18n="cv_view">Ansehen</a><a href="assets/Murat_Tikic_CV_EN.pdf" target="_blank" rel="noopener">PDF</a></div></div>
-      </div>
+      <h2 data-i18n="c_h2">Lernen wir uns kennen.</h2>
+      <p class="csub" data-i18n="c_sub">Ich freue mich über den Austausch zu IT-, AI- und Security-Themen im Vertrieb.</p>
+      <div class="big"><button class="btn primary js-contact" type="button" data-i18n="btn_talk2">Kontakt aufnehmen →</button></div>
     </div>
   </section>
 </main>
 
-<footer data-i18n="footer">Murat Tikic · Enterprise Sales · SaaS &amp; Technology · Wien, Österreich</footer>
+<footer data-i18n="footer">Murat Tikic · IT- &amp; AI-Lösungsvertrieb · Wien, Österreich</footer>
 
 <div class="modal" id="contactModal" aria-hidden="true">
   <div class="modal-overlay" data-close></div>
   <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="cm-title">
     <button class="modal-x" data-close aria-label="Schließen / Close" type="button">×</button>
-    <div class="sec-label" data-i18n="modal_label">Mich direkt kontaktieren</div>
-    <h3 id="cm-title" data-i18n="modal_h3">Kurz vorstellen — ich melde mich.</h3>
+    <div class="sec-label" data-i18n="modal_label">Kontakt</div>
+    <h3 id="cm-title" data-i18n="modal_h3">Schreiben Sie mir — ich melde mich.</h3>
     <p class="modal-sub" data-i18n="modal_sub">Geht direkt an mich — kein E-Mail-Programm nötig.</p>
     <form id="contactForm">
       <label><span data-i18n="f_name">Name</span><input name="name" autocomplete="name" required></label>
@@ -781,25 +783,25 @@
 
 <script>
 (() => {
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const reduce = window.MT_RUHIG;
 
   /* ---------- i18n ---------- */
   const dict = {
-    hero_eyebrow:{de:`Enterprise Account Executive · DACH · Workforce &amp; AI Solutions`,en:`Enterprise Account Executive · DACH · Workforce &amp; AI Solutions`},
+    hero_eyebrow:{de:`Senior Key Account Manager · IT- &amp; AI-Lösungsvertrieb · DACH`,en:`Senior Key Account Manager · IT &amp; AI Solution Sales · DACH`},
     hero_h1:{de:`Hunter und Farmer. <span class="grad">Mit eigener Werkzeugkiste.</span>`,en:`Hunter and farmer. <span class="grad">With my own toolkit.</span>`},
     hero_roles:{de:`Hunter im Neugeschäft, Farmer im Account-Ausbau. Titel je nach Arbeitgeber: Account Director, Key Account Manager.`,en:`Hunter in new business, farmer in account growth. Titles vary by employer: Account Director, Key Account Manager.`},
-    hero_bridge:{de:`Sieben Jahre B2B-Vertrieb, gelernt in der Personalvermittlung: Bedarf verstehen, Rahmenverträge schließen, Projekte liefern. <b>Seit 2025 baue ich die Software, die diese Arbeit trägt</b> — und verkaufe nichts mehr, was ich nicht selbst durchdrungen habe.`,en:`Seven years of B2B sales, learned in staffing: understand the need, close the framework agreement, deliver the project. <b>Since 2025 I build the software that carries this work</b> — and no longer sell anything I haven't worked through myself.`},
+    hero_bridge:{de:`B2B-Vertrieb mit technischer Tiefe: Bedarf verstehen, Rahmen- und Werkverträge schließen, AI-Automatisierung und Sicherheitslösungen vertreiben. <b>Seit 2025 baue ich eigene Werkzeuge für diese Arbeit</b> — und kann deshalb mit Technik und Fachbereich auf Augenhöhe sprechen.`,en:`B2B sales with technical depth: understanding the need, closing framework and work contracts, selling AI automation and security solutions. <b>Since 2025 I have been building my own tools for this work</b> — so I can talk to engineers and business teams on equal terms.`},
     lang_de:{de:`Deutsch · Muttersprache`,en:`German · native`},
     lang_en:{de:`Englisch · fließend`,en:`English · fluent`},
     lang_tr:{de:`Türkisch · Muttersprache`,en:`Turkish · native`},
-    btn_cv:{de:`Lebenslauf ansehen →`,en:`View résumé →`},
-    btn_talk:{de:`Mich direkt kontaktieren`,en:`Contact me directly`},
+    btn_path:{de:`Zum Werdegang ↓`,en:`See my career path ↓`},
+    btn_talk:{de:`Kontakt aufnehmen`,en:`Get in touch`},
     badge:{de:`<b>7+ Jahre</b> B2B-Vertrieb`,en:`<b>7+ yrs</b> B2B sales`},
 
     ref_label:{de:`Kundenportfolio`,en:`Client portfolio`},
-    ref_h2:{de:`Für diese Häuser habe ich geliefert.`,en:`These are the houses I've delivered for.`},
-    ref_p:{de:`Sieben Jahre, zwölf Branchen, ein Muster: komplexer Bedarf, technische Entscheider, lange Zyklen. <b>Vom Schienenfahrzeugbau bis zur Modemarke — verkauft wird in jeder Branche anders.</b>`,en:`Seven years, twelve industries, one pattern: complex needs, technical decision-makers, long cycles. <b>From rolling stock to a fashion label — every industry buys differently.</b>`},
-    ref_note:{de:`Ausschnitt — die größten Namen aus sieben Jahren.`,en:`A selection — the biggest names from seven years.`},
+    ref_h2:{de:`Eine Auswahl der Unternehmen, die ich betreut habe.`,en:`A selection of companies I have worked with.`},
+    ref_p:{de:`Elf Branchen, ein Muster: erklärungsbedürftiger Bedarf, mehrere Entscheider, Geduld bis zum Abschluss. <b>Vom Schienenfahrzeugbau bis zur Modemarke — verkauft wird in jeder Branche anders.</b>`,en:`Eleven industries, one pattern: needs that take explaining, several decision-makers, patience until the close. <b>From rolling stock to a fashion label — every industry buys differently.</b>`},
+    ref_note:{de:`Ausschnitt aus meinen bisherigen Stationen.`,en:`An excerpt from my career so far.`},
     biz_rail:{de:`Bahntechnik`,en:`Rail technology`},
     biz_sec:{de:`Sicherheitstechnik`,en:`Security systems`},
     biz_med:{de:`Medizintechnik`,en:`Medical technology`},
@@ -810,128 +812,90 @@
     biz_sport:{de:`Sport`,en:`Sport`},
     biz_auto:{de:`Automotive`,en:`Automotive`},
     biz_fashion:{de:`Mode`,en:`Fashion`},
-    biz_web3:{de:`Digitale Identität`,en:`Digital identity`},
     biz_gaming:{de:`Gaming`,en:`Gaming`},
 
     mode_label:{de:`Zwei Rollen, eine Person`,en:`Two roles, one person`},
     mode_h2:{de:`Die meisten können eins von beidem.`,en:`Most people do one or the other.`},
-    mode_intro:{de:`Jagen und entwickeln sind gegensätzliche Arbeitsweisen: Die eine braucht Ausdauer gegen Ablehnung, die andere Geduld über Jahre. <b>Ich habe beide Seiten verantwortet — und für beide eigene Werkzeuge gebaut.</b>`,en:`Hunting and farming pull in opposite directions: one needs stamina against rejection, the other patience over years. <b>I've owned both sides — and built my own tools for each.</b>`},
+    mode_intro:{de:`Jagen und entwickeln sind gegensätzliche Arbeitsweisen: Die eine braucht Ausdauer gegen Ablehnung, die andere Geduld über Jahre. <b>Ich habe beide Seiten verantwortet.</b>`,en:`Hunting and farming pull in opposite directions: one needs stamina against rejection, the other patience over years. <b>I have been responsible for both.</b>`},
     hunt_h:{de:`Hunter`,en:`Hunter`},
     hunt_role:{de:`Neugeschäft`,en:`New business`},
-    hunt_p:{de:`Von der leeren Liste zum unterschriebenen Vertrag. Zwei Standorte habe ich von null aufgebaut — Österreich für Elevate Global, die Niederlassung Wiener Neustadt für Adecco.`,en:`From an empty list to a signed contract. I built two locations from nothing — Austria for Elevate Global, the Wiener Neustadt branch for Adecco.`},
+    hunt_p:{de:`Von der leeren Liste zum unterschriebenen Vertrag. Für Elevate habe ich den Standort Österreich aufgebaut, für Adecco die Niederlassung Wiener Neustadt aufgebaut und geleitet.`,en:`From an empty list to a signed contract. I built the Austrian location for Elevate, and built and led the Wiener Neustadt branch for Adecco.`},
     hunt_l1:{de:`Marktanalyse und Zielkundenrecherche`,en:`Market analysis and target account research`},
     hunt_l2:{de:`Kaltakquise bis zum richtigen Entscheider`,en:`Cold outreach through to the right decision-maker`},
     hunt_l3:{de:`Erstgespräch, Angebot, Verhandlung, Abschluss`,en:`First meeting, proposal, negotiation, close`},
-    hunt_proof:{de:`Neukunden pro Monat per Outbound (IVM) — mit Recherche-Vorarbeit durch mein eigenes System`,en:`new customers per month through outbound (IVM) — with groundwork done by my own research system`},
+    hunt_proof:{de:`Neukunden pro Monat per Outbound (IVM)`,en:`new customers per month through outbound (IVM)`},
     farm_h:{de:`Farmer`,en:`Farmer`},
     farm_role:{de:`Bestandsausbau`,en:`Account growth`},
     farm_p:{de:`Aus einem Auftrag einen Rahmenvertrag machen, aus einer Abteilung einen Konzern. Bestandskunden wachsen nur, wenn die Lieferung stimmt — deshalb hört meine Verantwortung nicht beim Abschluss auf.`,en:`Turn one order into a framework agreement, one department into a group-wide account. Existing clients only grow when delivery holds up — which is why my responsibility doesn't end at the signature.`},
-    farm_l1:{de:`Rahmenverträge, Cross- und Upselling`,en:`Framework agreements, cross- and upselling`},
-    farm_l2:{de:`Deckungsbeitrag je Account steuern`,en:`Managing contribution margin per account`},
-    farm_l3:{de:`Liefer- und Qualitätsverantwortung, C-Level-Reporting`,en:`Delivery and quality ownership, C-level reporting`},
-    farm_proof:{de:`Umsatz in betreuten Bestandskunden (IVM; Industrie &amp; Bahn) — ein Ansprechpartner bis C-Level`,en:`revenue in managed existing accounts (IVM; industry &amp; rail) — single point of contact up to C-level`},
+    farm_l1:{de:`Rahmen- und Werkverträge, Cross- und Upselling`,en:`Framework and work contracts, cross- and upselling`},
+    farm_l2:{de:`Account-Planung, Forecast und Abrechnung`,en:`Account planning, forecasting and billing`},
+    farm_l3:{de:`Konditions- und Vertragsverhandlung auf Entscheiderebene`,en:`Terms and contract negotiation at decision-maker level`},
+    farm_proof:{de:`Umsatz in betreuten Bestandskunden (IVM; Industrie &amp; Mittelstand)`,en:`revenue in managed existing accounts (IVM; industry &amp; mid-market)`},
 
     who_label:{de:`Werdegang`,en:`Career path`},
     who_h2:{de:`Von der Werkbank in den B2B-Vertrieb. Und dann ins Selbstbauen.`,en:`From the workbench to B2B sales. And then to building my own tools.`},
-    who_p:{de:`Ich komme aus der Personalvermittlung. Dort lernt man das Handwerk, auf das es im Softwarevertrieb ankommt: Bedarf auseinandernehmen, Anforderung und Lösung zusammenbringen, Vertrag, Lieferung, Governance. <b>2025 habe ich angefangen, genau diesen Prozess als Software zu bauen</b> — Recherche, Qualifizierung, Nachfassen, Compliance-Prüfung. Seitdem verkaufe ich Technologie nicht mehr aus der Broschüre, sondern aus der eigenen Werkstatt.`,en:`I come from staffing. That is where you learn the craft software sales actually runs on: take a requirement apart, bring need and solution together, contract, delivery, governance. <b>In 2025 I started building exactly that process as software</b> — research, qualification, follow-up, compliance checks. Since then I don't sell technology from a brochure, but from my own workshop.`},
-    n1t:{de:`Werkbank`,en:`Workbench`},
-    n1d:{de:`Werkzeugmechaniker · Audi, Daimler`,en:`Toolmaker · Audi, Daimler`},
-    n2t:{de:`Verkaufen gelernt`,en:`Learned to sell`},
-    n2d:{de:`Sales Consultant · LG, Sky, MediaMarkt`,en:`Sales Consultant · LG, Sky, MediaMarkt`},
-    n3t:{de:`Aufbauen`,en:`Building up`},
-    n3d:{de:`Standort AT (Elevate), Filiale Wr. Neustadt (Adecco)`,en:`Austria site (Elevate), Wr. Neustadt branch (Adecco)`},
-    n4y:{de:`2025 → heute`,en:`2025 → today`},
-    n4t:{de:`Selbst bauen`,en:`Building myself`},
-    n4d:{de:`Eigene Vertriebssoftware, Multi-Agent, EU AI Act`,en:`Own sales software, multi-agent, EU AI Act`},
+    who_p:{de:`Ich habe an der Werkbank gelernt, wie Technik funktioniert, im Studium, wie Unternehmen rechnen, und im Vertrieb, wie Entscheidungen fallen. <b>2025 habe ich angefangen, Teile meines Vertriebsprozesses als Software zu bauen</b> — Recherche, Qualifizierung, Compliance-Prüfung. Diese Praxis bringe ich in Gespräche über IT- und AI-Lösungen mit.`,en:`At the workbench I learned how technology works, at university how companies calculate, and in sales how decisions get made. <b>In 2025 I started building parts of my sales process as software</b> — research, qualification, compliance checks. I bring that practice into conversations about IT and AI solutions.`},
 
     chain_label:{de:`Was dadurch zusammenkommt`,en:`What this brings together`},
-    chain_h2:{de:`Ein Deal läuft durch fünf Stationen. Ich halte alle fünf.`,en:`A deal runs through five stations. I hold all five.`},
+    chain_h2:{de:`Ein Deal läuft durch fünf Stationen. Ich begleite alle fünf.`,en:`A deal runs through five stations. I accompany all five.`},
     ch1t:{de:`Bedarf erkennen`,en:`Spot the need`},
     ch1d:{de:`Recherche, Erstkontakt, echte Bedarfsanalyse statt Produktpitch.`,en:`Research, first contact, a real needs analysis instead of a product pitch.`},
     ch2t:{de:`IT-Landschaft verstehen`,en:`Understand the IT landscape`},
     ch2d:{de:`Bestehende Systeme, Schnittstellen, Prozesse — mit dem Kunden durchgegangen.`,en:`Existing systems, interfaces, processes — walked through with the client.`},
     ch3t:{de:`Lösung definieren`,en:`Define the solution`},
-    ch3d:{de:`Gemeinsam mit der Technik: Umfang, Architektur, Umsetzungsplan.`,en:`Together with the engineers: scope, architecture, implementation plan.`},
+    ch3d:{de:`Gemeinsam mit den Spezialisten: Umfang, Lösungsweg, Umsetzungsplan.`,en:`Together with the specialists: scope, approach, implementation plan.`},
     ch4t:{de:`Vertrag schließen`,en:`Close the contract`},
-    ch4d:{de:`Rahmenvertrag, Compliance, Preis — inklusive EU AI Act und DSGVO.`,en:`Framework agreement, compliance, pricing — including EU AI Act and GDPR.`},
-    ch5t:{de:`Liefern und automatisieren`,en:`Deliver and automate`},
-    ch5d:{de:`Umsetzung begleiten, danach den wiederkehrenden Teil in Software gießen.`,en:`See implementation through, then turn the repeating part into software.`},
-    chain_note:{de:`In den meisten Organisationen sind das vier verschiedene Rollen: SDR, Account Executive, Solution Engineer, Customer Success. <b>Ich bringe die Kette in einer Person mit — und die Software, die sie schneller macht.</b>`,en:`In most organisations these are four separate roles: SDR, account executive, solution engineer, customer success. <b>I bring the whole chain in one person — plus the software that speeds it up.</b>`},
+    ch4d:{de:`Rahmen- oder Werkvertrag, Compliance, Preis — mit Blick auf EU AI Act und DSGVO.`,en:`Framework or work contract, compliance, pricing — with an eye on the EU AI Act and GDPR.`},
+    ch5t:{de:`Liefern und ausbauen`,en:`Deliver and grow`},
+    ch5d:{de:`Umsetzung begleiten und den Kunden weiterentwickeln.`,en:`Accompanying implementation and developing the account.`},
+    chain_note:{de:`In vielen Organisationen verteilt sich das auf vier Rollen: SDR, Account Executive, Solution Engineer, Customer Success. <b>Ich halte den Faden von der ersten Recherche bis zum Ausbau — gemeinsam mit den Spezialisten.</b>`,en:`In many organisations this is spread across four roles: SDR, account executive, solution engineer, customer success. <b>I hold the thread from first research to account growth — together with the specialists.</b>`},
 
-    works_label:{de:`Selbst gebaut`,en:`Built by me`},
-    works_h2:{de:`Fünf Engpässe, fünf Werkzeuge.`,en:`Five bottlenecks, five tools.`},
-    works_intro:{de:`Keines davon ist aus einer Produktidee entstanden, sondern aus einer Stelle, an der meine eigene Arbeit zu langsam war. <b>Sie laufen im Tagesgeschäft.</b> Sie sind nebenberuflich als Labor entstanden und fließen heute in meine Kundenarbeit ein — mein Labor für das, was ich bei IVM an Kunden verkaufe: KI-Integration und Automatisierung für HR-Prozesse.`,en:`None of these came from a product idea — each came from a point where my own work was too slow. <b>They run in daily business.</b> They began as a side-project lab and now feed into my client work — my lab for what I sell to clients at IVM: AI integration and automation for HR processes.`},
+    works_label:{de:`Eigene Projekte · 2025 – 2026`,en:`Own projects · 2025 – 2026`},
+    works_h2:{de:`Werkzeuge, die ich für meinen Vertriebsalltag gebaut habe.`,en:`Tools I built for my day-to-day sales work.`},
+    works_intro:{de:`Jedes ist an einer Stelle entstanden, an der meine eigene Arbeit zu langsam war — <b>in meiner Freizeit entwickelt.</b> Sie zeigen, wie ich Technik verstehe: indem ich sie selbst baue. Dazu kommt die Mitgestaltung von Wired Geist (2025 – 2026), einer EU-gehosteten KI-Automatisierungsplattform: Frontend und Prozessketten.`,en:`Each one started where my own work was too slow — <b>developed in my spare time.</b> They show how I get to understand technology: by building it myself. I have also helped shape Wired Geist (2025 – 2026), an EU-hosted AI automation platform: frontend and process chains.`},
     k_hunter:{de:`Station 1 · Bedarf erkennen`,en:`Station 1 · Spot the need`},
-    k_tb:{de:`Aus der Personalvermittlung`,en:`From my staffing years`},
-    k_ws:{de:`Station 4 · Vertrag &amp; Compliance`,en:`Station 4 · Contract &amp; compliance`},
-    hunter_p:{de:`Findet und qualifiziert Firmen und Ansprechpartner, belegt jeden Fakt mit Quelle und lässt einen zweiten Agenten gegenprüfen. Prüft zusätzlich auf Compliance-Pflichten und offene Förderungen — als Gesprächsaufhänger. Von der Recherche bis zur Kundenreise (kalt → warm → heiß → Kunde) mit Dashboard und Forecast. Versendet wird nie automatisch, sondern immer per Klick. <b>Live bei einer ersten Pilotkundin im Einsatz (Case Study).</b>`,en:`Finds and qualifies companies and contacts, backs every fact with a source and has a second agent cross-check it. Also screens for compliance duties and open subsidies — as conversation hooks. From research to the customer journey (cold → warm → hot → customer) with dashboard and forecast. Nothing is ever sent automatically, always by click. <b>Live with a first pilot customer (case study).</b>`},
-    tb_p:{de:`Gleicht Kandidatenprofile gegen Stellenanforderungen ab und zeigt per Ampel, wo es passt und wo nicht — zweisprachig, DE und EN.`,en:`Matches candidate profiles against role requirements and shows in traffic-light logic where it fits and where it doesn't — bilingual, DE and EN.`},
+    k_tb:{de:`Profil-Abgleich`,en:`Profile matching`},
+    k_ws:{de:`Compliance-Werkzeug`,en:`Compliance tool`},
+    hunter_p:{de:`Findet und qualifiziert Firmen und Ansprechpartner, belegt jeden Fakt mit Quelle und lässt einen zweiten Agenten gegenprüfen. Prüft zusätzlich auf Compliance-Pflichten und offene Förderungen — als Gesprächsaufhänger. Von der Recherche bis zur Kundenreise (kalt → warm → heiß → Kunde) mit Dashboard und Forecast. Versendet wird nie automatisch, sondern immer per Klick. <b>In einem Pilotprojekt praktisch erprobt.</b>`,en:`Finds and qualifies companies and contacts, backs every fact with a source and has a second agent cross-check it. Also screens for compliance duties and open subsidies — as conversation hooks. From research to the customer journey (cold → warm → hot → customer) with dashboard and forecast. Nothing is ever sent automatically, always by click. <b>Put to practical test in a pilot project.</b>`},
+    tb_p:{de:`Parst Lebensläufe, gleicht Profile gegen Stellenanforderungen ab und zeigt per Ampel, wo es passt und wo nicht — zweisprachig, DE und EN.`,en:`Parses CVs, matches profiles against role requirements and shows in traffic-light logic where it fits and where it doesn’t — bilingual, DE and EN.`},
     ws_p:{de:`Prüft Geschäftspartner gegen offizielle Sanktions- und PEP-Listen und begründet jedes Urteil mit der Quelle.`,en:`Checks business partners against official sanctions and PEP lists, and backs every verdict with its source.`},
-    t_demo:{de:`Demo-Modus`,en:`Demo mode`},t_sanc:{de:`Sanktionslisten`,en:`Sanctions lists`},t_eulaw:{de:`EU-Recht`,en:`EU law`},
+    t_sanc:{de:`Sanktionslisten`,en:`Sanctions lists`},t_eulaw:{de:`EU-Recht`,en:`EU law`},
     num_label:{de:`Track Record`,en:`Track record`},
-    num_h2:{de:`Vier Zahlen, alle aus meinem Lebenslauf.`,en:`Four numbers, all from my résumé.`},
+    num_h2:{de:`Vier Zahlen aus meiner Praxis.`,en:`Four numbers from my practice.`},
     num1:{de:`Umsatz in betreuten Bestandskunden (IVM)`,en:`revenue in managed existing accounts (IVM)`},
     num2:{de:`Neukunden per Outbound (IVM)`,en:`new customers through outbound (IVM)`},
     num3:{de:`Umsatz der von null aufgebauten Niederlassung Wiener Neustadt (Adecco)`,en:`revenue of the Wiener Neustadt branch built from scratch (Adecco)`},
-    num4:{de:`DACH-Geschäft (Elevate): Österreich €1,2M + Deutschland €3M + Schweiz Rest`,en:`DACH business (Elevate): Austria €1.2M + Germany €3M + Switzerland the rest`},
-    cv_row:{de:`Lebenslauf`,en:`Résumé`},
-    vt1t:{de:`Werkbank`,en:`Workbench`},
-    vt1d:{de:`Werkzeugmechaniker bei Audi und Daimler, gelernt bei Audi.`,en:`Tool mechanic at Audi and Daimler, trained at Audi.`},
-    vt1p:{de:`Ich kenne die Werkhalle von innen.`,en:`I know the shop floor from the inside.`},
-    vt2t:{de:`Wirtschaft verstehen`,en:`Understanding business`},
-    vt2d:{de:`Diplom-Kaufmann (BWL) und MBA E-Business &amp; E-Entrepreneurship, Universität Duisburg-Essen.`,en:`Diplom-Kaufmann (business) and MBA in E-Business &amp; E-Entrepreneurship, University of Duisburg-Essen.`},
-    vt2p:{de:`Zahlen, Recht und Digitalisierung als Fundament.`,en:`Numbers, law and digital as the foundation.`},
-    vt3t:{de:`Verkaufen gelernt`,en:`Learning to sell`},
-    vt3d:{de:`Verkaufsberater bei Sky, ORS, LG Electronics und MediaMarktSaturn.`,en:`Sales consultant at Sky, ORS, LG Electronics and MediaMarktSaturn.`},
-    vt3p:{de:`Abschluss unter Zeitdruck, jeden Tag.`,en:`Closing under time pressure, every day.`},
-    vt4t:{de:`Vertrieb systematisch machen`,en:`Making sales systematic`},
-    vt4d:{de:`Breakthrough Service: Projektmanager &amp; Sales Enablement Lead, österreichweite Trainings für LG.`,en:`Breakthrough Service: project manager &amp; sales enablement lead, nationwide trainings for LG.`},
-    vt4p:{de:`+70 % Umsatzwachstum durch Enablement und CRM-Prozesse.`,en:`+70% revenue growth through enablement and CRM processes.`},
-    vt5t:{de:`Enterprise aufbauen`,en:`Building enterprise`},
-    vt5d:{de:`Elevate Global DACH, zuletzt Account Director: Standort Österreich aufgebaut, DACH-Team geführt, Ausschreibungen für ÖBB und WKO.`,en:`Elevate Global DACH, most recently account director: built the Austrian location, led the DACH team, tenders for ÖBB and WKO.`},
-    vt5p:{de:`DACH-Geschäft über €5M (Österreich €1,2M, Deutschland €3M, Schweiz Rest) · COVID-Teststation St. Pölten auf ~150 Mitarbeitende.`,en:`DACH business above €5M (Austria €1.2M, Germany €3M, Switzerland the rest) · COVID test centre in St. Pölten scaled to ~150 staff.`},
-    vt6t:{de:`Die Kundenseite`,en:`The customer side`},
-    vt6d:{de:`Heinemann (Travel Retail): HR Business Partner für ~500 Mitarbeitende an drei Flughäfen, ATOSS eingeführt.`,en:`Heinemann (travel retail): HR business partner for ~500 employees at three airports, rolled out ATOSS.`},
-    vt6p:{de:`Kundenseite verstehen: HR, Compliance und Vertriebsteams von innen. Ich weiß, was HR und Einkauf intern brauchen, um zu entscheiden.`,en:`Understanding the customer side: HR, compliance and sales teams from the inside. I know what HR and procurement need to decide internally.`},
-    vt7t:{de:`Aufbauen und bauen`,en:`Building, twice`},
-    vt7d:{de:`Adecco: Niederlassung Wiener Neustadt als alleiniger Key Account Manager aufgebaut. Parallel Mitgestaltung bei Wired Geist (EU-gehostete KI-Automatisierungsplattform): Frontend per Vibe Coding, Ideen für Prozessketten.`,en:`Adecco: built the Wiener Neustadt branch as sole key account manager. In parallel contributing to Wired Geist (EU-hosted AI automation platform): frontend via vibe coding, ideas for process chains.`},
-    vt7p:{de:`€300K Umsatz von null.`,en:`€300K revenue from zero.`},
-    vt8t:{de:`Verkaufen und bauen in einer Person`,en:`Selling and building in one person`},
-    vt8d:{de:`IVM: Senior Key Account Manager für IT, Engineering &amp; AI Solutions in Industrie und Bahn. Discovery mit HR und Geschäftsführung, Prozess- und Kompetenzanalyse, AI-Integrations-Consulting für HR-Prozesse und Workflow-Automatisierung (mit Expertenteam). Eigene Werkzeuge: SalesGeist, TalentBridge.`,en:`IVM: senior key account manager for IT, engineering &amp; AI solutions in industry and rail. Discovery with HR and executive management, process and competency analysis, AI-integration consulting for HR processes and workflow automation (with an expert team). Own tools: SalesGeist, TalentBridge.`},
-    vt8p:{de:`Umsatz Bestandskunden ~€500K · ~2 Neukunden/Monat.`,en:`Existing-account revenue ~€500K · ~2 new customers/month.`},
-    ch_tender:{de:`Ausschreibungs- &amp; Angebotsmanagement (ÖBB, WKO)`,en:`Tender &amp; bid management (ÖBB, WKO)`},
+    num4:{de:`DACH-Geschäft im Millionenbereich (Elevate)`,en:`DACH business in the millions (Elevate)`},
+    ch_tender:{de:`Ausschreibungs- &amp; Angebotsmanagement (AT &amp; DE)`,en:`Tender &amp; bid management (AT &amp; DE)`},
     ch_fc:{de:`Pipeline &amp; Forecast`,en:`Pipeline &amp; forecasting`},
     ch_mapping:{de:`Account Mapping &amp; Cross-Selling`,en:`Account mapping &amp; cross-selling`},
-    cvc_de:{de:`Lebenslauf · Deutsch`,en:`Résumé · German`},
-    cvc_en:{de:`Résumé · English`,en:`Résumé · English`},
-    cv_view:{de:`Ansehen`,en:`View`},
     per_month:{de:`Monat`,en:`month`},
-    t_beleg:{de:`Belegpflicht`,en:`Source-backed`},t_comp:{de:`Compliance-Prüfer`,en:`Compliance checker`},t_free:{de:`Kostenlos`,en:`Free`},t_quelle:{de:`Quellenprüfung`,en:`Source check`},t_markt:{de:`Marktdaten AT`,en:`Market data AT`},
+    t_beleg:{de:`Belegpflicht`,en:`Source-backed`},t_comp:{de:`Compliance-Prüfer`,en:`Compliance checker`},t_quelle:{de:`Quellenprüfung`,en:`Source check`},t_markt:{de:`Marktdaten AT`,en:`Market data AT`},
     k_reach:{de:`Werkzeug für meine Agenten`,en:`Tool for my agents`},k_markt:{de:`Station 1 · Markt verstehen`,en:`Station 1 · Understand the market`},markt_h:{de:`Beleg-Prüfer`,en:`Evidence checker`},
-    reach_p:{de:`Gibt meinen Agenten freien Internetzugriff ohne API-Schlüssel und ohne laufende Kosten: Websuche, Seiten lesen, GitHub-Suche, YouTube-Transkripte.`,en:`Gives my agents free internet access with no API key and no running costs: web search, page reading, GitHub search, YouTube transcripts.`},
-    markt_p:{de:`Marktanalyse nur mit Beweis: Jede Zahl braucht Quelle, wörtliches Zitat und Rohdatei, sonst fliegt sie raus. Zuletzt 1.255 von 1.259 Belegen bestanden die automatische Prüfung.`,en:`Market analysis with proof only: every number needs a source, a verbatim quote and the raw file, or it gets dropped. Latest run: 1,255 of 1,259 citations passed the automatic check.`},
+    reach_p:{de:`Gibt meinen Agenten Internetzugriff ohne API-Schlüssel: Websuche, Seiten lesen, GitHub-Suche, YouTube-Transkripte.`,en:`Gives my agents internet access with no API key: web search, page reading, GitHub search, YouTube transcripts.`},
+    markt_p:{de:`Marktanalyse nur mit Beweis: Jede Zahl braucht Quelle, wörtliches Zitat und Rohdatei, sonst fliegt sie raus.`,en:`Market analysis with proof only: every number needs a source, a verbatim quote and the raw file, or it gets dropped.`},
     proof_close:{de:`Ich verkaufe keine Technologie, die ich nur <span class="hl">erklären</span> kann.`,en:`I don't sell technology I can only <span class="hl">explain</span>.`},
 
     stack_label:{de:`Werkzeugkasten`,en:`Toolkit`},
     stack_h2:{de:`Womit ich arbeite — und wie tief.`,en:`What I work with — and how deep it goes.`},
     stack_intro:{de:`Eine Liste, in der alles gleich gewichtet ist, sagt nichts. Deshalb nach Tiefe sortiert: <b>was täglich läuft, was ich hole wenn die Aufgabe es verlangt, und was fachliches Fundament ist.</b>`,en:`A list that weights everything equally says nothing. So here it is sorted by depth: <b>what runs daily, what I reach for when the task calls for it, and what is professional groundwork.</b>`},
     d1t:{de:`Täglich im Einsatz`,en:`Daily driver`},
-    d1d:{de:`Damit baue und betreibe ich meine eigenen Systeme — seit 2025 fast jeden Tag.`,en:`This is what I build and run my own systems with — almost every day since 2025.`},
+    d1d:{de:`Damit baue und betreibe ich meine eigenen Werkzeuge.`,en:`This is what I build and run my own tools with.`},
     d2t:{de:`Sicher im Griff`,en:`Solid command`},
-    d2d:{de:`Setze ich ein, wenn ein Projekt es braucht — gebaut, zum Laufen gebracht, im Einsatz gehabt.`,en:`I reach for these when a project needs them — built with, got running, used in production.`},
+    d2d:{de:`Setze ich ein, wenn ein Projekt es braucht — gebaut und zum Laufen gebracht.`,en:`I reach for these when a project needs them — built with and got running.`},
     d3t:{de:`Fachliches Fundament`,en:`Professional groundwork`},
     d3d:{de:`Aus dem Vertriebsalltag und dem Studium — die Seite, die Technikprojekte zum Abschluss bringt.`,en:`From daily sales work and my degree — the side that gets technical projects signed.`},
     d3_law:{de:`Dipl.-Kfm. &amp; MBA E-Business`,en:`Dipl.-Kfm. &amp; MBA E-Business`},
-    certs_label2:{de:`Weitere Kurse`,en:`Further courses`},
-    certs_label:{de:`Zertifikate und Kurse · Anthropic Claude Academy`,en:`Certificates and courses · Anthropic Claude Academy`},
-    honest:{de:`Was ich nicht bin: Softwarearchitekt für Systeme mit tausend Nutzern. <b>Ich baue Werkzeuge, die meine eigene Arbeit tragen — und ich weiß genau, wo diese Grenze verläuft.</b> Genau das macht mich in technischen Gesprächen glaubwürdig: Ich kann mitreden, ohne zu behaupten, was ich nicht liefern kann.`,en:`What I'm not: a software architect for systems serving thousands of users. <b>I build tools that carry my own work — and I know exactly where that line runs.</b> That is what makes me credible in technical conversations: I can hold my end without claiming what I can't deliver.`},
+    certs_label2:{de:`Weitere Zertifizierungen`,en:`Further certifications`},
+    certs_label:{de:`Zertifizierungen · Anthropic Claude Academy (Claude Code, AI Fluency, MCP)`,en:`Certifications · Anthropic Claude Academy (Claude Code, AI Fluency, MCP)`},
+    honest:{de:`<b>Meine Rolle: Vertrieb mit technischer Tiefe – die Architektur großer Systeme verantworten Spezialisten.</b> Ich verstehe den Bedarf, spreche die Sprache beider Seiten und bringe die richtigen Menschen zusammen.`,en:`<b>My role: sales with technical depth – specialists own the architecture of large systems.</b> I understand the need, speak both sides’ language and bring the right people together.`},
 
     c_label:{de:`Kontakt`,en:`Contact`},
-    c_h2:{de:`Sprechen wir über Ergebnisse.`,en:`Let's talk about results.`},
-    c_sub:{de:`Sie suchen jemanden, der Neugeschäft holt, Bestandskunden ausbaut und die Technik dahinter versteht? Zwanzig Minuten zeigen, ob es passt.`,en:`Looking for someone who wins new business, grows existing accounts and understands the technology behind it? Twenty minutes will show whether it fits.`},
-    btn_talk2:{de:`Mich direkt kontaktieren →`,en:`Contact me directly →`},
-    modal_label:{de:`Mich direkt kontaktieren`,en:`Contact me directly`},
-    modal_h3:{de:`Kurz vorstellen — ich melde mich.`,en:`Introduce yourself — I'll be in touch.`},
+    c_h2:{de:`Lernen wir uns kennen.`,en:`Let’s connect.`},
+    c_sub:{de:`Ich freue mich über den Austausch zu IT-, AI- und Security-Themen im Vertrieb.`,en:`I am always glad to exchange ideas on IT, AI and security in sales.`},
+    btn_talk2:{de:`Kontakt aufnehmen →`,en:`Get in touch →`},
+    modal_label:{de:`Kontakt`,en:`Contact`},
+    modal_h3:{de:`Schreiben Sie mir — ich melde mich.`,en:`Drop me a line — I’ll be in touch.`},
     modal_sub:{de:`Geht direkt an mich — kein E-Mail-Programm nötig.`,en:`Goes straight to me — no email app needed.`},
     modal_sent:{de:`Danke! Ich melde mich.`,en:`Thanks! I'll be in touch.`},
     modal_ok:{de:`Okay`,en:`Okay`},
@@ -940,11 +904,39 @@
     f_company:{de:`Firma &amp; Rolle`,en:`Company &amp; role`},
     f_msg:{de:`Nachricht an mich`,en:`Message to me`},
     f_submit:{de:`Senden`,en:`Send`},
-    footer:{de:`Murat Tikic · Enterprise Sales · Wien, Österreich`,en:`Murat Tikic · Enterprise Sales · Vienna, Austria`}
+    vt1t:{de:`Werkbank`,en:`Workbench`},
+    vt1d:{de:`Berufsausbildung Werkzeugmechaniker (Stanz- und Umformtechnik) bei der Audi AG (2001 – 2004), danach Werkzeugmechaniker bei Audi AG und Mercedes-Benz Daimler AG (2004 – 2009).`,en:`Toolmaker apprenticeship (stamping and forming technology) at Audi AG (2001 – 2004), then toolmaker at Audi AG and Mercedes-Benz Daimler AG (2004 – 2009).`},
+    vt1p:{de:`Ich kenne die Werkhalle von innen.`,en:`I know the shop floor from the inside.`},
+    vt2t:{de:`Wirtschaft verstehen`,en:`Understanding business`},
+    vt2d:{de:`Diplom-Kaufmann (BWL) &amp; MBA E-Business and E-Entrepreneurship, Universität Duisburg-Essen.`,en:`Diplom-Kaufmann (business administration) &amp; MBA E-Business and E-Entrepreneurship, University of Duisburg-Essen.`},
+    vt2p:{de:`Zahlen, Recht und Digitalisierung als Fundament.`,en:`Numbers, law and digital as the foundation.`},
+    vt3t:{de:`Verkaufen von Grund auf`,en:`Sales from the ground up`},
+    vt3d:{de:`Breakthrough Service GmbH, Wien: Verkaufspromoter → Trainer (österreichweit) → Teamleiter → Projektleiter (ab 12/2018).`,en:`Breakthrough Service GmbH, Vienna: sales promoter → trainer (Austria-wide) → team lead → project lead (from 12/2018).`},
+    vt3p:{de:`Schnittstelle zu rund 100 Elektronikmärkten, Führung von rund 20 Mitarbeitenden.`,en:`Interface to around 100 electronics stores, leading around 20 people.`},
+    vt4t:{de:`Standort aufbauen`,en:`Building a location`},
+    vt4d:{de:`Account Director, Elevate Staffing Austria / Elevate Global DACH, Wien: Standort Österreich aufgebaut, internes Vertriebsteam für Österreich und Deutschland geleitet, Konzernkunden betreut, Ausschreibungen in Österreich und Deutschland.`,en:`Account Director, Elevate Staffing Austria / Elevate Global DACH, Vienna: built the Austrian location, led the internal sales team for Austria and Germany, managed corporate accounts, tenders in Austria and Germany.`},
+    vt4p:{de:`DACH-Geschäft im Millionenbereich · Testzentrum St. Pölten vom Erstkontakt bis zum Vollbetrieb mit rund 150 Mitarbeitenden.`,en:`DACH business in the millions · test centre in St. Pölten from first contact to full operation with around 150 staff.`},
+    vt5t:{de:`Die Kundenseite`,en:`The customer side`},
+    vt5d:{de:`HR Business Partner, Gebr. Heinemann, Flughäfen Wien, Linz und Salzburg: rund 300 Personen, Sales-Trainings im Shop-Betrieb, Rollout von ATOSS mit CRM-Anbindung.`,en:`HR Business Partner, Gebr. Heinemann, Vienna, Linz and Salzburg airports: around 300 people, sales training in shop operations, ATOSS rollout with CRM integration.`},
+    vt5p:{de:`Ich kenne die Kundenseite: wie intern abgewogen und entschieden wird.`,en:`I know the customer side: how things are weighed and decided internally.`},
+    vt6t:{de:`Niederlassung leiten`,en:`Leading a branch`},
+    vt6d:{de:`Key Account Manager, Adecco, Wiener Neustadt: Aufbau und Leitung der Niederlassung als Hunter und Farmer – Neukundenakquise, Rahmenverträge, Budgetplanung und Marktpotenzialanalysen.`,en:`Key Account Manager, Adecco, Wiener Neustadt: built and led the branch as hunter and farmer – new business, framework agreements, budget planning and market potential analyses.`},
+    vt6p:{de:`€300K Umsatz von null.`,en:`€300K revenue from zero.`},
+    vt7t:{de:`IT, AI und Security verkaufen`,en:`Selling IT, AI and security`},
+    vt7d:{de:`Senior Key Account Manager, IVM Technical Consultants, Wien (technischer und IT-Dienstleister): Aufbau eines IT-Consulting-Angebots (AI-Automatisierung, Freelancer im Werkvertrag, Expertenteam), Vertrieb von AI-Automatisierung und Sicherheitslösungen, Neukundengewinnung, Rahmen- und Werkverträge, Ausschreibungen.`,en:`Senior Key Account Manager, IVM Technical Consultants, Vienna (technical and IT service provider): building an IT consulting offering (AI automation, freelancers on work contracts, expert team), selling AI automation and security solutions, new business, framework and work contracts, tenders.`},
+    vt7p:{de:`Umsatz Bestandskunden ~€500K · ~2 Neukunden/Monat.`,en:`Existing-account revenue ~€500K · ~2 new customers/month.`},
+    vt7y:{de:`04/2026 – heute`,en:`04/2026 – today`},
+    ref_legal:{de:`Die genannten Marken gehören ihren jeweiligen Inhabern. Die Darstellung beschreibt meine Kundenbetreuung und impliziert keine Partnerschaft oder Empfehlung.`,en:`The brands named belong to their respective owners. This presentation describes my client work and implies no partnership or endorsement.`},
+    sg_eu:{de:`Datenschutz: läuft auf EU-Infrastruktur (Hetzner).`,en:`Data protection: runs on EU infrastructure (Hetzner).`},
+    mq_tender:{de:`Ausschreibungen`,en:`Tenders`},mq_frame:{de:`Rahmenverträge`,en:`Framework agreements`},mq_gdpr:{de:`DSGVO`,en:`GDPR`},
+    zv:{de:`Was am Ende zählt.`,en:`What counts in the end.`},fx:{de:`Effekte`,en:`Effects`},
+    sat1:{de:`AI-Automatisierung`,en:`AI automation`},sat2:{de:`Security-Lösungen`,en:`Security solutions`},
+    siegel:{de:`Quellen&shy;belegt`,en:`Source&shy;backed`},
+    footer:{de:`Murat Tikic · IT- &amp; AI-Lösungsvertrieb · Wien, Österreich`,en:`Murat Tikic · IT &amp; AI Solution Sales · Vienna, Austria`}
   };
   const META={
-    de:{title:'Murat Tikic — Enterprise Sales: Hunter, Farmer, Tool-Builder',desc:'B2B-Vertrieb in Wien: Neugeschäft und Bestandsausbau in einer Hand — 7+ Jahre, zwölf Branchen, Kunden wie Hitachi Rail, Fresenius, Hilti und L\'Oréal. Und die Vertriebssoftware dazu baue ich selbst.',ogdesc:'Neugeschäft und Bestandsausbau in einer Hand — 7+ Jahre B2B-Vertrieb, zwölf Branchen. Und die Vertriebssoftware dazu baue ich selbst.',imgalt:'Murat Tikic — Hunter und Farmer im B2B-Vertrieb, mit eigener Werkzeugkiste'},
-    en:{title:'Murat Tikic — Enterprise Sales: Hunter, Farmer, Tool-Builder',desc:'B2B sales in Vienna: new business and account growth in one person — 7+ years, twelve industries, clients like Hitachi Rail, Fresenius, Hilti and L\'Oréal. And I build the sales software myself.',ogdesc:'New business and account growth in one person — 7+ years of B2B sales, twelve industries. And I build the sales software myself.',imgalt:'Murat Tikic — hunter and farmer in B2B sales, with his own toolkit'}
+    de:{title:'Murat Tikic — Senior Key Account Manager · IT- & AI-Lösungsvertrieb · DACH',desc:'IT- und AI-Lösungsvertrieb in Wien: Neukundengewinnung und Bestandsausbau, AI-Automatisierung und Sicherheitslösungen — mit technischer Tiefe und selbst gebauten Werkzeugen.',ogdesc:'Vertrieb mit technischer Tiefe: AI-Automatisierung und Sicherheitslösungen. Hunter und Farmer, mit eigener Werkzeugkiste.',imgalt:'Murat Tikic — Hunter und Farmer im IT- und AI-Lösungsvertrieb, mit eigener Werkzeugkiste'},
+    en:{title:'Murat Tikic — Senior Key Account Manager · IT & AI Solution Sales · DACH',desc:'IT and AI solution sales in Vienna: new business and account growth, AI automation and security solutions — with technical depth and self-built tools.',ogdesc:'Sales with technical depth: AI automation and security solutions. Hunter and farmer, with my own toolkit.',imgalt:'Murat Tikic — hunter and farmer in IT and AI solution sales, with his own toolkit'}
   };
   let LANG='de';
   function setLang(l){
@@ -956,13 +948,15 @@
      ['meta[property="og:locale"]',LANG==='en'?'en_US':'de_AT']].forEach(([q,v])=>{const e=document.querySelector(q);if(e)e.setAttribute('content',v);});
     try{localStorage.setItem('mt_lang',LANG);}catch(e){}
     document.querySelectorAll('[data-i18n]').forEach(el=>{const v=dict[el.dataset.i18n];if(v&&v[LANG]!=null)el.innerHTML=v[LANG];});
-    const cv=document.getElementById('cvBtn');if(cv){const u=cv.getAttribute('data-cv-'+LANG);if(u)cv.setAttribute('href',u);}
     document.querySelectorAll('.lang').forEach(b=>b.classList.toggle('active',b.dataset.lang===LANG));
+    dispatchEvent(new CustomEvent('mt:lang'));
   }
   let init='de';
   try{init=localStorage.getItem('mt_lang');}catch(e){}
   if(!init){init=(navigator.language||'de').slice(0,2).toLowerCase()==='en'?'en':'de';}
-  document.querySelectorAll('.lang').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+  /* Sprachwechsel als weiche Überblendung, wo der Browser View Transitions kann */
+  const wechsel=l=>(document.startViewTransition&&!reduce)?document.startViewTransition(()=>setLang(l)):setLang(l);
+  document.querySelectorAll('.lang').forEach(b=>b.addEventListener('click',()=>wechsel(b.dataset.lang)));
   setLang(init);
 
   /* ---------- agent network canvas ---------- */
@@ -1074,7 +1068,7 @@
 <script src="assets/vendor/lenis.min.js"></script>
 <script id="motion-js">
 (() => {
-  const ruhig = /[?&]ruhig\b/.test(location.search) || matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ruhig = window.MT_RUHIG;
   if (ruhig || !window.gsap || !window.ScrollTrigger) return;
   document.documentElement.classList.add('motion-on');
   gsap.registerPlugin(ScrollTrigger);
@@ -1123,8 +1117,6 @@
       clearProps: 'transform,opacity',
       scrollTrigger: { trigger: parent ? document.querySelector(parent) : els[0], start: 'top 82%' } });
   };
-  stagger('.stats .stat', '.stats');
-  stagger('.cards .card', '.cards');
   gsap.utils.toArray('.band').forEach(b => {
     gsap.from(b.querySelectorAll('.chip'), { y: 16, opacity: 0, duration: .5, ease: 'power2.out', stagger: .035, clearProps: 'transform,opacity',
       scrollTrigger: { trigger: b, start: 'top 85%' } });
@@ -1185,7 +1177,7 @@
   .mq-track span{white-space:nowrap}
   .mq-track span::after{content:"✦";margin-left:44px;color:rgba(255,255,255,.75);font-style:normal;font-size:.7em}
   @keyframes mq{to{transform:translateX(-50%)}}
-  @media (prefers-reduced-motion:reduce){.mq-track{animation:none}}
+  @media (prefers-reduced-motion:reduce){html:not(.fx-an) .mq-track{animation:none}}
   html:not(.motion-on) .mq-track{animation-duration:90s}
   /* Portrait + Buttons */
   .portrait .frame{transition:transform .1s}
@@ -1287,7 +1279,7 @@
       scrollTrigger: { trigger: vt, start: 'top 70%', end: 'bottom 60%', scrub: 0.4, invalidateOnRefresh: true } });
   }
   if (vt && yr) {
-    const stops = [2001, 2009, 2014, 2018, 2021, 2023, 2025, 2026];
+    const stops = [2001, 2009, 2014, 2021, 2023, 2025, 2026];
     const o = { v: 2001 };
     const go = t => gsap.to(o, { v: t, duration: .9, ease: 'power2.out', snap: { v: 1 }, overwrite: true, onUpdate: () => { yr.textContent = Math.round(o.v); } });
     gsap.utils.toArray('.vt-item').forEach((it, i) => {
@@ -1338,7 +1330,6 @@
 
   // 8) Kontakt: Überschrift + Knopf poppen
   gsap.from('.contact .big .btn', { scale: .6, opacity: 0, duration: .8, ease: 'back.out(2)', clearProps: 'transform,opacity', scrollTrigger: { trigger: '.contact .big', start: 'top 92%' } });
-  gsap.from('.cvcards .cvcard', { y: 30, opacity: 0, duration: .7, stagger: .12, ease: 'power3.out', clearProps: 'transform,opacity', scrollTrigger: { trigger: '.cvcards', start: 'top 95%' } });
 
   // 9) Karten/Kacheln neigen sich zur Maus (3D-Tilt)
   if (fine) {
@@ -1366,4 +1357,235 @@
   .pf-note,footer{color:#5E6B65}
   .vt-item.dest .vt-yr{color:#B8421F}
 </style>
+<style id="v4-css">
+  /* laufendes Jahr unter dem Text statt quer über der Überschrift */
+  .sticky-head .vt-year{position:static;margin-top:22px}
+  /* Handy: Sprachwahl scrollt mit der Seite weg, statt Text zu verdecken */
+  @media (max-width:700px){.langsw{position:absolute}}
+  #werdegang{scroll-margin-top:70px}
+  /* Headline: der Verlauf muss auf jedem animierten Wort selbst liegen, sonst bleibt der Text unsichtbar */
+  .grad .w{background:linear-gradient(96deg,var(--teal),var(--violet),var(--coral),var(--teal));background-size:280% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:hue 9s ease infinite}
+  .pf{min-width:0}
+  @media (min-width:901px){.hero-scrim{background:linear-gradient(100deg,var(--bg) 34%,color-mix(in srgb,var(--bg) 68%,transparent) 54%,transparent 82%)}}
+  @media (prefers-reduced-motion:reduce){html:not(.fx-an) .grad .w{animation:none}}
+  /* 11 Kundenkarten: letzte Reihe zentriert statt Lücke */
+  .pf-grid{display:flex;flex-wrap:wrap;justify-content:center}
+  .pf{flex:0 0 calc((100% - 42px)/4)}
+  @media (max-width:1000px){.pf{flex-basis:calc((100% - 28px)/3)}}
+  @media (max-width:560px){.pf{flex-basis:calc((100% - 10px)/2)}}
+  .pf-legal{font-size:11.5px;line-height:1.5;color:#5E6B65;max-width:70ch;margin:8px 0 0}
+  .pf .biz svg{transition:transform .35s cubic-bezier(.3,1.8,.5,1)}
+  .pf:hover .biz svg{transform:rotate(-12deg) scale(1.3)}
+  .eu{display:flex;align-items:flex-start;gap:8px;font-size:12.5px;line-height:1.45;color:var(--ink);padding:9px 12px;border-radius:10px;background:color-mix(in srgb,var(--teal) 10%,transparent)}
+  .eu svg{width:16px;height:16px;flex:none;margin-top:1px;color:#087A6E}
+  /* WächterScan vorne: Prüf-Strahl läuft über die Karte */
+  .card.ws{border-color:color-mix(in srgb,var(--teal) 55%,var(--line))}
+  .motion-on .card.ws .kicker{position:relative;display:inline-block;padding-left:18px}
+  .motion-on .card.ws .kicker::before{content:"";position:absolute;left:0;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--teal);animation:ping 2s ease-out infinite}
+  @keyframes ping{0%{box-shadow:0 0 0 0 rgba(14,163,148,.6)}80%,100%{box-shadow:0 0 0 9px rgba(14,163,148,0)}}
+  .motion-on .card.ws .scan{position:absolute;left:0;right:0;top:0;height:70px;pointer-events:none;background:linear-gradient(180deg,transparent,rgba(14,163,148,.16));border-bottom:2px solid rgba(14,163,148,.55);animation:scan 4.5s cubic-bezier(.5,0,.5,1) infinite}
+  @keyframes scan{0%{transform:translateY(-74px);opacity:0}12%{opacity:1}60%{opacity:1}75%,100%{transform:translateY(360px);opacity:0}}
+  /* Deal-Kette: Stationen leuchten nacheinander auf */
+  .motion-on .chain .step::before{transform-origin:0 50%;transform:scaleX(0);transition:transform .45s ease}
+  .motion-on .chain .step.an::before{transform:scaleX(1)}
+  .motion-on .chain .no{transition:background .3s,color .3s,transform .4s cubic-bezier(.3,1.9,.5,1),box-shadow .3s}
+  .motion-on .chain .step.an .no{background:var(--teal);color:#04120F;transform:scale(1.18);box-shadow:0 0 0 6px rgba(14,163,148,.18)}
+  .motion-on .chain .step.an:last-child .no{background:var(--coral);box-shadow:0 0 0 6px rgba(255,122,87,.2)}
+  .chain .step:hover .st{color:var(--teal)}
+  /* Laufband hält beim Darüberfahren an */
+  .mq:hover .mq-track{animation-play-state:paused}
+  .vt-item h3{text-wrap:balance}
+  @media (max-width:900px){.vt-year{font-size:44px}}
+</style>
+<script id="v4-js">
+(() => {
+  if (!document.documentElement.classList.contains('motion-on')) return;
+  const ws = document.querySelector('.card.ws');
+  if (ws) { const sc = document.createElement('span'); sc.className = 'scan'; sc.setAttribute('aria-hidden', 'true'); ws.append(sc); }
+  const steps = [...document.querySelectorAll('.chain .step')];
+  const chain = document.querySelector('.chain');
+  if (chain) {
+    let timer = [];
+    ScrollTrigger.create({ trigger: chain, start: 'top 80%',
+      onEnter: () => { timer = steps.map((s, i) => setTimeout(() => s.classList.add('an'), 250 + i * 380)); },
+      onLeaveBack: () => { timer.forEach(clearTimeout); steps.forEach(s => s.classList.remove('an')); } });
+  }
+  /* Klick in den Hero: Signalwelle im Netz */
+  const hero = document.querySelector('.hero');
+  hero.addEventListener('click', e => {
+    if (e.target.closest('a,button')) return;
+    const r = hero.getBoundingClientRect(), w = document.createElement('span');
+    w.setAttribute('aria-hidden', 'true');
+    w.style.cssText = 'position:absolute;z-index:1;width:24px;height:24px;margin:-12px;border-radius:50%;border:2px solid var(--coral);pointer-events:none;left:' + (e.clientX - r.left) + 'px;top:' + (e.clientY - r.top) + 'px';
+    hero.append(w);
+    gsap.to(w, { scale: 11, opacity: 0, duration: .9, ease: 'power2.out', onComplete: () => w.remove() });
+  });
+})();
+</script>
+<style id="v5-css">
+  .fxbtn{display:flex;align-items:center;gap:6px;min-height:44px;min-width:44px;justify-content:center;border:0;border-left:1px solid var(--line);background:none;cursor:pointer;font-family:var(--mono);font-size:11px;font-weight:600;color:var(--muted);padding:6px 12px;border-radius:0 999px 999px 0}
+  .fxbtn i{font-style:normal;font-size:14px}
+  .fx-an .fxbtn{color:#087A6E}
+  .fx-an .fxbtn i{display:inline-block;animation:spin 5s linear infinite}
+  html:not(.fx-an) .fxbtn{background:var(--coral);color:#2A0D04}
+  @media (max-width:560px){.fxbtn span{display:none}}
+
+  /* schwebende Schlagworte ums Porträt */
+  .portrait .sat{position:absolute;z-index:3;font-family:var(--mono);font-size:11px;font-weight:600;color:#14201C;background:rgba(255,255,255,.94);border-radius:999px;padding:7px 13px;white-space:nowrap;box-shadow:0 10px 26px -12px rgba(0,0,0,.5);border-left:3px solid var(--c)}
+  .sat.s1{--c:var(--teal);top:4%;left:-13%}
+  .sat.s2{--c:var(--coral);top:17%;right:-12%}
+  .sat.s3{--c:var(--violet);bottom:21%;left:-15%}
+  .fx-an .sat{animation:schweb 5.5s ease-in-out infinite}
+  .fx-an .sat.s2{animation-delay:-1.8s}.fx-an .sat.s3{animation-delay:-3.4s}
+  @keyframes schweb{0%,100%{translate:0 0}50%{translate:0 -11px}}
+  @media (max-width:560px){.sat.s1{left:-9%}.sat.s2{right:-11%}.sat.s3{left:-11%}.portrait .sat{font-size:10px;padding:6px 10px}}
+
+  /* Zahlen-Bühne: Kreis öffnet sich */
+  .zv{display:none}
+  .motion-on .numbers.buehne{height:100vh;height:100svh;min-height:520px;padding:0;overflow:hidden}
+  .motion-on .buehne .zv{display:flex;position:absolute;inset:0;align-items:center;justify-content:center;text-align:center;padding:0 24px;font-family:var(--serif);font-weight:600;font-size:clamp(38px,7.4vw,108px);line-height:1.08;text-wrap:balance;color:var(--ink)}
+  .zb{position:absolute;inset:0;display:flex;align-items:center;--ink:var(--panel-ink);--muted:var(--panel-muted);--line:var(--panel-line);--surface:rgba(255,255,255,.06);--bg:var(--panel);color:var(--panel-ink);
+    background:radial-gradient(60% 55% at 15% 10%,rgba(14,163,148,.42),transparent 70%),radial-gradient(55% 55% at 90% 90%,rgba(255,122,87,.34),transparent 70%),radial-gradient(60% 60% at 80% 5%,rgba(123,107,240,.34),transparent 70%),var(--panel)}
+  .zb>.wrap{width:100%}
+  .zb .sec-label{color:var(--teal)}
+  .zb .stat{backdrop-filter:blur(6px)}
+  @media (max-width:900px){.zb .stats{grid-template-columns:1fr 1fr;gap:10px}.zb .stat{padding:18px 14px}.zb .stat .fig{font-size:25px}.zb .stat .lab{font-size:11.5px}.zb h2{font-size:28px;margin-bottom:18px}}
+
+  /* Hunter/Farmer: gegenläufige Riesenschrift */
+  .kin{display:none}
+  .motion-on .kin{display:block;overflow:hidden;font-family:"Segoe UI Variable Display","Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:-.035em;font-size:clamp(46px,9vw,132px);line-height:1.04;white-space:nowrap;margin:0 0 clamp(26px,4vw,48px)}
+  .kin span{display:block;width:max-content;color:transparent;background:linear-gradient(90deg,var(--coral),var(--amber),var(--coral)) 0 0/900px 100% repeat-x;-webkit-background-clip:text;background-clip:text;will-change:transform}
+  .kin span+span{background-image:linear-gradient(90deg,var(--teal),var(--violet),var(--teal));opacity:.88}
+
+  /* Werkzeuge: am großen Bildschirm seitwärts durchscrollen */
+  .qbalken{display:none}
+  .quer.an{min-height:100vh;display:flex;flex-direction:column;justify-content:center;overflow:hidden;padding:40px 0}
+  .quer.an>.wrap{width:100%}
+  .quer.an .sticky-grid{display:block}
+  .quer.an .sticky-head{position:static}
+  .quer.an h2{max-width:34ch;font-size:clamp(28px,3vw,40px);margin-bottom:12px}
+  .quer.an .prose{max-width:92ch;font-size:15.5px}
+  .quer.an .cards{display:flex;gap:24px;width:max-content;margin-top:30px;align-items:stretch}
+  .quer.an .card{width:420px;flex:none}
+  .quer.an .qbalken{display:block;width:min(1072px,90%);height:4px;margin:30px auto 0;border-radius:4px;background:var(--line);overflow:hidden}
+  .qbalken i{display:block;height:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--teal),var(--violet),var(--coral))}
+
+  /* Prüfsiegel auf WächterScan */
+  .siegel{position:absolute;right:16px;top:16px;width:84px;height:84px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;hyphens:manual;font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:1.35;color:#087A6E;border:2px solid currentColor;box-shadow:inset 0 0 0 3px var(--surface),inset 0 0 0 4px currentColor;rotate:-12deg;padding:10px}
+  .card.ws p,.card.ws .kicker{margin-right:92px}
+
+  /* zweites Laufband gegenläufig */
+  .motion-on .mq-track{animation:none}
+  .mq.mq2{margin-top:-30px;background:var(--panel);box-shadow:none}
+
+  /* Kontakt: Funken und Puls */
+  .contact{overflow:hidden}
+  .funken{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  .contact .wrap{position:relative}
+  .fx-an .contact .big{position:relative}
+  .fx-an .contact .big .btn::after{content:"";position:absolute;inset:0;border-radius:inherit;animation:puls 2.4s ease-out infinite}
+  @keyframes puls{0%{box-shadow:0 0 0 0 rgba(14,163,148,.55)}75%,100%{box-shadow:0 0 0 22px rgba(14,163,148,0)}}
+  .lw{display:inline-block}
+</style>
+<script id="v5-js">
+(() => {
+  document.getElementById('fxBtn').addEventListener('click', () => {
+    try { localStorage.setItem('mt_fx', window.MT_RUHIG ? 'an' : 'aus'); } catch (e) {}
+    const u = new URL(location.href); u.searchParams.delete('ruhig'); u.searchParams.delete('effekte');
+    if (u.href === location.href) location.reload(); else location.replace(u.href);
+  });
+  const fxb = document.getElementById('fxBtn');
+  fxb.setAttribute('aria-pressed', String(!window.MT_RUHIG));
+  fxb.title = window.MT_RUHIG ? 'Effekte einschalten / turn effects on' : 'Effekte ausschalten / turn effects off';
+  if (!document.documentElement.classList.contains('motion-on')) return;
+  gsap.registerPlugin(ScrollTrigger);
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+
+  /* 1) Zahlen-Bühne */
+  const sec = $('.numbers'), zwrap = sec && sec.querySelector('.wrap');
+  if (zwrap) {
+    const box = document.createElement('div'); box.className = 'zb'; sec.append(box); box.append(zwrap); sec.classList.add('buehne');
+    const nums = [...sec.querySelectorAll('[data-count]')];
+    let lief = false;
+    const zaehle = () => nums.forEach(el => { const o = { v: 0 }; gsap.to(o, { v: +el.dataset.count, duration: 1.4, ease: 'power2.out', onUpdate: () => { el.textContent = Math.round(o.v); } }); });
+    const tl = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: sec, start: 'top top', end: () => '+=' + Math.round(innerHeight * 1.35), pin: true, scrub: 0.5, refreshPriority: 20, invalidateOnRefresh: true,
+      onUpdate: st => { if (st.progress > 0.45 && !lief) { lief = true; zaehle(); } else if (st.progress < 0.15) lief = false; } } });
+    tl.to(sec.querySelector('.zv'), { scale: 1.7, opacity: 0, duration: 0.45 }, 0.05)
+      .fromTo(box, { clipPath: 'circle(0% at 50% 50%)' }, { clipPath: 'circle(125% at 50% 50%)', duration: 0.65 }, 0.1)
+      .from(sec.querySelectorAll('.stat'), { y: 90, rotate: i => (i % 2 ? 7 : -7), opacity: 0, stagger: 0.07, duration: 0.25, ease: 'power2.out' }, 0.45)
+      .to({}, { duration: 0.35 });
+  }
+
+  /* 2) Werkzeuge seitwärts */
+  const quer = $('.quer');
+  if (quer) {
+    gsap.matchMedia().add('(min-width: 1024px) and (min-height: 760px)', () => {
+      quer.classList.add('an');
+      const cards = quer.querySelector('.cards');
+      const weite = () => Math.max(0, cards.scrollWidth - cards.parentElement.clientWidth);
+      const neig = gsap.quickTo(cards.querySelectorAll('.card'), 'skewX', { duration: 0.4, ease: 'power3' });
+      let t;
+      const tl = gsap.timeline({ scrollTrigger: { trigger: quer, start: 'top top', end: () => '+=' + (weite() + 300), pin: true, scrub: 0.8, refreshPriority: 10, invalidateOnRefresh: true,
+        onUpdate: st => { neig(gsap.utils.clamp(-6, 6, st.getVelocity() / -320)); clearTimeout(t); t = setTimeout(() => neig(0), 140); } } });
+      tl.to(cards, { x: () => -weite(), ease: 'none' }, 0).to(quer.querySelector('.qbalken i'), { scaleX: 1, ease: 'none' }, 0);
+      return () => { quer.classList.remove('an'); gsap.set(cards, { clearProps: 'transform' }); };
+    });
+  }
+
+  /* 3) Prüfsiegel stempelt, Stoßwelle */
+  const siegel = $('.siegel');
+  if (siegel) {
+    gsap.timeline({ scrollTrigger: { trigger: '.card.ws', start: 'top 65%', toggleActions: 'play none none reset' } })
+      .from(siegel, { scale: 3, rotate: 40, opacity: 0, duration: 0.55, ease: 'power4.in', delay: 0.35 })
+      .fromTo(siegel, { outline: '0px solid rgba(14,163,148,.7)', outlineOffset: '0px' }, { outline: '3px solid rgba(14,163,148,0)', outlineOffset: '26px', duration: 0.7, ease: 'power2.out' })
+      .fromTo('.card.ws h3', { x: -5 }, { x: 0, duration: 0.45, ease: 'elastic.out(1,.3)' }, '<');
+  }
+
+  /* 4) Hunter/Farmer-Riesenschrift */
+  $$('.kin span').forEach((z, i) => gsap.fromTo(z, { xPercent: i ? -38 : 0 }, { xPercent: i ? 0 : -38, ease: 'none', scrollTrigger: { trigger: z.closest('section'), start: 'top bottom', end: 'bottom top', scrub: 0.6 } }));
+
+  /* 5) zwei Laufbänder, die auf das Scrolltempo reagieren */
+  const mq = $('.mq');
+  if (mq) {
+    const zwei = mq.cloneNode(true); zwei.classList.add('mq2'); zwei.removeAttribute('style'); mq.after(zwei);
+    const laeufe = [gsap.to(mq.firstElementChild, { xPercent: -50, duration: 40, ease: 'none', repeat: -1 }),
+      gsap.fromTo(zwei.firstElementChild, { xPercent: -50 }, { xPercent: 0, duration: 48, ease: 'none', repeat: -1 })];
+    laeufe.forEach(l => l.totalTime(l.duration() * 50));
+    ScrollTrigger.create({ onUpdate: st => { const f = (1 + Math.min(Math.abs(st.getVelocity()) / 260, 7)) * st.direction; laeufe.forEach(l => gsap.timeline().to(l, { timeScale: f, duration: 0.2, overwrite: true }).to(l, { timeScale: st.direction, duration: 1.2 })); } });
+    [mq, zwei].forEach((m, i) => { m.addEventListener('mouseenter', () => laeufe[i].pause()); m.addEventListener('mouseleave', () => laeufe[i].resume()); });
+  }
+
+  /* 6) Merksätze leuchten Wort für Wort auf */
+  $$('.chain-note, .honest').forEach(p => {
+    const walk = n => [...n.childNodes].forEach(c => {
+      if (c.nodeType === 3) {
+        const f = document.createDocumentFragment();
+        c.textContent.split(/(\s+)/).forEach(w => { if (!w.trim()) { f.append(w); return; } const x = document.createElement('span'); x.className = 'lw'; x.textContent = w; f.append(x); });
+        c.replaceWith(f);
+      } else if (c.nodeType === 1) walk(c);
+    });
+    walk(p);
+    gsap.fromTo(p.querySelectorAll('.lw'), { opacity: 0.16 }, { opacity: 1, stagger: 0.1, ease: 'none', scrollTrigger: { trigger: p, start: 'top 90%', end: 'bottom 68%', scrub: true } });
+  });
+
+  /* 7) Funken im Kontaktbereich (dezent) */
+  const cv = $('.funken');
+  if (cv) {
+    const c = cv.getContext('2d'); let W = 0, H = 0, P = [], raf = 0;
+    const farben = ['14,163,148', '255,122,87', '123,107,240'];
+    const neu = start => ({ x: Math.random() * W, y: start ? Math.random() * H : H + 8, r: 1 + Math.random() * 2.4, v: 0.35 + Math.random() * 0.9, ph: Math.random() * 6.28, f: farben[(Math.random() * 3) | 0] });
+    const mass = () => { const r = cv.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2); W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; c.setTransform(d, 0, 0, d, 0, 0); P = Array.from({ length: W < 700 ? 28 : 60 }, () => neu(true)); };
+    const bild = () => { c.clearRect(0, 0, W, H); P.forEach((p, i) => { p.y -= p.v; p.x += Math.sin(p.ph += 0.025) * 0.4; if (p.y < -8) P[i] = neu(false); c.fillStyle = 'rgba(' + p.f + ',' + Math.max(0, Math.min(0.75, p.y / H)) + ')'; c.beginPath(); c.arc(p.x, p.y, p.r, 0, 6.283); c.fill(); }); raf = requestAnimationFrame(bild); };
+    new IntersectionObserver(e => { cancelAnimationFrame(raf); if (e[0].isIntersecting) { mass(); bild(); } }).observe(cv);
+  }
+
+  /* 8) Schlagworte ploppen auf */
+  gsap.from('.portrait .sat', { scale: 0, opacity: 0, duration: 0.8, ease: 'back.out(2.2)', stagger: 0.18, delay: 0.9, clearProps: 'transform,opacity' });
+
+  const neuMessen = () => { ScrollTrigger.sort(); ScrollTrigger.refresh(); };
+  document.fonts.ready.then(() => setTimeout(neuMessen, 60));
+  addEventListener('load', () => setTimeout(neuMessen, 120));
+  addEventListener('mt:lang', () => setTimeout(neuMessen, 80));
+})();
+</script>
 </html>
