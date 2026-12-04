@@ -1,21 +1,15 @@
 <!DOCTYPE html>
 <html lang="de">
+<head>
 <meta charset="utf-8">
-<script>
-/* Effekte: Standard folgt der Systemeinstellung, der Schalter oben (oder ?effekte / ?ruhig) übersteuert sie */
-(function(){var q=location.search,w=null;try{w=localStorage.getItem('mt_fx');}catch(e){}
-if(/[?&]effekte\b/.test(q))w='an';if(/[?&]ruhig\b/.test(q))w='aus';
-try{if(/[?&](effekte|ruhig)\b/.test(q))localStorage.setItem('mt_fx',w);}catch(e){}
-window.MT_RUHIG=w==='aus'||(w!=='an'&&matchMedia('(prefers-reduced-motion: reduce)').matches);
-if(!window.MT_RUHIG)document.documentElement.classList.add('fx-an');})();
-</script>
+<script>/* Effekte sind immer an */
+document.documentElement.classList.add('fx-an');</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Murat Tikic — Senior Key Account Manager · IT- &amp; AI-Lösungsvertrieb · DACH</title>
 <meta name="description" content="IT- und AI-Lösungsvertrieb in Wien: Neukundengewinnung und Bestandsausbau, AI-Automatisierung und Sicherheitslösungen — mit technischer Tiefe und selbst gebauten Werkzeugen.">
 <meta name="google-site-verification" content="A-XYwDyqSL-FymBUs9aH6AK4hnuq8T7VHFWNPDXQQCo" />
 <link rel="canonical" href="https://murat-tikic.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230EA394'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23fff'%3EMT%3C/text%3E%3C/svg%3E">
-<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Murat Tikic — Senior Key Account Manager · IT- &amp; AI-Lösungsvertrieb · DACH">
 <meta property="og:description" content="Vertrieb mit technischer Tiefe: AI-Automatisierung und Sicherheitslösungen. Hunter und Farmer, mit eigener Werkzeugkiste.">
@@ -34,1558 +28,459 @@ if(!window.MT_RUHIG)document.documentElement.classList.add('fx-an');})();
 {"@context":"https://schema.org","@type":"Person","name":"Murat Tikic","jobTitle":"Senior Key Account Manager","worksFor":{"@type":"Organization","name":"IVM Technical Consultants"},"url":"https://murat-tikic.github.io/","sameAs":["https://linkedin.com/in/murat-tikic"],"knowsLanguage":[{"@type":"Language","name":"German"},{"@type":"Language","name":"English"},{"@type":"Language","name":"Turkish"}],"knowsAbout":["IT Solution Sales","AI Automation","Security Solutions","Enterprise B2B Sales","New Business Development","Key Account Management","Solution Selling","Framework Agreements","Sales Automation","EU AI Act","GDPR"],"address":{"@type":"PostalAddress","addressLocality":"Wien","addressCountry":"AT"}}
 </script>
 <style>
-  :root{
-    --bg:#F9FAF8; --bg2:#F0F4F2; --surface:#FFFFFF; --ink:#14201C; --muted:#53625D;
-    --faint:#8A968F; --line:#E4EAE6;
-    --teal:#0EA394; --teal-deep:#0A8578; --coral:#FF7A57; --amber:#FFB84D; --violet:#7B6BF0;
-    --a-teal:rgba(14,163,148,.20); --a-coral:rgba(255,122,87,.18); --a-violet:rgba(123,107,240,.16);
-    --serif:"Palatino Linotype","Book Antiqua","Iowan Old Style",Georgia,serif;
-    --sans:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;
-    --mono:"Cascadia Code",Consolas,"SF Mono",ui-monospace,Menlo,monospace;
-    /* Solid "chapter" panel — deliberately theme-independent (always dark), so it reads
-       as a hard section break instead of another soft tint of the page's own bg/bg2. */
-    --panel:#12181B; --panel-surface:#1B2225; --panel-ink:#F3F6F5; --panel-muted:#AAB5B2; --panel-line:rgba(255,255,255,.10);
-  }
-  /* Dark mode intentionally disabled — Murat prefers the light version shown
-     consistently to every visitor, regardless of their OS/browser setting. */
+:root{--bg:#F9FAF8;--bg2:#F0F4F2;--surface:#fff;--ink:#14201C;--muted:#53625D;--line:#E2E9E5;
+  --teal:#0EA394;--teal-d:#087A6E;--coral:#FF7A57;--panel:#12181B;
+  --serif:"Palatino Linotype","Book Antiqua","Iowan Old Style",Georgia,serif;
+  --sans:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;
+  --mono:"Cascadia Code",Consolas,"SF Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;color-scheme:only light}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 clamp(20px,5vw,40px)}
+section{padding:clamp(56px,7.5vw,96px) 0}
+.tint{background:var(--bg2)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,3.4vw,38px);line-height:1.15;letter-spacing:-.01em}
+h3{font-size:21px;line-height:1.25}
+.label{font-family:var(--mono);font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--teal-d);margin-bottom:12px}
+.sub{color:var(--muted);font-size:16px;max-width:56ch;margin:12px 0 0}
+.head{margin-bottom:36px}
+button{font:inherit;color:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
 
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;
-    -webkit-font-smoothing:antialiased;overflow-x:hidden}
-  .wrap{max-width:1160px;margin:0 auto;padding:0 clamp(20px,5vw,44px)}
-  a{color:inherit}
+.progress{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--teal),var(--coral));z-index:50}
+.tools{position:absolute;top:14px;right:16px;z-index:20;display:flex;background:rgba(255,255,255,.86);border:1px solid var(--line);border-radius:999px;padding:3px}
+.tools button{min-width:44px;min-height:40px;border:0;background:none;border-radius:999px;font-family:var(--mono);font-size:11px;font-weight:600;color:var(--muted)}
+.tools .lang.on{background:var(--ink);color:#fff}
 
-  .aurora{position:fixed;inset:-20vh -10vw;z-index:-2;pointer-events:none;filter:blur(70px);opacity:.85}
-  .aurora span{position:absolute;border-radius:50%}
-  .b1{width:46vw;height:46vw;left:-6vw;top:2vh;background:radial-gradient(circle,var(--a-teal),transparent 68%);animation:drift1 26s ease-in-out infinite}
-  .b2{width:42vw;height:42vw;right:-8vw;top:8vh;background:radial-gradient(circle,var(--a-coral),transparent 68%);animation:drift2 32s ease-in-out infinite}
-  .b3{width:40vw;height:40vw;left:28vw;top:52vh;background:radial-gradient(circle,var(--a-violet),transparent 68%);animation:drift3 38s ease-in-out infinite}
-  @keyframes drift1{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(6vw,5vh) scale(1.12)}}
-  @keyframes drift2{0%,100%{transform:translate(0,0) scale(1.05)}50%{transform:translate(-5vw,7vh) scale(.92)}}
-  @keyframes drift3{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-4vw,-6vh) scale(1.15)}}
+/* Hero */
+.hero{position:relative;min-height:min(92svh,820px);display:flex;align-items:center;padding:96px 0 64px;overflow:hidden;isolation:isolate}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.55}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,var(--bg) 38%,rgba(249,250,248,.7) 62%,rgba(249,250,248,.25))}
+.hgrid{display:grid;grid-template-columns:1.6fr .7fr;gap:48px;align-items:center}
+.name{font-family:var(--serif);font-size:19px;font-weight:600}.name i{color:var(--coral);font-style:normal}
+.hero h1{font-size:clamp(38px,5vw,58px);line-height:1.08;letter-spacing:-.018em;margin:14px 0 0}
+.hero h1 em{font-style:normal;color:var(--teal-d);display:block}
+.hero .sub{font-size:clamp(16px,1.6vw,19px);margin-top:22px;max-width:46ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-weight:600;font-size:15px;text-decoration:none;transition:transform .2s,box-shadow .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--teal)}
+.btn.pri{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.pri:hover{box-shadow:0 14px 30px -14px rgba(20,32,28,.6)}
+.langs{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-top:22px}
+.portrait{position:relative;justify-self:end;width:min(320px,100%);aspect-ratio:1}
+.portrait .ring{position:absolute;inset:-9px;border-radius:50%;background:conic-gradient(var(--teal),transparent 35%,var(--coral) 65%,transparent 90%,var(--teal))}
+.fx-an .portrait .ring{animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+.portrait img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:50%;border:5px solid var(--bg);display:block}
+.portrait a{position:absolute;right:4%;bottom:8%;width:44px;height:44px;border-radius:12px;background:#0A66C2;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;text-decoration:none;border:2px solid var(--bg)}
 
-  .progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:50;
-    background:linear-gradient(90deg,var(--teal),var(--coral),var(--amber))}
+/* Zahlen */
+.figs{background:var(--panel);color:#F3F6F5;padding:38px 0}
+.figs .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.fig b{display:block;font-family:var(--serif);font-size:clamp(30px,3.8vw,44px);font-weight:600;line-height:1;font-variant-numeric:tabular-nums}
+.fig b small{font-size:.55em;color:var(--coral)}
+.fig>span{display:block;font-size:13px;color:#AAB5B2;margin-top:9px;line-height:1.4}
 
-  .langsw{position:fixed;top:14px;right:16px;z-index:60;display:flex;gap:4px;
-    background:color-mix(in srgb,var(--surface) 82%,transparent);backdrop-filter:blur(8px);
-    border:1px solid var(--line);border-radius:999px;padding:4px;box-shadow:0 6px 20px -10px rgba(0,0,0,.3)}
-  .lang{display:flex;align-items:center;gap:6px;border:0;background:none;cursor:pointer;
-    font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.05em;color:var(--muted);
-    padding:6px 10px;border-radius:999px;transition:background .15s ease,color .15s ease}
-  .lang svg{display:block;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.1)}
-  .lang:hover{color:var(--ink)}
-  .lang.active{background:var(--teal);color:#04120F}
+/* Kunden-Laufband */
+.logos{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.logo{flex:0 0 168px;height:112px;background:var(--surface);border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:12px}
+.logo .m{height:46px;display:flex;align-items:center;justify-content:center}
+.logo img{width:124px;max-width:100%;height:36px;object-fit:contain;filter:grayscale(1);opacity:.7;transition:filter .3s,opacity .3s}
+.logo img.tall{height:46px}
+.logo .word{font-family:var(--serif);font-size:19px;font-weight:600;color:#5b6662;transition:color .3s}
+.logo:hover img{filter:none;opacity:1}.logo:hover .word{color:var(--ink)}
+.logo .ind{display:flex;align-items:center;gap:6px;font-family:var(--mono);font-size:9.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);white-space:nowrap}
+.logo .ind svg{width:14px;height:14px;color:var(--teal-d)}
+.dup{display:none}
+.fx-an .logos .track{flex-wrap:nowrap;justify-content:flex-start;width:max-content;gap:0;animation:run 46s linear infinite}
+.fx-an .logos .logo{margin-right:12px}
+.fx-an .logos .dup{display:flex}
+.fx-an .logos:hover .track{animation-play-state:paused}
+@keyframes run{to{transform:translateX(-50%)}}
+.legal{font-size:11px;color:#6b7772;max-width:76ch;margin:20px auto 0;text-align:center;line-height:1.5}
 
-  .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;
-    color:var(--teal);font-weight:600}
-  .hero-name{font-family:var(--serif);font-weight:600;font-size:clamp(17px,1.6vw,20px);
-    letter-spacing:-.005em;color:var(--ink);margin-bottom:10px}
-  .hero-name .dot{color:var(--coral)}
-  .grad{background:linear-gradient(96deg,var(--teal),var(--violet),var(--coral),var(--teal));
-    background-size:280% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
-    animation:hue 9s ease infinite}
-  @keyframes hue{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+/* Umschalter */
+.seg{display:inline-flex;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px;gap:4px;max-width:100%}
+.seg button{border:0;background:none;border-radius:999px;min-height:42px;padding:0 20px;font-size:14px;font-weight:600;color:var(--muted)}
+.seg button[aria-selected="true"]{background:var(--ink);color:#fff}
 
-  /* HERO with agent-network canvas */
-  .hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:14vh 0 9vh;overflow:hidden}
-  .hero-bg-video{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover;pointer-events:none}
-  #net{position:absolute;inset:0;z-index:0;width:100%;height:100%;display:block}
-  .hero-scrim{position:absolute;inset:0;z-index:1;pointer-events:none;
-    background:linear-gradient(100deg,var(--bg) 20%,color-mix(in srgb,var(--bg) 45%,transparent) 50%,transparent 82%)}
-  .hero .wrap{position:relative;z-index:2}
-  .hero-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:clamp(30px,5vw,60px);align-items:center;width:100%}
-  .hero h1{font-family:var(--serif);font-weight:600;letter-spacing:-.015em;
-    font-size:clamp(40px,6.4vw,74px);line-height:1.04;margin:16px 0 0;text-wrap:balance;max-width:15ch}
-  .hero .lead{font-size:clamp(16px,1.7vw,20px);color:var(--muted);max-width:50ch;margin:24px 0 0;line-height:1.55}
-  .hero .lead b{color:var(--ink);font-weight:600}
-  .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
-  .btn{font-family:var(--sans);font-size:15px;font-weight:600;text-decoration:none;padding:14px 26px;
-    border-radius:999px;display:inline-flex;align-items:center;gap:9px;position:relative;overflow:hidden;
-    cursor:pointer;border:0;background:none;transition:transform .2s ease,box-shadow .2s ease}
-  .btn.primary{color:#04120F;background:linear-gradient(96deg,var(--teal),var(--teal-deep));
-    box-shadow:0 10px 34px -10px var(--teal)}
-  .btn.primary:hover{transform:translateY(-3px);box-shadow:0 18px 46px -12px var(--teal)}
-  .btn.ghost{border:1px solid var(--line);background:color-mix(in srgb,var(--surface) 70%,transparent);color:var(--ink)}
-  .btn.ghost:hover{transform:translateY(-3px);border-color:var(--coral);color:var(--coral)}
+/* Deal-Kette */
+.chain{display:grid;grid-template-columns:repeat(5,1fr);position:relative}
+.chain::before,.chain .fill{content:"";position:absolute;left:10%;right:10%;top:21px;height:2px;background:var(--line)}
+.chain .fill{right:auto;width:80%;background:var(--teal);transform-origin:0 50%;transform:scaleX(0);transition:transform .5s ease}
+.chain button{position:relative;z-index:1;border:0;background:none;padding:0 4px;display:flex;flex-direction:column;align-items:center;gap:10px;font-size:13.5px;font-weight:600;color:var(--muted);line-height:1.3}
+.chain .no{width:44px;height:44px;border-radius:50%;background:var(--surface);border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-family:var(--mono);transition:.3s}
+.chain button.done .no{border-color:var(--teal);color:var(--teal-d)}
+.chain button[aria-selected="true"]{color:var(--ink)}
+.chain button[aria-selected="true"] .no{background:var(--teal);border-color:var(--teal);color:#fff;box-shadow:0 0 0 6px rgba(14,163,148,.16)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,30px);margin-top:24px}
+.box p{margin:8px 0 0;color:var(--muted);font-size:15.5px;max-width:68ch}
+.js .pane:not(.on){display:none}
+.fx-an .pane.on{animation:in .4s ease}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
 
-  .portrait{justify-self:end;position:relative;width:clamp(260px,31vw,376px);aspect-ratio:1;
-    animation:float 7s ease-in-out infinite}
-  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-  .portrait .ring{position:absolute;inset:-14px;border-radius:50%;
-    background:conic-gradient(from 0deg,var(--teal),var(--violet),var(--coral),var(--amber),var(--teal));
-    animation:spin 16s linear infinite;opacity:.9}
-  @keyframes spin{to{transform:rotate(360deg)}}
-  .portrait .frame{position:absolute;inset:4px;border-radius:50%;overflow:hidden;background:#f4f4f5;
-    box-shadow:0 22px 60px -18px rgba(0,0,0,.42)}
-  .portrait .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;display:block}
-  .portrait .badge{position:absolute;bottom:1%;left:50%;transform:translateX(-50%);z-index:3;background:var(--surface);
-    border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-family:var(--mono);font-size:11px;
-    color:var(--ink);white-space:nowrap;box-shadow:0 8px 24px -10px rgba(0,0,0,.35)}
-  .portrait .badge b{color:var(--teal)}
-  .portrait .li{position:absolute;bottom:10%;right:3%;z-index:4;width:40px;height:40px;border-radius:12px;
-    background:#0A66C2;display:flex;align-items:center;justify-content:center;text-decoration:none;
-    border:2px solid var(--bg);box-shadow:0 8px 20px -6px rgba(10,102,194,.75);transition:transform .18s ease,box-shadow .18s ease}
-  .portrait .li:hover{transform:translateY(-2px) scale(1.07);box-shadow:0 12px 26px -6px rgba(10,102,194,.9)}
-  .portrait .li svg{width:21px;height:21px;fill:#fff;display:block}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.mode{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:18px;padding:26px}
+.mode .tagline{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.mode h3{margin:6px 0 8px;font-size:25px}
+.mode p{margin:0;font-size:14.5px;color:var(--muted)}
 
-  section{padding:clamp(60px,9vw,116px) 0;position:relative}
-  .tint{background:linear-gradient(180deg,transparent,var(--bg2) 12%,var(--bg2) 88%,transparent)}
-  .sec-label{font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;
-    color:var(--teal);margin-bottom:22px;display:flex;align-items:center;gap:12px}
-  .sec-label::before{content:"";width:28px;height:2px;border-radius:2px;
-    background:linear-gradient(90deg,var(--teal),var(--coral))}
+/* Werdegang */
+.years{display:flex;gap:6px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:thin}
+.years button{flex:1 0 128px;text-align:left;background:none;border:0;border-top:3px solid var(--line);padding:12px 8px 4px 0;transition:border-color .25s}
+.years small{display:block;font-family:var(--mono);font-size:11px;color:var(--teal-d)}
+.years span{display:block;font-weight:600;font-size:13.5px;line-height:1.3;color:var(--muted);margin-top:4px}
+.years button:hover{border-color:var(--teal)}
+.years button[aria-selected="true"]{border-color:var(--coral)}
+.years button[aria-selected="true"] span{color:var(--ink)}
+.station{min-height:200px;margin-top:10px}
+.station .when{font-family:var(--mono);font-size:12px;color:var(--teal-d)}
+.station h3{margin-top:6px}
+.station .proof{border-left:3px solid var(--coral);padding-left:14px;font-weight:600;color:var(--ink);margin-top:16px}
 
-  /* ---- PANEL — a flat, fully opaque "chapter" background instead of another soft
-     tint. Blocks the fixed aurora blur completely (no fade at the edges), so scrolling
-     into one of these reads as a hard cut, not a continuation of the same wash. Text/
-     labels swap to the panel-specific tokens; the teal/coral/violet accents stay the
-     same hue so it's still unmistakably the same site, just a bolder page. ---- */
-  /* Redefine the core tokens inside .panel instead of re-fighting every descendant
-     selector's specificity one by one (.node .t, .prose b, .card, .stat, … all already
-     read var(--ink)/--muted/--line/--bg/--surface — scoping those four names is enough
-     for the whole subtree to relabel itself, with nothing left that can be missed). */
-  .panel{--ink:var(--panel-ink);--muted:var(--panel-muted);--line:var(--panel-line);
-    --surface:var(--panel-surface);--bg:var(--panel);--bg2:var(--panel-surface);
-    background:var(--panel);color:var(--panel-ink)}
+/* Projekte */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px;transition:transform .25s,box-shadow .25s,border-color .25s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-4px);border-color:var(--teal);box-shadow:0 22px 40px -28px rgba(0,0,0,.4)}
+.fx-an .card::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(260px circle at var(--mx,50%) var(--my,0),rgba(14,163,148,.12),transparent 65%);opacity:0;transition:opacity .3s}
+.fx-an .card:hover::after{opacity:1}
+.card .kick{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-d)}
+.card h3{margin:8px 0}
+.card p{margin:0;font-size:14.5px;color:var(--muted)}
+details summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:13.5px;font-weight:600;color:var(--teal-d)}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";font-size:18px;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+.card details{margin-top:8px;position:relative;z-index:1}
+.more{margin-top:22px;font-size:14px;color:var(--muted);max-width:80ch}
+.more b{color:var(--ink)}
+.quote{font-family:var(--serif);font-style:italic;font-size:clamp(21px,2.6vw,29px);border-left:3px solid var(--coral);padding-left:20px;margin:40px 0 0;max-width:34ch;line-height:1.35}
 
-  /* ---- STICKY-HEAD — used on a couple of the longer sections only (career arc, built
-     tools): the label/heading pins in place while the body content beside it scrolls,
-     so there's always a fixed anchor to read against instead of everything drifting past
-     at the same speed. Desktop only — a two-column pin doesn't translate to a stacked
-     mobile layout, so it just becomes a normal static block under 900px. ---- */
-  .sticky-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,64px);align-items:start}
-  .sticky-head{position:sticky;top:88px;align-self:start}
-  .sticky-head h2{margin-bottom:16px}
-  .sticky-grid .arc{grid-template-columns:repeat(2,1fr);row-gap:28px}
-  .sticky-grid .arc::before{display:none}
-  .sticky-grid .cards{grid-template-columns:1fr;gap:16px}
-  @media (max-width:900px){
-    .sticky-grid{display:block}
-    .sticky-head{position:static}
-    .sticky-grid .arc{grid-template-columns:1fr 1fr}
-  }
-  h2{font-family:var(--serif);font-weight:600;font-size:clamp(28px,4.4vw,44px);line-height:1.12;
-    margin:0 0 26px;letter-spacing:-.01em;text-wrap:balance;max-width:22ch}
-  .prose{font-size:clamp(16px,1.35vw,18px);color:var(--muted);max-width:65ch;line-height:1.72}
-  .prose p{margin:0 0 18px}.prose p:last-child{margin:0}
-  .prose b{color:var(--ink);font-weight:600}
-  .prose .hl{color:var(--teal);font-weight:600}
-  .split{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,64px);align-items:start}
+/* Werkzeugkasten */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-family:var(--mono);font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:7px 12px}
+.fx-an .pane.on .chips span{animation:in .45s ease backwards;animation-delay:calc(var(--i)*35ms)}
+.certs{margin-top:20px}
+.certs ul{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.certs li>*{display:inline-flex;align-items:center;min-height:44px;gap:8px;font-family:var(--mono);font-size:11.5px;border:1px solid var(--line);border-radius:8px;padding:0 12px;background:var(--surface);text-decoration:none}
+.certs a:hover{border-color:var(--teal);color:var(--teal-d)}
+.certs a::after{content:"↗"}
+.role{font-size:14px;color:var(--muted);margin:18px 0 0;max-width:70ch}
 
-  .pullquote{font-family:var(--serif);font-size:clamp(22px,3.1vw,34px);line-height:1.3;color:var(--ink);
-    font-style:italic;border-left:3px solid var(--coral);padding-left:26px;text-wrap:balance;max-width:24ch}
-  .pullquote .hl{color:var(--teal);font-style:normal;font-weight:600}
-  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,60px);align-items:center}
+.contact{background:var(--panel);color:#fff;text-align:center}
+.contact p{color:#AAB5B2;margin:14px auto 28px;max-width:46ch}
+.contact .btn{background:var(--teal);border-color:var(--teal);color:#04120F}
+footer{padding:26px 20px;text-align:center;font-family:var(--mono);font-size:11px;color:#6b7772}
 
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-  .stat{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px 22px;
-    position:relative;overflow:hidden;transition:transform .2s ease,box-shadow .2s ease}
-  .stat:hover{transform:translateY(-4px);box-shadow:0 16px 40px -20px rgba(0,0,0,.35)}
-  .stat::before{content:"";position:absolute;left:0;top:0;height:100%;width:4px;
-    background:linear-gradient(180deg,var(--teal),var(--coral))}
-  .stat .fig{font-family:var(--mono);font-weight:600;font-size:clamp(28px,4vw,42px);line-height:1;
-    letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--ink)}
-  .stat .fig .u{color:var(--coral);font-size:.6em}
-  .stat .lab{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.4}
+.fx-an.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.fx-an.js .rv.in{opacity:1;transform:none}
 
-  .arc{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;position:relative;margin-top:12px}
-  .arc::before{content:"";position:absolute;left:9px;right:9px;top:9px;height:2px;
-    background:linear-gradient(90deg,var(--faint),var(--teal) 55%,var(--coral))}
-  .node{position:relative;padding-top:34px;opacity:0;transform:translateY(16px);
-    transition:opacity .6s ease,transform .6s ease}
-  .node::before{content:"";position:absolute;top:2px;left:0;width:16px;height:16px;border-radius:50%;
-    background:var(--bg);border:2px solid var(--teal);box-shadow:0 0 0 4px var(--bg)}
-  .node.dest::before{background:var(--coral);border-color:var(--coral);box-shadow:0 0 0 4px var(--bg),0 0 20px var(--coral)}
-  .node .yr{font-family:var(--mono);font-size:12px;color:var(--teal);font-variant-numeric:tabular-nums}
-  .node.dest .yr{color:var(--coral)}
-  .node .t{font-weight:600;font-size:16px;margin-top:8px;color:var(--ink)}
-  .node .d{font-size:13.5px;color:var(--muted);margin-top:6px;line-height:1.45}
-  .reveal.in .node{opacity:1;transform:none}
-  .reveal.in .node:nth-child(2){transition-delay:.1s}
-  .reveal.in .node:nth-child(3){transition-delay:.2s}
-  .reveal.in .node:nth-child(4){transition-delay:.3s}
+dialog{border:1px solid var(--line);border-radius:20px;padding:28px;width:min(460px,calc(100% - 32px));max-height:92vh;color:var(--ink);background:var(--surface)}
+dialog::backdrop{background:rgba(8,14,12,.6);backdrop-filter:blur(4px)}
+dialog .x{position:absolute;top:8px;right:10px;border:0;background:none;font-size:26px;width:44px;height:44px;color:var(--muted)}
+dialog h3{margin-bottom:18px;padding-right:30px}
+#contactForm{display:flex;flex-direction:column;gap:12px}
+#contactForm label{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:600}
+#contactForm input,#contactForm textarea{font:400 16px var(--sans);min-height:44px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;resize:vertical}
 
-  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  .card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px;
-    position:relative;transition:transform .22s ease,box-shadow .22s ease;overflow:hidden}
-  .card::after{content:"";position:absolute;inset:0;border-radius:20px;padding:1px;pointer-events:none;
-    background:linear-gradient(140deg,var(--teal),transparent 40%,transparent 60%,var(--coral));
-    -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
-    -webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .22s ease}
-  .card:hover{transform:translateY(-6px);box-shadow:0 24px 50px -26px rgba(0,0,0,.4)}
-  .card:hover::after{opacity:1}
-  .card .kicker{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
-    color:var(--teal);margin-bottom:14px}
-  .card h3{font-family:var(--serif);font-size:22px;margin:0 0 10px;font-weight:600;color:var(--ink)}
-  .card p{font-size:14px;color:var(--muted);margin:0 0 14px;line-height:1.58}
-  .card .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-  .tag{font-family:var(--mono);font-size:10.5px;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:3px 8px}
-
-  /* ---- CLIENT PORTFOLIO — each client is a card carrying two facts: who (the logo)
-     and which industry (icon + label). The industry line is the actual argument of this
-     section: the same person sold into rail, construction, pharma, FMCG, sport and
-     fashion, so the breadth is the proof, not any single name. Logos keep their own
-     brand colours on a neutral tile; the icon row below is monochrome so it reads as
-     our annotation rather than part of the client's brand. ---- */
-  .pf-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-  .pf{background:var(--surface);border:1px solid var(--line);border-radius:16px;
-    padding:20px 18px 14px;display:flex;flex-direction:column;gap:14px;
-    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
-  .pf:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--teal) 45%,var(--line));
-    box-shadow:0 18px 40px -24px rgba(0,0,0,.42)}
-  .pf .shot{flex:1;display:flex;align-items:center;justify-content:center;min-height:52px}
-  .pf .shot img{max-height:38px;max-width:100%;width:auto;object-fit:contain;display:block}
-  .pf .shot img[src*="lindt"],.pf .shot img[src*="off-white"]{max-height:50px}
-  .pf .shot .wordmark{font-family:var(--serif);font-size:19px;font-weight:600;color:var(--ink);
-    letter-spacing:-.01em;text-align:center;line-height:1.15}
-  .pf .biz{display:flex;align-items:center;gap:9px;border-top:1px solid var(--line);padding-top:12px;
-    font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;color:var(--muted);text-transform:uppercase}
-  .pf .biz svg{width:19px;height:19px;flex:none;color:var(--teal)}
-  .pf-note{font-family:var(--mono);font-size:12px;color:var(--faint);margin-top:20px;letter-spacing:.03em}
-
-  /* ---- HUNTER / FARMER — a deliberate pair, not a card grid: the whole point is that
-     these are two opposite motions (win new / grow existing) held by one person, so they
-     sit side by side at equal weight with a mirrored accent (coral = hunt, teal = grow). ---- */
-  .modes{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-  .mode{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:clamp(26px,3vw,36px);
-    position:relative;overflow:hidden}
-  .mode::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--mode-c)}
-  .mode.hunt{--mode-c:var(--coral)}
-  .mode.farm{--mode-c:var(--teal)}
-  .mode .mh{display:flex;align-items:center;gap:13px;margin-bottom:6px}
-  .mode .mh svg{width:26px;height:26px;color:var(--mode-c);flex:none}
-  .mode .mh h3{font-family:var(--serif);font-size:clamp(23px,2.6vw,29px);font-weight:600;margin:0;color:var(--ink)}
-  .mode .mrole{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
-    color:var(--mode-c);margin-bottom:16px}
-  .mode > p{font-size:15px;color:var(--muted);line-height:1.62;margin:0 0 20px}
-  .mode ul{list-style:none;margin:0 0 22px;padding:0;display:flex;flex-direction:column;gap:9px}
-  .mode li{font-size:14px;color:var(--muted);line-height:1.5;padding-left:20px;position:relative}
-  .mode li::before{content:"";position:absolute;left:0;top:8px;width:7px;height:7px;border-radius:2px;
-    background:var(--mode-c);opacity:.75}
-  .mode .mproof{border-top:1px solid var(--line);padding-top:16px}
-  .mode .mproof .fig{font-family:var(--mono);font-weight:600;font-size:clamp(22px,2.6vw,30px);
-    color:var(--mode-c);font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.02em;
-    white-space:nowrap;margin-bottom:9px}
-  .mode .mproof .lab{font-size:12.5px;color:var(--muted);line-height:1.45}
-
-  /* ---- CHAIN — genuinely a sequence (a deal runs through these stages in order), which
-     is why this one earns numbered steps where the rest of the page avoids them. ---- */
-  .chain{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:8px}
-  .chain .step{position:relative;padding:0 16px 0 0}
-  .chain .step::before{content:"";position:absolute;left:0;top:13px;right:0;height:2px;
-    background:linear-gradient(90deg,var(--teal),color-mix(in srgb,var(--teal) 30%,transparent))}
-  /* The last station ends the chain — a trailing line would promise a sixth step. */
-  .chain .step:last-child::before{display:none}
-  .chain .no{position:relative;z-index:1;width:28px;height:28px;border-radius:50%;background:var(--bg);
-    border:2px solid var(--teal);display:flex;align-items:center;justify-content:center;
-    font-family:var(--mono);font-size:12px;font-weight:600;color:var(--teal)}
-  .chain .step:last-child .no{border-color:var(--coral);color:var(--coral)}
-  .chain .st{font-weight:600;font-size:15px;color:var(--ink);margin:16px 0 7px;line-height:1.3}
-  .chain .sd{font-size:13.5px;color:var(--muted);line-height:1.5;padding-right:10px}
-  .chain-note{margin-top:32px;font-size:clamp(16px,1.6vw,19px);color:var(--ink);max-width:60ch;line-height:1.6}
-  .chain-note b{color:var(--teal)}
-
-  /* ---- DEPTH — a flat tag cloud claims everything equally, which reads as noise to a
-     technical reader. These three bands say how deep each group actually goes: daily
-     driver, reach for it when the job needs it, professional ground knowledge. The
-     accent fades band by band so the hierarchy is visible before a word is read. ---- */
-  .depth{display:flex;flex-direction:column;gap:30px}
-  .band{display:grid;grid-template-columns:minmax(190px,.28fr) 1fr;gap:clamp(16px,3vw,40px);
-    align-items:start;padding-top:22px;border-top:2px solid var(--band-c)}
-  .band.d1{--band-c:var(--teal)}
-  .band.d2{--band-c:color-mix(in srgb,var(--teal) 45%,transparent)}
-  .band.d3{--band-c:var(--line)}
-  .band .bt{font-weight:600;font-size:16.5px;color:var(--ink);margin-bottom:7px}
-  .band .bd{font-size:13px;color:var(--muted);line-height:1.5}
-  .band .chips{display:flex;flex-wrap:wrap;gap:7px;align-content:flex-start}
-  .band .chip{font-family:var(--mono);font-size:11.5px;color:var(--ink);background:var(--surface);
-    border:1px solid var(--line);border-radius:7px;padding:5px 11px;line-height:1.35}
-  .band.d1 .chip{border-color:color-mix(in srgb,var(--teal) 40%,var(--line));
-    color:var(--ink);font-weight:600}
-  .band.d3 .chip{color:var(--muted);background:transparent}
-
-  .certs{margin-top:clamp(40px,5vw,60px);border-top:1px solid var(--line);padding-top:26px}
-  .certs .cl{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;
-    color:var(--teal);margin-bottom:14px}
-  .cert-row{display:flex;flex-wrap:wrap;gap:9px}
-  .cert{font-family:var(--mono);font-size:11.5px;color:var(--ink);text-decoration:none;
-    border:1px solid color-mix(in srgb,var(--teal) 42%,var(--line));border-radius:8px;
-    padding:8px 13px;display:inline-flex;align-items:center;gap:8px;
-    transition:border-color .18s ease,transform .18s ease,color .18s ease}
-  .cert:hover,.cert:focus-visible{border-color:var(--teal);color:var(--teal);transform:translateY(-2px)}
-  .cert svg{width:14px;height:14px;flex:none;color:var(--teal)}
-  .honest{margin-top:34px;font-size:15px;color:var(--muted);line-height:1.65;max-width:62ch;
-    border-left:2px solid var(--coral);padding-left:18px}
-  .honest b{color:var(--ink);font-weight:600}
-  @media (max-width:760px){.band{grid-template-columns:1fr;gap:14px}}
-
-  @media (max-width:1000px){.pf-grid{grid-template-columns:repeat(3,1fr)}
-    .chain{grid-template-columns:repeat(2,1fr);gap:26px 0}
-    .chain .step:nth-child(2)::before{background:linear-gradient(90deg,var(--teal),transparent)}}
-  @media (max-width:720px){.modes{grid-template-columns:1fr}}
-  @media (max-width:560px){.pf-grid{grid-template-columns:repeat(2,1fr);gap:10px}
-    .pf{padding:16px 14px 12px}.pf .shot img{max-height:30px}
-    .chain{grid-template-columns:1fr;gap:22px}
-    .chain .step::before{display:none}}
-
-  .diffs{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-  .diff{border-top:2px solid var(--line);padding-top:22px;transition:border-color .3s ease}
-  .diff:hover{border-color:var(--teal)}
-  .diff .n{font-family:var(--mono);font-size:13px;color:var(--coral)}
-  .diff h3{font-family:var(--serif);font-size:21px;margin:12px 0 10px;font-weight:600;color:var(--ink)}
-  .diff p{font-size:14.5px;color:var(--muted);margin:0;line-height:1.62}
-
-  .contact{text-align:center}
-  .contact h2{margin:0 auto 18px;max-width:22ch}
-  .contact .csub{font-size:clamp(15px,1.4vw,17.5px);color:var(--muted);max-width:52ch;margin:0 auto 30px;line-height:1.6}
-  .contact .big{display:flex;justify-content:center}
-  .contact .big .btn{font-size:16px;padding:16px 34px}
-
-  footer{border-top:1px solid var(--line);padding:30px 0;font-family:var(--mono);font-size:11px;
-    color:var(--faint);letter-spacing:.05em;text-align:center}
-
-  .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
-  .reveal.in{opacity:1;transform:none}
-
-  .modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
-  .modal.open{display:flex}
-  .modal-overlay{position:absolute;inset:0;background:rgba(8,14,12,.55);backdrop-filter:blur(4px)}
-  .modal-card{position:relative;z-index:1;width:min(480px,100%);background:var(--surface);
-    border:1px solid var(--line);border-radius:20px;padding:30px;box-shadow:0 30px 80px -30px rgba(0,0,0,.5);
-    animation:pop .3s cubic-bezier(.2,.8,.2,1);max-height:92vh;overflow:auto}
-  @keyframes pop{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
-  .modal-x{position:absolute;top:12px;right:14px;background:none;border:0;font-size:26px;line-height:1;color:var(--faint);cursor:pointer;padding:4px}
-  .modal-x:hover{color:var(--ink)}
-  .modal-card h3{font-family:var(--serif);font-size:24px;margin:10px 0 8px;color:var(--ink);font-weight:600}
-  .modal-sub{font-size:13px;color:var(--muted);margin:0 0 20px;line-height:1.5}
-  .modal-card-sm{width:min(320px,100%);padding:28px 26px;text-align:center}
-  .modal-sent{font-size:15px;color:var(--ink);font-weight:600;margin:0 0 20px;line-height:1.5}
-  .modal-card-sm .btn{width:100%;justify-content:center}
-  #contactForm{display:flex;flex-direction:column;gap:14px}
-  #contactForm label{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:600;color:var(--ink);text-transform:uppercase;letter-spacing:.04em}
-  #contactForm input,#contactForm textarea{font-family:var(--sans);font-size:14px;color:var(--ink);background:var(--bg2);
-    border:1px solid var(--line);border-radius:10px;padding:11px 13px;width:100%;resize:vertical;font-weight:400;text-transform:none;letter-spacing:0;transition:border-color .18s ease,box-shadow .18s ease}
-  #contactForm input:focus,#contactForm textarea:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px var(--a-teal)}
-  #contactForm button{margin-top:8px;justify-content:center}
-
-  @media (prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto}
-    html:not(.fx-an) .aurora span,html:not(.fx-an) .grad,html:not(.fx-an) .portrait,html:not(.fx-an) .portrait .ring,html:not(.fx-an) .modal-card{animation:none!important}
-    html:not(.fx-an) .reveal,html:not(.fx-an) .node{opacity:1!important;transform:none!important;transition:none!important}
-  }
-  @media (max-width:900px){
-    .hero-grid{grid-template-columns:1fr;gap:40px}
-    .portrait{order:-1;justify-self:center}
-    /* The scrim's left-to-right gradient was tuned for the two-column desktop layout
-       (light zone under the text column, fading out under the photo column). Stacked
-       mobile layout puts full-width text under the photo instead, so it needs its own
-       top-to-bottom fade for the same contrast guarantee. */
-    .hero-scrim{background:linear-gradient(180deg,transparent 0%,var(--bg) 34%,var(--bg) 100%)}
-    .split,.story-grid{grid-template-columns:1fr;gap:26px}
-    .stats{grid-template-columns:repeat(2,1fr)}
-    .cards{grid-template-columns:1fr}
-    .diffs{grid-template-columns:1fr}
-    .arc{grid-template-columns:1fr 1fr;row-gap:32px}.arc::before{display:none}
-  }
-  @media (max-width:520px){.stats{grid-template-columns:1fr}.arc{grid-template-columns:1fr}}
+@media (max-width:860px){
+  .hero{min-height:0;padding-top:84px}
+  .hero::after{background:linear-gradient(180deg,rgba(249,250,248,.5),var(--bg) 40%)}
+  .hgrid{grid-template-columns:1fr;gap:26px}
+  .portrait{order:-1;justify-self:start;width:132px}
+  .portrait .ring{inset:-6px}.portrait img{border-width:3px}
+  .portrait a{width:36px;height:36px;font-size:16px;right:-8px;bottom:0}
+  .hero h1{font-size:clamp(34px,9.4vw,46px)}
+  .figs .wrap{grid-template-columns:1fr 1fr}
+  .cards,.modes{grid-template-columns:1fr}
+  .chain button .t{display:none}
+  .seg button{padding:0 12px;font-size:13px}
+  .station{min-height:260px}
+  .years{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible;gap:8px 6px}
+  .years span{font-size:11.5px;hyphens:auto}
+  .years button{border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:8px}
+  .years button[aria-selected="true"]{border-color:var(--coral);box-shadow:inset 0 0 0 1px var(--coral)}
+}
+@media (max-width:560px){
+  html:not(.fx-an) .logos .track{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:0 16px}
+  html:not(.fx-an) .logos .logo{height:92px;padding:8px 4px;gap:6px}
+  html:not(.fx-an) .logos .ind{font-size:8.5px;white-space:normal;text-align:center;line-height:1.3}
+  html:not(.fx-an) .logos .ind svg{display:none}
+  html:not(.fx-an) .logos .word{font-size:15px}
+}
+@media print{.rv{opacity:1!important;transform:none!important}}
 </style>
-
+</head>
+<body>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><defs><symbol id="i-train-front" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3.1V7a4 4 0 0 0 8 0V3.1" /> <path d="m9 15-1-1" /> <path d="m15 15 1-1" /> <path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z" /> <path d="m8 19-2 3" /> <path d="m16 19 2 3" /></symbol><symbol id="i-shield-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></symbol><symbol id="i-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /></symbol><symbol id="i-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" /> <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" /> <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" /> <path d="M4 22h16" /> <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" /> <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></symbol><symbol id="i-car-front" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8" /> <path d="M7 14h.01" /> <path d="M17 14h.01" /> <rect width="18" height="8" x="3" y="10" rx="2" /> <path d="M5 18v2" /> <path d="M19 18v2" /></symbol><symbol id="i-heart-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /> <path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27" /></symbol><symbol id="i-candy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 7v10.9" /> <path d="M14 6.1V17" /> <path d="M16 7V3a1 1 0 0 1 1.707-.707 2.5 2.5 0 0 0 2.152.717 1 1 0 0 1 1.131 1.131 2.5 2.5 0 0 0 .717 2.152A1 1 0 0 1 21 8h-4" /> <path d="M16.536 7.465a5 5 0 0 0-7.072 0l-2 2a5 5 0 0 0 0 7.07 5 5 0 0 0 7.072 0l2-2a5 5 0 0 0 0-7.07" /> <path d="M8 17v4a1 1 0 0 1-1.707.707 2.5 2.5 0 0 0-2.152-.717 1 1 0 0 1-1.131-1.131 2.5 2.5 0 0 0-.717-2.152A1 1 0 0 1 3 16h4" /></symbol><symbol id="i-hammer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-9.373 9.373a1 1 0 0 1-3.001-3L12 9" /> <path d="m18 15 4-4" /> <path d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172v-.344a2 2 0 0 0-.586-1.414l-1.657-1.657A6 6 0 0 0 12.516 3H9l1.243 1.243A6 6 0 0 1 12 8.485V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5" /></symbol><symbol id="i-shirt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z" /></symbol><symbol id="i-cup-soda" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 8 1.75 12.28a2 2 0 0 0 2 1.72h4.54a2 2 0 0 0 2-1.72L18 8" /> <path d="M5 8h14" /> <path d="M7 15a6.47 6.47 0 0 1 5 0 6.47 6.47 0 0 0 5 0" /> <path d="m12 8 1-6h2" /></symbol><symbol id="i-dices" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect width="12" height="12" x="2" y="10" rx="2" ry="2" /> <path d="m17.92 14 3.5-3.5a2.24 2.24 0 0 0 0-3l-5-4.92a2.24 2.24 0 0 0-3 0L10 6" /> <path d="M6 18h.01" /> <path d="M10 14h.01" /> <path d="M15 6h.01" /> <path d="M18 9h.01" /></symbol><symbol id="i-crosshair" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /> <line x1="22" x2="18" y1="12" y2="12" /> <line x1="6" x2="2" y1="12" y2="12" /> <line x1="12" x2="12" y1="6" y2="2" /> <line x1="12" x2="12" y1="22" y2="18" /></symbol><symbol id="i-sprout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3" /> <path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" /> <path d="M5 21h14" /></symbol><symbol id="i-badge-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="m16 9-5.5 5.5L8 12" /></symbol></defs></svg>
-
-<div class="progress" id="progress"></div>
-
-<div class="langsw" role="group" aria-label="Sprache / Language">
-  <button class="lang" data-lang="de" aria-label="DE – Deutsch">
-    <svg width="18" height="12" viewBox="0 0 5 3" aria-hidden="true"><rect width="5" height="3" fill="#FFCE00"/><rect width="5" height="2" fill="#DD0000"/><rect width="5" height="1" fill="#000"/></svg>DE
-  </button>
-  <button class="lang" data-lang="en" aria-label="EN – English">
-    <svg width="18" height="12" viewBox="0 0 60 30" aria-hidden="true"><rect width="60" height="30" fill="#012169"/><path d="M0,0 60,30 M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30 M60,0 0,30" stroke="#C8102E" stroke-width="4"/><path d="M30,0 30,30 M0,15 60,15" stroke="#fff" stroke-width="10"/><path d="M30,0 30,30 M0,15 60,15" stroke="#C8102E" stroke-width="6"/></svg>EN
-  </button>
-  <button class="fxbtn" type="button" id="fxBtn"><i aria-hidden="true">✦</i><span data-i18n="fx">Effekte</span></button>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="tools">
+  <button class="lang" data-lang="de" type="button">DE</button>
+  <button class="lang" data-lang="en" type="button">EN</button>
 </div>
 
-<div class="aurora" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
-
 <header class="hero">
-  <video class="hero-bg-video" autoplay muted loop playsinline aria-hidden="true">
-    <source src="assets/hero-bg.mp4" type="video/mp4">
-  </video>
-  <canvas id="net" aria-hidden="true"></canvas>
-  <div class="hero-scrim" aria-hidden="true"></div>
-  <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <div class="hero-name">Murat Tikic<span class="dot">.</span></div>
-        <div class="eyebrow" data-i18n="hero_eyebrow">Senior Key Account Manager · IT- &amp; AI-Lösungsvertrieb · DACH</div>
-        <h1 data-i18n="hero_h1">Hunter und Farmer. <span class="grad">Mit eigener Werkzeugkiste.</span></h1>
-        <p class="lead" data-i18n="hero_roles" style="margin-bottom:10px">Hunter im Neugeschäft, Farmer im Account-Ausbau. Titel je nach Arbeitgeber: Account Director, Key Account Manager.</p>
-        <p class="lead" data-i18n="hero_bridge">B2B-Vertrieb mit technischer Tiefe: Bedarf verstehen, Rahmen- und Werkverträge schließen, AI-Automatisierung und Sicherheitslösungen vertreiben. <b>Seit 2025 baue ich eigene Werkzeuge für diese Arbeit</b> — und kann deshalb mit Technik und Fachbereich auf Augenhöhe sprechen.</p>
-        <div style="display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px" aria-label="Sprachen">
-          <span class="tag" data-i18n="lang_de">Deutsch · Muttersprache</span><span class="tag" data-i18n="lang_en">Englisch · fließend</span><span class="tag" data-i18n="lang_tr">Türkisch · Muttersprache</span>
-        </div>
-        <div class="cta">
-          <button class="btn primary js-contact" type="button" data-i18n="btn_talk">Kontakt aufnehmen</button>
-          <a class="btn ghost" href="#werdegang" data-i18n="btn_path">Zum Werdegang ↓</a>
-        </div>
+  <video muted loop playsinline aria-hidden="true" preload="metadata"><source src="assets/hero-bg.mp4" type="video/mp4"></video>
+  <div class="wrap hgrid">
+    <div>
+      <div class="name">Murat Tikic<i>.</i></div>
+      <div class="label" style="margin:8px 0 0" data-en="Senior Key Account Manager · IT &amp; AI Solution Sales · DACH">Senior Key Account Manager · IT- &amp; AI-Lösungsvertrieb · DACH</div>
+      <h1 data-en="Hunter and farmer.<em>With my own toolkit.</em>">Hunter und Farmer.<em>Mit eigener Werkzeugkiste.</em></h1>
+      <p class="sub" data-en="7+ years of B2B sales. I sell AI automation and security solutions, and since 2025 I have been building my own tools for that work.">7+ Jahre B2B-Vertrieb. Ich vertreibe AI-Automatisierung und Sicherheitslösungen und baue seit 2025 eigene Werkzeuge für diese Arbeit.</p>
+      <div class="cta">
+        <button class="btn pri js-contact" type="button" data-en="Get in touch">Kontakt aufnehmen</button>
+        <a class="btn" href="#werdegang" data-en="Career path">Werdegang</a>
       </div>
-      <div class="portrait">
-        <div class="ring"></div>
-        <span class="sat s1" data-i18n="sat1">AI-Automatisierung</span><span class="sat s2" data-i18n="sat2">Security-Lösungen</span><span class="sat s3">IT-Consulting</span>
-        <div class="frame"><img src="assets/portrait.webp" width="820" height="820" alt="Murat Tikic, Portrait" decoding="async"></div>
-        <div class="badge" data-i18n="badge"><b>7+ Jahre</b> B2B-Vertrieb</div>
-        <a class="li" href="https://linkedin.com/in/murat-tikic" target="_blank" rel="noopener" aria-label="LinkedIn-Profil von Murat Tikic">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
-        </a>
-      </div>
+      <div class="langs" data-en="German · Turkish (native) · English (fluent) · Vienna">Deutsch · Türkisch (Muttersprache) · Englisch (fließend) · Wien</div>
+    </div>
+    <div class="portrait">
+      <div class="ring"></div>
+      <img src="assets/portrait.webp" width="820" height="820" alt="Murat Tikic, Portrait">
+      <a href="https://linkedin.com/in/murat-tikic" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
     </div>
   </div>
 </header>
 
 <main>
+<div class="figs" id="figs">
+  <div class="wrap">
+    <div class="fig"><b>€<span data-count="5">5</span><small>M+</small></b><span data-en="DACH business (Elevate)">DACH-Geschäft (Elevate)</span></div>
+    <div class="fig"><b>~€<span data-count="500">500</span><small>K</small></b><span data-en="revenue in existing accounts (IVM)">Umsatz Bestandskunden (IVM)</span></div>
+    <div class="fig"><b>€<span data-count="300">300</span><small>K</small></b><span data-en="new branch built from zero (Adecco)">Niederlassung von null aufgebaut (Adecco)</span></div>
+    <div class="fig"><b>~<span data-count="2">2</span></b><span data-en="new customers per month via outbound (IVM)">Neukunden pro Monat per Outbound (IVM)</span></div>
+  </div>
+</div>
 
-  <!-- ZAHLEN — die vier Kennzahlen aus dem CV -->
-  <section class="numbers">
-    <div class="zv" aria-hidden="true" data-i18n="zv">Was am Ende zählt.</div>
-    <div class="wrap reveal">
-      <div class="sec-label" data-i18n="num_label">Track Record</div>
-      <h2 data-i18n="num_h2">Vier Zahlen aus meiner Praxis.</h2>
-      <div class="stats">
-        <div class="stat"><div class="fig">~€<span data-count="500">500</span><span class="u">K</span></div><div class="lab" data-i18n="num1">Umsatz in betreuten Bestandskunden (IVM)</div></div>
-        <div class="stat"><div class="fig">~<span data-count="2">2</span><span class="u"> / <span data-i18n="per_month">Monat</span></span></div><div class="lab" data-i18n="num2">Neukunden per Outbound (IVM)</div></div>
-        <div class="stat"><div class="fig">€<span data-count="300">300</span><span class="u">K</span></div><div class="lab" data-i18n="num3">Umsatz der von null aufgebauten Niederlassung Wiener Neustadt (Adecco)</div></div>
-        <div class="stat"><div class="fig">€<span data-count="5">5</span><span class="u">M+</span></div><div class="lab" data-i18n="num4">DACH-Geschäft im Millionenbereich (Elevate)</div></div>
-      </div>
+<section>
+  <div class="wrap rv">
+    <div class="head">
+      <div class="label" data-en="Client portfolio">Kundenportfolio</div>
+      <h2 data-en="Eleven industries, one craft.">Elf Branchen, ein Handwerk.</h2>
     </div>
-  </section>
+  </div>
+  <div class="logos rv"><div class="track" id="track">
+    <div class="logo"><div class="m"><img src="assets/logos/hitachi-rail.svg" alt="Hitachi Rail"></div><div class="ind"><svg aria-hidden="true"><use href="#i-train-front"/></svg><span data-en="Rail technology">Bahntechnik</span></div></div>
+    <div class="logo"><div class="m"><img src="assets/logos/pke-holding.svg" alt="PKE Holding AG"></div><div class="ind"><svg aria-hidden="true"><use href="#i-shield-check"/></svg><span data-en="Security systems">Sicherheitstechnik</span></div></div>
+    <div class="logo"><div class="m"><img src="assets/logos/fresenius.svg" alt="Fresenius"></div><div class="ind"><svg aria-hidden="true"><use href="#i-heart-pulse"/></svg><span data-en="Medical technology">Medizintechnik</span></div></div>
+    <div class="logo"><div class="m"><img src="assets/logos/hilti.svg" alt="Hilti"></div><div class="ind"><svg aria-hidden="true"><use href="#i-hammer"/></svg><span data-en="Construction &amp; tools">Bau &amp; Werkzeug</span></div></div>
+    <div class="logo"><div class="m"><img src="assets/logos/loreal.svg" alt="L'Oréal"></div><div class="ind"><svg aria-hidden="true"><use href="#i-sparkles"/></svg><span data-en="Cosmetics">Kosmetik</span></div></div>
+    <div class="logo"><div class="m"><img class="tall" src="assets/logos/lindt.svg" alt="Lindt &amp; Sprüngli"></div><div class="ind"><svg aria-hidden="true"><use href="#i-candy"/></svg><span data-en="Confectionery">Süßwaren</span></div></div>
+    <div class="logo"><div class="m"><span class="word">Coca-Cola</span></div><div class="ind"><svg aria-hidden="true"><use href="#i-cup-soda"/></svg><span data-en="Beverages">Getränke</span></div></div>
+    <div class="logo"><div class="m"><img src="assets/logos/uefa.svg" alt="UEFA"></div><div class="ind"><svg aria-hidden="true"><use href="#i-trophy"/></svg><span>Sport</span></div></div>
+    <div class="logo"><div class="m"><img src="assets/logos/auto1.svg" alt="Auto1 Group"></div><div class="ind"><svg aria-hidden="true"><use href="#i-car-front"/></svg><span>Automotive</span></div></div>
+    <div class="logo"><div class="m"><img class="tall" src="assets/logos/off-white.webp" alt="Off-White"></div><div class="ind"><svg aria-hidden="true"><use href="#i-shirt"/></svg><span data-en="Fashion">Mode</span></div></div>
+    <div class="logo"><div class="m"><span class="word">Novomatic</span></div><div class="ind"><svg aria-hidden="true"><use href="#i-dices"/></svg><span>Gaming</span></div></div>
+  </div></div>
+  <div class="wrap"><p class="legal" data-en="A selection from my career. The brands belong to their respective owners; no partnership or endorsement is implied.">Auswahl aus meinen Stationen. Die Marken gehören ihren jeweiligen Inhabern; eine Partnerschaft oder Empfehlung ist damit nicht verbunden.</p></div>
+</section>
 
-  <!-- CLIENT PORTFOLIO — the proof comes first, before any claim about it -->
-  <section>
-    <div class="wrap reveal">
-      <div class="sec-label" data-i18n="ref_label">Kundenportfolio</div>
-      <h2 data-i18n="ref_h2">Eine Auswahl der Unternehmen, die ich betreut habe.</h2>
-      <p class="prose" style="margin-bottom:30px" data-i18n="ref_p">Elf Branchen, ein Muster: erklärungsbedürftiger Bedarf, mehrere Entscheider, Geduld bis zum Abschluss. <b>Vom Schienenfahrzeugbau bis zur Modemarke — verkauft wird in jeder Branche anders.</b></p>
-      <div class="pf-grid">
-        <div class="pf">
-          <div class="shot"><img src="assets/logos/hitachi-rail.svg" alt="Hitachi Rail"></div>
-          <div class="biz"><svg aria-hidden="true"><use href="#i-train-front"/></svg><span data-i18n="biz_rail">Bahntechnik</span></div>
-        </div>
-        <div class="pf">
-          <div class="shot"><img src="assets/logos/pke-holding.svg" alt="PKE Holding AG"></div>
-          <div class="biz"><svg aria-hidden="true"><use href="#i-shield-check"/></svg><span data-i18n="biz_sec">Sicherheitstechnik</span></div>
-        </div>
-        <div class="pf">
-          <div class="shot"><img src="assets/logos/fresenius.svg" alt="Fresenius"></div>
-          <div class="biz"><svg aria-hidden="true"><use href="#i-heart-pulse"/></svg><span data-i18n="biz_med">Medizintechnik</span></div>
-        </div>
-        <div class="pf">
-          <div class="shot"><img src="assets/logos/hilti.svg" alt="Hilti"></div>
-          <div class="biz"><svg aria-hidden="true"><use href="#i-hammer"/></svg><span data-i18n="biz_build">Bau &amp; Werkzeug</span></div>
-        </div>
-        <div class="pf">
-          <div class="shot"><img src="assets/logos/loreal.svg" alt="L'Oréal"></div>
-          <div class="biz"><svg aria-hidden="true"><use href="#i-sparkles"/></svg><span data-i18n="biz_beauty">Kosmetik</span></div>
-        </div>
-        <div class="pf">
-          <div class="shot"><img src="assets/logos/lindt.svg" alt="Lindt &amp; Sprüngli"></div>
-          <div class="biz"><svg aria-hidden="true"><use href="#i-candy"/></svg><span data-i18n="biz_food">Süßwaren</span></div>
-        </div>
-        <div class="pf">
-          <div class="shot"><span class="wordmark">Coca-Cola</span></div>
-          <div class="biz"><svg aria-hidden="true"><use href="#i-cup-soda"/></svg><span data-i18n="biz_drink">Getränke</span></div>
-        </div>
-        <div class="pf">
-          <div class="shot"><img src="assets/logos/uefa.svg" alt="UEFA"></div>
-          <div class="biz"><svg aria-hidden="true"><use href="#i-trophy"/></svg><span data-i18n="biz_sport">Sport</span></div>
-        </div>
-        <div class="pf">
-          <div class="shot"><img src="assets/logos/auto1.svg" alt="Auto1 Group"></div>
-          <div class="biz"><svg aria-hidden="true"><use href="#i-car-front"/></svg><span data-i18n="biz_auto">Automotive</span></div>
-        </div>
-        <div class="pf">
-          <div class="shot"><img src="assets/logos/off-white.webp" alt="Off-White"></div>
-          <div class="biz"><svg aria-hidden="true"><use href="#i-shirt"/></svg><span data-i18n="biz_fashion">Mode</span></div>
-        </div>
-        <div class="pf">
-          <div class="shot"><span class="wordmark">Novomatic</span></div>
-          <div class="biz"><svg aria-hidden="true"><use href="#i-dices"/></svg><span data-i18n="biz_gaming">Gaming</span></div>
-        </div>
-      </div>
-      <p class="pf-note" data-i18n="ref_note">Ausschnitt aus meinen bisherigen Stationen.</p>
-      <p class="pf-legal" data-i18n="ref_legal">Die genannten Marken gehören ihren jeweiligen Inhabern. Die Darstellung beschreibt meine Kundenbetreuung und impliziert keine Partnerschaft oder Empfehlung.</p>
+<section class="tint">
+  <div class="wrap rv" data-tabs data-auto>
+    <div class="head">
+      <div class="label" data-en="How I work">So arbeite ich</div>
+      <h2 data-en="From first research to account growth.">Von der ersten Recherche bis zum Ausbau.</h2>
     </div>
-  </section>
-
-  <!-- HUNTER & FARMER — the two motions, made explicit -->
-  <section class="panel">
-    <div class="kin" aria-hidden="true"><span>Hunter · Hunter · Hunter · Hunter</span><span>Farmer · Farmer · Farmer · Farmer</span></div>
-    <div class="wrap reveal">
-      <div class="sec-label" data-i18n="mode_label">Zwei Rollen, eine Person</div>
-      <h2 data-i18n="mode_h2">Die meisten können eins von beidem.</h2>
-      <p class="prose" style="margin-bottom:38px" data-i18n="mode_intro">Jagen und entwickeln sind gegensätzliche Arbeitsweisen: Die eine braucht Ausdauer gegen Ablehnung, die andere Geduld über Jahre. <b>Ich habe beide Seiten verantwortet.</b></p>
-      <div class="modes">
-        <div class="mode hunt">
-          <div class="mh"><svg aria-hidden="true"><use href="#i-crosshair"/></svg><h3 data-i18n="hunt_h">Hunter</h3></div>
-          <div class="mrole" data-i18n="hunt_role">Neugeschäft</div>
-          <p data-i18n="hunt_p">Von der leeren Liste zum unterschriebenen Vertrag. Für Elevate habe ich den Standort Österreich aufgebaut, für Adecco die Niederlassung Wiener Neustadt aufgebaut und geleitet.</p>
-          <ul>
-            <li data-i18n="hunt_l1">Marktanalyse und Zielkundenrecherche</li>
-            <li data-i18n="hunt_l2">Kaltakquise bis zum richtigen Entscheider</li>
-            <li data-i18n="hunt_l3">Erstgespräch, Angebot, Verhandlung, Abschluss</li>
-          </ul>
-          <div class="mproof">
-            <div class="fig"><span class="u">~</span><span data-count="2">2</span> / <span data-i18n="per_month">Monat</span></div>
-            <div class="lab" data-i18n="hunt_proof">Neukunden pro Monat per Outbound (IVM)</div>
-          </div>
-        </div>
-        <div class="mode farm">
-          <div class="mh"><svg aria-hidden="true"><use href="#i-sprout"/></svg><h3 data-i18n="farm_h">Farmer</h3></div>
-          <div class="mrole" data-i18n="farm_role">Bestandsausbau</div>
-          <p data-i18n="farm_p">Aus einem Auftrag einen Rahmenvertrag machen, aus einer Abteilung einen Konzern. Bestandskunden wachsen nur, wenn die Lieferung stimmt — deshalb hört meine Verantwortung nicht beim Abschluss auf.</p>
-          <ul>
-            <li data-i18n="farm_l1">Rahmen- und Werkverträge, Cross- und Upselling</li>
-            <li data-i18n="farm_l2">Account-Planung, Forecast und Abrechnung</li>
-            <li data-i18n="farm_l3">Konditions- und Vertragsverhandlung auf Entscheiderebene</li>
-          </ul>
-          <div class="mproof">
-            <div class="fig">~€<span data-count="500">500</span>K</div>
-            <div class="lab" data-i18n="farm_proof">Umsatz in betreuten Bestandskunden (IVM; Industrie &amp; Mittelstand)</div>
-          </div>
-        </div>
-      </div>
+    <div class="chain" role="tablist"><i class="fill" aria-hidden="true"></i>
+      <button type="button" role="tab"><span class="no">1</span><span class="t" data-en="Need">Bedarf</span></button>
+      <button type="button" role="tab"><span class="no">2</span><span class="t" data-en="IT landscape">IT-Landschaft</span></button>
+      <button type="button" role="tab"><span class="no">3</span><span class="t" data-en="Solution">Lösung</span></button>
+      <button type="button" role="tab"><span class="no">4</span><span class="t" data-en="Contract">Vertrag</span></button>
+      <button type="button" role="tab"><span class="no">5</span><span class="t" data-en="Growth">Ausbau</span></button>
     </div>
-  </section>
-
-  <!-- THE TURN: 2025 -->
-  <section>
-    <div class="wrap reveal sticky-grid" id="werdegang">
-      <div class="sticky-head">
-        <div class="sec-label" data-i18n="who_label">Werdegang</div>
-        <h2 data-i18n="who_h2">Von der Werkbank in den B2B-Vertrieb. Und dann ins Selbstbauen.</h2>
-        <p class="prose" data-i18n="who_p">Ich habe an der Werkbank gelernt, wie Technik funktioniert, im Studium, wie Unternehmen rechnen, und im Vertrieb, wie Entscheidungen fallen. <b>2025 habe ich angefangen, Teile meines Vertriebsprozesses als Software zu bauen</b> — Recherche, Qualifizierung, Compliance-Prüfung. Diese Praxis bringe ich in Gespräche über IT- und AI-Lösungen mit.</p>
-        <div class="vt-year" id="vtYear" aria-hidden="true">2001</div>
-      </div>
-      <div class="vt" id="vt">
-        <div class="vt-line" aria-hidden="true"><i></i></div>
-        <div class="vt-orb" id="vtOrb" aria-hidden="true"></div>
-        <article class="vt-item"><div class="vt-yr">2001 – 2009</div><h3 data-i18n="vt1t">Werkbank</h3><p data-i18n="vt1d">Berufsausbildung Werkzeugmechaniker (Stanz- und Umformtechnik) bei der Audi AG (2001 – 2004), danach Werkzeugmechaniker bei Audi AG und Mercedes-Benz Daimler AG (2004 – 2009).</p><div class="vt-proof" data-i18n="vt1p">Ich kenne die Werkhalle von innen.</div></article>
-        <article class="vt-item"><div class="vt-yr">2009 – 2015</div><h3 data-i18n="vt2t">Wirtschaft verstehen</h3><p data-i18n="vt2d">Diplom-Kaufmann (BWL) &amp; MBA E-Business and E-Entrepreneurship, Universität Duisburg-Essen.</p><div class="vt-proof" data-i18n="vt2p">Zahlen, Recht und Digitalisierung als Fundament.</div></article>
-        <article class="vt-item"><div class="vt-yr">2014 – 09/2021</div><h3 data-i18n="vt3t">Verkaufen von Grund auf</h3><p data-i18n="vt3d">Breakthrough Service GmbH, Wien: Verkaufspromoter → Trainer (österreichweit) → Teamleiter → Projektleiter (ab 12/2018).</p><div class="vt-proof" data-i18n="vt3p">Schnittstelle zu rund 100 Elektronikmärkten, Führung von rund 20 Mitarbeitenden.</div></article>
-        <article class="vt-item"><div class="vt-yr">10/2021 – 11/2023</div><h3 data-i18n="vt4t">Standort aufbauen</h3><p data-i18n="vt4d">Account Director, Elevate Staffing Austria / Elevate Global DACH, Wien: Standort Österreich aufgebaut, internes Vertriebsteam für Österreich und Deutschland geleitet, Konzernkunden betreut, Ausschreibungen in Österreich und Deutschland.</p><div class="vt-proof" data-i18n="vt4p">DACH-Geschäft im Millionenbereich · Testzentrum St. Pölten vom Erstkontakt bis zum Vollbetrieb mit rund 150 Mitarbeitenden.</div></article>
-        <article class="vt-item"><div class="vt-yr">11/2023 – 02/2025</div><h3 data-i18n="vt5t">Die Kundenseite</h3><p data-i18n="vt5d">HR Business Partner, Gebr. Heinemann, Flughäfen Wien, Linz und Salzburg: rund 300 Personen, Sales-Trainings im Shop-Betrieb, Rollout von ATOSS mit CRM-Anbindung.</p><div class="vt-proof" data-i18n="vt5p">Ich kenne die Kundenseite: wie intern abgewogen und entschieden wird.</div></article>
-        <article class="vt-item"><div class="vt-yr">02/2025 – 04/2026</div><h3 data-i18n="vt6t">Niederlassung leiten</h3><p data-i18n="vt6d">Key Account Manager, Adecco, Wiener Neustadt: Aufbau und Leitung der Niederlassung als Hunter und Farmer – Neukundenakquise, Rahmenverträge, Budgetplanung und Marktpotenzialanalysen.</p><div class="vt-proof" data-i18n="vt6p">€300K Umsatz von null.</div></article>
-        <article class="vt-item dest"><div class="vt-yr" data-i18n="vt7y">04/2026 – heute</div><h3 data-i18n="vt7t">IT, AI und Security verkaufen</h3><p data-i18n="vt7d">Senior Key Account Manager, IVM Technical Consultants, Wien (technischer und IT-Dienstleister): Aufbau eines IT-Consulting-Angebots (AI-Automatisierung, Freelancer im Werkvertrag, Expertenteam), Vertrieb von AI-Automatisierung und Sicherheitslösungen, Neukundengewinnung, Rahmen- und Werkverträge, Ausschreibungen.</p><div class="vt-proof" data-i18n="vt7p">Umsatz Bestandskunden ~€500K · ~2 Neukunden/Monat.</div></article>
-      </div>
+    <div class="box">
+      <div class="pane"><h3 data-en="Spot the need">Bedarf erkennen</h3><p data-en="Research, first contact, a real needs analysis instead of a product pitch.">Recherche, Erstkontakt, echte Bedarfsanalyse statt Produktpitch.</p></div>
+      <div class="pane"><h3 data-en="Understand the IT landscape">IT-Landschaft verstehen</h3><p data-en="Existing systems, interfaces and processes, walked through with the client.">Bestehende Systeme, Schnittstellen und Prozesse, gemeinsam mit dem Kunden durchgegangen.</p></div>
+      <div class="pane"><h3 data-en="Define the solution">Lösung definieren</h3><p data-en="Scope, approach and implementation plan, together with the specialists.">Umfang, Lösungsweg und Umsetzungsplan, zusammen mit den Spezialisten.</p></div>
+      <div class="pane"><h3 data-en="Close the contract">Vertrag schließen</h3><p data-en="Framework or work contract and pricing, with an eye on the EU AI Act and GDPR.">Rahmen- oder Werkvertrag und Preis, mit Blick auf EU AI Act und DSGVO.</p></div>
+      <div class="pane"><h3 data-en="Deliver and grow">Liefern und ausbauen</h3><p data-en="Accompanying implementation and developing the account.">Umsetzung begleiten und den Kunden weiterentwickeln.</p></div>
     </div>
-  </section>
-
-  <!-- THE CHAIN -->
-  <section class="panel">
-    <div class="wrap reveal">
-      <div class="sec-label" data-i18n="chain_label">Was dadurch zusammenkommt</div>
-      <h2 data-i18n="chain_h2">Ein Deal läuft durch fünf Stationen. Ich begleite alle fünf.</h2>
-      <div class="chain">
-        <div class="step">
-          <div class="no">1</div>
-          <div class="st" data-i18n="ch1t">Bedarf erkennen</div>
-          <div class="sd" data-i18n="ch1d">Recherche, Erstkontakt, echte Bedarfsanalyse statt Produktpitch.</div>
-        </div>
-        <div class="step">
-          <div class="no">2</div>
-          <div class="st" data-i18n="ch2t">IT-Landschaft verstehen</div>
-          <div class="sd" data-i18n="ch2d">Bestehende Systeme, Schnittstellen, Prozesse — mit dem Kunden durchgegangen.</div>
-        </div>
-        <div class="step">
-          <div class="no">3</div>
-          <div class="st" data-i18n="ch3t">Lösung definieren</div>
-          <div class="sd" data-i18n="ch3d">Gemeinsam mit den Spezialisten: Umfang, Lösungsweg, Umsetzungsplan.</div>
-        </div>
-        <div class="step">
-          <div class="no">4</div>
-          <div class="st" data-i18n="ch4t">Vertrag schließen</div>
-          <div class="sd" data-i18n="ch4d">Rahmen- oder Werkvertrag, Compliance, Preis — mit Blick auf EU AI Act und DSGVO.</div>
-        </div>
-        <div class="step">
-          <div class="no">5</div>
-          <div class="st" data-i18n="ch5t">Liefern und ausbauen</div>
-          <div class="sd" data-i18n="ch5d">Umsetzung begleiten und den Kunden weiterentwickeln.</div>
-        </div>
-      </div>
-      <p class="chain-note" data-i18n="chain_note">In vielen Organisationen verteilt sich das auf vier Rollen: SDR, Account Executive, Solution Engineer, Customer Success. <b>Ich halte den Faden von der ersten Recherche bis zum Ausbau — gemeinsam mit den Spezialisten.</b></p>
+    <div class="modes">
+      <div class="mode" style="--c:var(--coral)"><div class="tagline" data-en="New business">Neugeschäft</div><h3>Hunter</h3><p data-en="Market analysis, cold outreach, negotiation, close. Built the Austrian location for Elevate and the Wiener Neustadt branch for Adecco.">Marktanalyse, Kaltakquise, Verhandlung, Abschluss. Standort Österreich für Elevate und Niederlassung Wiener Neustadt für Adecco aufgebaut.</p></div>
+      <div class="mode" style="--c:var(--teal)"><div class="tagline" data-en="Account growth">Bestandsausbau</div><h3>Farmer</h3><p data-en="Framework agreements, cross- and upselling, account planning and forecast. My responsibility doesn’t end at the signature.">Rahmenverträge, Cross- und Upselling, Account-Planung und Forecast. Meine Verantwortung endet nicht beim Abschluss.</p></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- WORKS -->
-  <section>
-    <div class="quer">
-    <div class="wrap reveal sticky-grid">
-      <div class="sticky-head">
-        <div class="sec-label" data-i18n="works_label">Eigene Projekte · 2025 – 2026</div>
-        <h2 data-i18n="works_h2">Werkzeuge, die ich für meinen Vertriebsalltag gebaut habe.</h2>
-        <p class="prose" data-i18n="works_intro">Jedes ist an einer Stelle entstanden, an der meine eigene Arbeit zu langsam war — <b>in meiner Freizeit entwickelt.</b> Sie zeigen, wie ich Technik verstehe: indem ich sie selbst baue. Dazu kommt die Mitgestaltung von Wired Geist (2025 – 2026), einer EU-gehosteten KI-Automatisierungsplattform: Frontend und Prozessketten.</p>
-      </div>
-      <div class="cards">
-        <div class="card ws">
-          <span class="siegel" aria-hidden="true" data-i18n="siegel">Quellen&shy;belegt</span>
-          <div class="kicker" data-i18n="k_ws">Compliance-Werkzeug</div>
-          <h3>WächterScan</h3>
-          <p data-i18n="ws_p">Prüft Geschäftspartner gegen offizielle Sanktions- und PEP-Listen und begründet jedes Urteil mit der Quelle.</p>
-          <div class="tags"><span class="tag" data-i18n="t_sanc">Sanktionslisten</span><span class="tag" data-i18n="t_eulaw">EU-Recht</span><span class="tag">RAG</span></div>
-        </div>
-        <div class="card">
-          <div class="kicker" data-i18n="k_hunter">Station 1 · Bedarf erkennen</div>
-          <h3>SalesGeist</h3>
-          <p data-i18n="hunter_p">Findet und qualifiziert Firmen und Ansprechpartner, belegt jeden Fakt mit Quelle und lässt einen zweiten Agenten gegenprüfen. Prüft zusätzlich auf Compliance-Pflichten und offene Förderungen — als Gesprächsaufhänger. Von der Recherche bis zur Kundenreise (kalt → warm → heiß → Kunde) mit Dashboard und Forecast. Versendet wird nie automatisch, sondern immer per Klick. <b>In einem Pilotprojekt praktisch erprobt.</b></p>
-          <div class="eu"><svg aria-hidden="true"><use href="#i-shield-check"/></svg><span data-i18n="sg_eu">Datenschutz: läuft auf EU-Infrastruktur (Hetzner).</span></div>
-          <div class="tags"><span class="tag">Multi-Agent</span><span class="tag">Claude Code</span><span class="tag" data-i18n="t_beleg">Belegpflicht</span><span class="tag" data-i18n="t_comp">Compliance-Prüfer</span></div>
-        </div>
-        <div class="card">
-          <div class="kicker" data-i18n="k_tb">Profil-Abgleich</div>
-          <h3>TalentBridge</h3>
-          <p data-i18n="tb_p">Parst Lebensläufe, gleicht Profile gegen Stellenanforderungen ab und zeigt per Ampel, wo es passt und wo nicht — zweisprachig, DE und EN.</p>
-          <div class="tags"><span class="tag">LLM-Matching</span><span class="tag">DE/EN</span></div>
-        </div>
-        <div class="card">
-          <div class="kicker" data-i18n="k_reach">Werkzeug für meine Agenten</div>
-          <h3>reach-core</h3>
-          <p data-i18n="reach_p">Gibt meinen Agenten Internetzugriff ohne API-Schlüssel: Websuche, Seiten lesen, GitHub-Suche, YouTube-Transkripte.</p>
-          <div class="tags"><span class="tag">Python</span><span class="tag">CLI</span></div>
-        </div>
-        <div class="card">
-          <div class="kicker" data-i18n="k_markt">Station 1 · Markt verstehen</div>
-          <h3 data-i18n="markt_h">Beleg-Prüfer</h3>
-          <p data-i18n="markt_p">Marktanalyse nur mit Beweis: Jede Zahl braucht Quelle, wörtliches Zitat und Rohdatei, sonst fliegt sie raus.</p>
-          <div class="tags"><span class="tag" data-i18n="t_quelle">Quellenprüfung</span><span class="tag">Multi-Agent</span><span class="tag" data-i18n="t_markt">Marktdaten AT</span></div>
-        </div>
-      </div>
+<section id="werdegang">
+  <div class="wrap rv" data-tabs data-start="last">
+    <div class="head">
+      <div class="label" data-en="Career path">Werdegang</div>
+      <h2 data-en="From the workbench to AI sales.">Von der Werkbank in den AI-Vertrieb.</h2>
     </div>
-    <div class="qbalken" aria-hidden="true"><i></i></div>
+    <div class="years" role="tablist">
+      <button type="button" role="tab"><small>2001</small><span data-en="Workbench">Werkbank</span></button>
+      <button type="button" role="tab"><small>2009</small><span data-en="Studies">Studium</span></button>
+      <button type="button" role="tab"><small>2014</small><span data-en="Sales basics">Verkauf von Grund auf</span></button>
+      <button type="button" role="tab"><small>2021</small><span data-en="Building a location">Standort aufbauen</span></button>
+      <button type="button" role="tab"><small>2023</small><span data-en="Customer side">Kundenseite</span></button>
+      <button type="button" role="tab"><small>2025</small><span data-en="Leading a branch">Niederlassung leiten</span></button>
+      <button type="button" role="tab"><small>2026</small><span data-en="IT, AI, security">IT, AI, Security</span></button>
     </div>
-    <div class="wrap reveal" style="margin-top:clamp(36px,5vw,58px)">
-      <p class="pullquote" data-i18n="proof_close">Ich verkaufe keine Technologie, die ich nur <span class="hl">erklären</span> kann.</p>
+    <div class="box station">
+      <div class="pane"><div class="when">2001 – 2009</div><h3>Audi AG · Mercedes-Benz Daimler AG</h3><p data-en="Toolmaker apprenticeship (stamping and forming technology), then toolmaker.">Ausbildung zum Werkzeugmechaniker (Stanz- und Umformtechnik), danach im Beruf.</p><p class="proof" data-en="I know the shop floor from the inside.">Ich kenne die Werkhalle von innen.</p></div>
+      <div class="pane"><div class="when">2009 – 2015</div><h3 data-en="University of Duisburg-Essen">Universität Duisburg-Essen</h3><p>Diplom-Kaufmann (BWL) &amp; MBA E-Business and E-Entrepreneurship.</p><p class="proof" data-en="Numbers, law and digital as the foundation.">Zahlen, Recht und Digitalisierung als Fundament.</p></div>
+      <div class="pane"><div class="when">2014 – 09/2021</div><h3>Breakthrough Service GmbH, <span data-en="Vienna">Wien</span></h3><p data-en="Sales promoter → trainer (Austria-wide) → team lead → project lead.">Verkaufspromoter → Trainer (österreichweit) → Teamleiter → Projektleiter.</p><p class="proof" data-en="Around 100 electronics stores, around 20 people led.">Rund 100 Elektronikmärkte betreut, rund 20 Mitarbeitende geführt.</p></div>
+      <div class="pane"><div class="when">10/2021 – 11/2023</div><h3>Account Director · Elevate</h3><p data-en="Built the Austrian location, led the sales team for Austria and Germany, corporate accounts and tenders.">Standort Österreich aufgebaut, Vertriebsteam AT/DE geleitet, Konzernkunden und Ausschreibungen.</p><p class="proof" data-en="Test centre in St. Pölten from first contact to full operation with around 150 staff.">Testzentrum St. Pölten vom Erstkontakt bis zum Vollbetrieb mit rund 150 Mitarbeitenden.</p></div>
+      <div class="pane"><div class="when">11/2023 – 02/2025</div><h3>HR Business Partner · Gebr. Heinemann</h3><p data-en="Vienna, Linz and Salzburg airports: around 300 people, sales training, ATOSS rollout with CRM integration.">Flughäfen Wien, Linz und Salzburg: rund 300 Personen, Sales-Trainings, ATOSS-Rollout mit CRM-Anbindung.</p><p class="proof" data-en="I know how customers weigh and decide internally.">Ich weiß, wie auf Kundenseite abgewogen und entschieden wird.</p></div>
+      <div class="pane"><div class="when">02/2025 – 04/2026</div><h3>Key Account Manager · Adecco</h3><p data-en="Built and led the Wiener Neustadt branch: new business, framework agreements, budget planning.">Niederlassung Wiener Neustadt aufgebaut und geleitet: Neukunden, Rahmenverträge, Budgetplanung.</p><p class="proof" data-en="€300K revenue from zero.">€300K Umsatz von null.</p></div>
+      <div class="pane"><div class="when" data-en="04/2026 – today">04/2026 – heute</div><h3>Senior Key Account Manager · IVM Technical Consultants</h3><p data-en="Building an IT consulting offering and selling AI automation and security solutions in Vienna.">Aufbau eines IT-Consulting-Angebots und Vertrieb von AI-Automatisierung und Sicherheitslösungen in Wien.</p><p class="proof" data-en="~€500K existing-account revenue · ~2 new customers per month.">~€500K Bestandskundenumsatz · ~2 Neukunden pro Monat.</p></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <div class="mq" aria-hidden="true"><div class="mq-track"><span>Claude Code</span><span>Multi-Agent</span><span>n8n</span><span>Python</span><span>Salesforce</span><span>HubSpot</span><span data-i18n="mq_tender">Ausschreibungen</span><span data-i18n="mq_frame">Rahmenverträge</span><span>EU AI Act</span><span data-i18n="mq_gdpr">DSGVO</span><span>Outbound</span><span>Forecast</span><span>SalesGeist</span><span>TalentBridge</span><span>Claude Code</span><span>Multi-Agent</span><span>n8n</span><span>Python</span><span>Salesforce</span><span>HubSpot</span><span data-i18n="mq_tender">Ausschreibungen</span><span data-i18n="mq_frame">Rahmenverträge</span><span>EU AI Act</span><span data-i18n="mq_gdpr">DSGVO</span><span>Outbound</span><span>Forecast</span><span>SalesGeist</span><span>TalentBridge</span></div></div>
-
-  <!-- TOOLKIT: depth, not a tag cloud -->
-  <section class="panel">
-    <div class="wrap reveal">
-      <div class="sec-label" data-i18n="stack_label">Werkzeugkasten</div>
-      <h2 data-i18n="stack_h2">Womit ich arbeite — und wie tief.</h2>
-      <p class="prose" style="margin-bottom:42px" data-i18n="stack_intro">Eine Liste, in der alles gleich gewichtet ist, sagt nichts. Deshalb nach Tiefe sortiert: <b>was täglich läuft, was ich hole wenn die Aufgabe es verlangt, und was fachliches Fundament ist.</b></p>
-
-      <div class="depth">
-        <div class="band d1">
-          <div>
-            <div class="bt" data-i18n="d1t">Täglich im Einsatz</div>
-            <div class="bd" data-i18n="d1d">Damit baue und betreibe ich meine eigenen Werkzeuge.</div>
-          </div>
-          <div class="chips">
-            <span class="chip">Claude Code</span><span class="chip">Claude API</span><span class="chip">MCP-Server</span>
-            <span class="chip">Multi-Agent-Orchestrierung</span><span class="chip">Prompt Engineering</span>
-            <span class="chip">Python</span><span class="chip">Streamlit</span><span class="chip">SQLite / SQL</span>
-            <span class="chip">n8n</span><span class="chip">Git / GitHub</span><span class="chip">REST-APIs</span>
-            <span class="chip">Subagenten &amp; Skills</span><span class="chip">Review-Agenten</span><span class="chip">Task-Automation (Scheduler)</span>
-          </div>
-        </div>
-
-        <div class="band d2">
-          <div>
-            <div class="bt" data-i18n="d2t">Sicher im Griff</div>
-            <div class="bd" data-i18n="d2d">Setze ich ein, wenn ein Projekt es braucht — gebaut und zum Laufen gebracht.</div>
-          </div>
-          <div class="chips">
-            <span class="chip">FastAPI</span><span class="chip">RAG / Embeddings</span><span class="chip">Gemini &amp; OpenAI SDK</span>
-            <span class="chip">Playwright</span><span class="chip">Web-Scraping / Extraktion</span>
-            <span class="chip">HTML / CSS / JavaScript</span><span class="chip">Cloudflare Pages &amp; Workers</span>
-            <span class="chip">PowerShell &amp; Task Scheduler</span><span class="chip">IMAP / SMTP</span>
-            <span class="chip">CCXT / Börsen-APIs</span><span class="chip">Streamlit Custom Components</span><span class="chip">Agenten-Härtung (Tool-Whitelist)</span><span class="chip">Quellenbelegte Recherche</span><span class="chip">Google Drive / OAuth (PWA)</span><span class="chip">faster-whisper</span><span class="chip">OpenStreetMap / Overpass</span>
-          </div>
-        </div>
-
-        <div class="band d3">
-          <div>
-            <div class="bt" data-i18n="d3t">Fachliches Fundament</div>
-            <div class="bd" data-i18n="d3d">Aus dem Vertriebsalltag und dem Studium — die Seite, die Technikprojekte zum Abschluss bringt.</div>
-          </div>
-          <div class="chips">
-            <span class="chip">Salesforce</span><span class="chip">HubSpot</span><span class="chip">SAP HANA</span>
-            <span class="chip">EU AI Act</span><span class="chip">DSGVO</span><span class="chip">Rahmenverträge</span>
-            <span class="chip">Sanktions- &amp; PEP-Screening</span>
-            <span class="chip" data-i18n="d3_law">Dipl.-Kfm. &amp; MBA E-Business</span><span class="chip" data-i18n="ch_tender">Ausschreibungs- &amp; Angebotsmanagement (AT &amp; DE)</span><span class="chip" data-i18n="ch_fc">Pipeline &amp; Forecast</span><span class="chip" data-i18n="ch_mapping">Account Mapping &amp; Cross-Selling</span><span class="chip">BMD</span><span class="chip">ATOSS</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="certs">
-        <div class="cl" data-i18n="certs_label">Zertifizierungen · Anthropic Claude Academy (Claude Code, AI Fluency, MCP)</div>
-        <div class="cert-row">
-          <a class="cert" href="https://academy.claude.com/verify/d481b6ae8b0c1cfd0e5e9dbf9552b630" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-badge-check"/></svg>Claude Code 101</a>
-          <a class="cert" href="https://academy.claude.com/verify/a05bc48cc2ee1afb98d9a50335e572a9" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-badge-check"/></svg>Claude Code in Action</a>
-          <a class="cert" href="https://academy.claude.com/verify/a2a059ae90d88d14728a8662d648f5a1" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-badge-check"/></svg>Introduction to Model Context Protocol</a>
-          <a class="cert" href="https://academy.claude.com/verify/6545b511b53359877e72efce5000b60c" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-badge-check"/></svg>AI Fluency for Small Businesses</a>
-          <!-- TODO(Murat): Verify-Link zu "Building Effective Human-Agent Teams" ergänzen -->
-          <span class="cert"><svg aria-hidden="true"><use href="#i-badge-check"/></svg>Building Effective Human-Agent Teams</span>
-        </div>
-        <div class="cl" style="margin-top:22px" data-i18n="certs_label2">Weitere Zertifizierungen</div>
-        <div class="cert-row">
-          <!-- TODO(Murat): Zertifikats-Links ergänzen, falls vorhanden -->
-          <span class="cert"><svg aria-hidden="true"><use href="#i-badge-check"/></svg>Salesforce Trailhead</span>
-          <span class="cert"><svg aria-hidden="true"><use href="#i-badge-check"/></svg>HubSpot Academy</span>
-          <span class="cert"><svg aria-hidden="true"><use href="#i-badge-check"/></svg>Google Digital Marketing</span>
-        </div>
-        <p class="honest" data-i18n="honest"><b>Meine Rolle: Vertrieb mit technischer Tiefe – die Architektur großer Systeme verantworten Spezialisten.</b> Ich verstehe den Bedarf, spreche die Sprache beider Seiten und bringe die richtigen Menschen zusammen.</p>
-      </div>
+<section class="tint">
+  <div class="wrap rv">
+    <div class="head">
+      <div class="label" data-en="Own projects · built in my spare time">Eigene Projekte · in der Freizeit gebaut</div>
+      <h2 data-en="I build what slows down my sales work.">Was meinen Vertrieb bremst, baue ich selbst.</h2>
     </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="contact">
-    <canvas class="funken" aria-hidden="true"></canvas>
-    <div class="wrap reveal">
-      <div class="sec-label" style="justify-content:center" data-i18n="c_label">Kontakt</div>
-      <h2 data-i18n="c_h2">Lernen wir uns kennen.</h2>
-      <p class="csub" data-i18n="c_sub">Ich freue mich über den Austausch zu IT-, AI- und Security-Themen im Vertrieb.</p>
-      <div class="big"><button class="btn primary js-contact" type="button" data-i18n="btn_talk2">Kontakt aufnehmen →</button></div>
+    <div class="cards">
+      <article class="card"><div class="kick" data-en="Lead research">Lead-Recherche</div><h3>SalesGeist</h3><p data-en="Finds and qualifies companies, with a source for every fact.">Findet und qualifiziert Firmen, mit Quelle zu jedem Fakt.</p>
+        <details><summary>Details</summary><p data-en="A second agent cross-checks; compliance duties and subsidies serve as conversation hooks. Dashboard and forecast, nothing is sent automatically. Tested in a pilot project. Runs on EU infrastructure (Hetzner).">Ein zweiter Agent prüft gegen; Compliance-Pflichten und Förderungen dienen als Gesprächsaufhänger. Dashboard und Forecast, kein automatischer Versand. In einem Pilotprojekt erprobt. Läuft auf EU-Infrastruktur (Hetzner).</p></details></article>
+      <article class="card"><div class="kick">Compliance</div><h3>WächterScan</h3><p data-en="Checks business partners against official sanctions lists.">Prüft Geschäftspartner gegen offizielle Sanktionslisten.</p>
+        <details><summary>Details</summary><p data-en="Sanctions and PEP lists, every verdict backed by its source.">Sanktions- und PEP-Listen, jedes Urteil mit Quelle begründet.</p></details></article>
+      <article class="card"><div class="kick" data-en="Profile matching">Profil-Abgleich</div><h3>TalentBridge</h3><p data-en="Matches CVs against role requirements.">Gleicht Lebensläufe mit Stellenanforderungen ab.</p>
+        <details><summary>Details</summary><p data-en="Traffic-light view of where a profile fits and where it doesn’t, in German and English.">Ampel zeigt, wo ein Profil passt und wo nicht, auf Deutsch und Englisch.</p></details></article>
     </div>
-  </section>
+    <p class="more" data-en="Also: <b>reach-core</b> (web access for my agents), an <b>evidence checker</b> for market data, and contributions to <b>Wired Geist</b> (2025 – 2026), an EU-hosted AI automation platform: frontend and process chains.">Außerdem: <b>reach-core</b> (Internetzugriff für meine Agenten), ein <b>Beleg-Prüfer</b> für Marktdaten und Mitgestaltung von <b>Wired Geist</b> (2025 – 2026), einer EU-gehosteten KI-Automatisierungsplattform: Frontend und Prozessketten.</p>
+    <p class="quote" data-en="I don’t sell technology I can only explain.">Ich verkaufe keine Technologie, die ich nur erklären kann.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap rv" data-tabs>
+    <div class="head">
+      <div class="label" data-en="Toolkit">Werkzeugkasten</div>
+      <h2 data-en="What I work with.">Womit ich arbeite.</h2>
+    </div>
+    <div class="seg" role="tablist">
+      <button type="button" role="tab" data-en="Daily">Täglich</button>
+      <button type="button" role="tab" data-en="Solid">Sicher</button>
+      <button type="button" role="tab" data-en="Sales &amp; law">Vertrieb &amp; Recht</button>
+    </div>
+    <div class="box">
+      <div class="pane"><div class="chips"><span>Claude Code</span><span>Claude API</span><span>MCP</span><span>Multi-Agent</span><span>Python</span><span>SQL</span><span>n8n</span><span>GitHub</span></div></div>
+      <div class="pane"><div class="chips"><span>FastAPI</span><span>RAG / Embeddings</span><span>Gemini &amp; OpenAI SDK</span><span>Playwright</span><span>HTML / CSS / JavaScript</span><span>Cloudflare</span><span>PowerShell</span></div></div>
+      <div class="pane"><div class="chips"><span>Salesforce</span><span>HubSpot</span><span>SAP HANA</span><span data-en="Tenders">Ausschreibungen</span><span data-en="Framework agreements">Rahmenverträge</span><span>Pipeline &amp; Forecast</span><span>EU AI Act</span><span data-en="GDPR">DSGVO</span></div></div>
+    </div>
+    <details class="certs"><summary data-en="Show certifications (8)">Zertifizierungen anzeigen (8)</summary>
+      <ul>
+        <li><a href="https://academy.claude.com/verify/d481b6ae8b0c1cfd0e5e9dbf9552b630" target="_blank" rel="noopener">Claude Code 101</a></li>
+        <li><a href="https://academy.claude.com/verify/a05bc48cc2ee1afb98d9a50335e572a9" target="_blank" rel="noopener">Claude Code in Action</a></li>
+        <li><a href="https://academy.claude.com/verify/a2a059ae90d88d14728a8662d648f5a1" target="_blank" rel="noopener">Introduction to Model Context Protocol</a></li>
+        <li><a href="https://academy.claude.com/verify/6545b511b53359877e72efce5000b60c" target="_blank" rel="noopener">AI Fluency for Small Businesses</a></li>
+        <li><span>Building Effective Human-Agent Teams</span></li>
+        <li><span>Salesforce Trailhead</span></li>
+        <li><span>HubSpot Academy</span></li>
+        <li><span>Google Digital Marketing</span></li>
+      </ul>
+    </details>
+    <p class="role" data-en="My role is sales with technical depth; specialists own the architecture of large systems.">Meine Rolle ist Vertrieb mit technischer Tiefe; die Architektur großer Systeme verantworten Spezialisten.</p>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="wrap rv">
+    <h2 data-en="Let’s connect.">Lernen wir uns kennen.</h2>
+    <p data-en="I am glad to exchange ideas on IT, AI and security in sales.">Ich freue mich über den Austausch zu IT-, AI- und Security-Themen im Vertrieb.</p>
+    <button class="btn js-contact" type="button" data-en="Get in touch">Kontakt aufnehmen</button>
+  </div>
+</section>
 </main>
 
-<footer data-i18n="footer">Murat Tikic · IT- &amp; AI-Lösungsvertrieb · Wien, Österreich</footer>
+<footer data-en="Murat Tikic · IT &amp; AI Solution Sales · Vienna, Austria">Murat Tikic · IT- &amp; AI-Lösungsvertrieb · Wien, Österreich</footer>
 
-<div class="modal" id="contactModal" aria-hidden="true">
-  <div class="modal-overlay" data-close></div>
-  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="cm-title">
-    <button class="modal-x" data-close aria-label="Schließen / Close" type="button">×</button>
-    <div class="sec-label" data-i18n="modal_label">Kontakt</div>
-    <h3 id="cm-title" data-i18n="modal_h3">Schreiben Sie mir — ich melde mich.</h3>
-    <p class="modal-sub" data-i18n="modal_sub">Geht direkt an mich — kein E-Mail-Programm nötig.</p>
-    <form id="contactForm">
-      <label><span data-i18n="f_name">Name</span><input name="name" autocomplete="name" required></label>
-      <label><span data-i18n="f_from">E-Mail</span><input name="from" type="email" autocomplete="email" required></label>
-      <label><span data-i18n="f_phone">Telefon (optional)</span><input name="phone" type="tel" autocomplete="tel"></label>
-      <label><span data-i18n="f_company">Firma &amp; Rolle</span><input name="company" autocomplete="organization"></label>
-      <label><span data-i18n="f_msg">Nachricht an mich</span><textarea name="msg" rows="4"></textarea></label>
-      <button class="btn primary" type="submit" data-i18n="f_submit">Senden</button>
-    </form>
-  </div>
-</div>
-
-<div class="modal" id="thanksModal" aria-hidden="true">
-  <div class="modal-overlay" data-close-thanks></div>
-  <div class="modal-card modal-card-sm" role="dialog" aria-modal="true">
-    <p class="modal-sent" data-i18n="modal_sent">Danke! Ich melde mich.</p>
-    <button class="btn primary" type="button" id="thanksOk" data-i18n="modal_ok">Okay</button>
-  </div>
-</div>
+<dialog id="contact" aria-labelledby="cm">
+  <button class="x" type="button" data-close aria-label="Schließen / Close">×</button>
+  <h3 id="cm" data-en="Drop me a line.">Schreiben Sie mir.</h3>
+  <form id="contactForm">
+    <label><span>Name</span><input name="name" autocomplete="name" required></label>
+    <label><span data-en="Email">E-Mail</span><input name="from" type="email" autocomplete="email" required></label>
+    <label><span data-en="Phone (optional)">Telefon (optional)</span><input name="phone" type="tel" autocomplete="tel"></label>
+    <label><span data-en="Company &amp; role">Firma &amp; Rolle</span><input name="company" autocomplete="organization"></label>
+    <label><span data-en="Message">Nachricht</span><textarea name="msg" rows="3"></textarea></label>
+    <button class="btn pri" type="submit" data-en="Send">Senden</button>
+  </form>
+</dialog>
+<dialog id="thanks">
+  <h3 data-en="Thanks! I’ll be in touch.">Danke! Ich melde mich.</h3>
+  <button class="btn pri" type="button" data-close>Okay</button>
+</dialog>
 
 <script>
 (() => {
-  const reduce = window.MT_RUHIG;
+  const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const root = document.documentElement, anim = root.classList.contains('fx-an');
+  root.classList.add('js');
 
-  /* ---------- i18n ---------- */
-  const dict = {
-    hero_eyebrow:{de:`Senior Key Account Manager · IT- &amp; AI-Lösungsvertrieb · DACH`,en:`Senior Key Account Manager · IT &amp; AI Solution Sales · DACH`},
-    hero_h1:{de:`Hunter und Farmer. <span class="grad">Mit eigener Werkzeugkiste.</span>`,en:`Hunter and farmer. <span class="grad">With my own toolkit.</span>`},
-    hero_roles:{de:`Hunter im Neugeschäft, Farmer im Account-Ausbau. Titel je nach Arbeitgeber: Account Director, Key Account Manager.`,en:`Hunter in new business, farmer in account growth. Titles vary by employer: Account Director, Key Account Manager.`},
-    hero_bridge:{de:`B2B-Vertrieb mit technischer Tiefe: Bedarf verstehen, Rahmen- und Werkverträge schließen, AI-Automatisierung und Sicherheitslösungen vertreiben. <b>Seit 2025 baue ich eigene Werkzeuge für diese Arbeit</b> — und kann deshalb mit Technik und Fachbereich auf Augenhöhe sprechen.`,en:`B2B sales with technical depth: understanding the need, closing framework and work contracts, selling AI automation and security solutions. <b>Since 2025 I have been building my own tools for this work</b> — so I can talk to engineers and business teams on equal terms.`},
-    lang_de:{de:`Deutsch · Muttersprache`,en:`German · native`},
-    lang_en:{de:`Englisch · fließend`,en:`English · fluent`},
-    lang_tr:{de:`Türkisch · Muttersprache`,en:`Turkish · native`},
-    btn_path:{de:`Zum Werdegang ↓`,en:`See my career path ↓`},
-    btn_talk:{de:`Kontakt aufnehmen`,en:`Get in touch`},
-    badge:{de:`<b>7+ Jahre</b> B2B-Vertrieb`,en:`<b>7+ yrs</b> B2B sales`},
-
-    ref_label:{de:`Kundenportfolio`,en:`Client portfolio`},
-    ref_h2:{de:`Eine Auswahl der Unternehmen, die ich betreut habe.`,en:`A selection of companies I have worked with.`},
-    ref_p:{de:`Elf Branchen, ein Muster: erklärungsbedürftiger Bedarf, mehrere Entscheider, Geduld bis zum Abschluss. <b>Vom Schienenfahrzeugbau bis zur Modemarke — verkauft wird in jeder Branche anders.</b>`,en:`Eleven industries, one pattern: needs that take explaining, several decision-makers, patience until the close. <b>From rolling stock to a fashion label — every industry buys differently.</b>`},
-    ref_note:{de:`Ausschnitt aus meinen bisherigen Stationen.`,en:`An excerpt from my career so far.`},
-    biz_rail:{de:`Bahntechnik`,en:`Rail technology`},
-    biz_sec:{de:`Sicherheitstechnik`,en:`Security systems`},
-    biz_med:{de:`Medizintechnik`,en:`Medical technology`},
-    biz_build:{de:`Bau &amp; Werkzeug`,en:`Construction &amp; tools`},
-    biz_beauty:{de:`Kosmetik`,en:`Cosmetics`},
-    biz_food:{de:`Süßwaren`,en:`Confectionery`},
-    biz_drink:{de:`Getränke`,en:`Beverages`},
-    biz_sport:{de:`Sport`,en:`Sport`},
-    biz_auto:{de:`Automotive`,en:`Automotive`},
-    biz_fashion:{de:`Mode`,en:`Fashion`},
-    biz_gaming:{de:`Gaming`,en:`Gaming`},
-
-    mode_label:{de:`Zwei Rollen, eine Person`,en:`Two roles, one person`},
-    mode_h2:{de:`Die meisten können eins von beidem.`,en:`Most people do one or the other.`},
-    mode_intro:{de:`Jagen und entwickeln sind gegensätzliche Arbeitsweisen: Die eine braucht Ausdauer gegen Ablehnung, die andere Geduld über Jahre. <b>Ich habe beide Seiten verantwortet.</b>`,en:`Hunting and farming pull in opposite directions: one needs stamina against rejection, the other patience over years. <b>I have been responsible for both.</b>`},
-    hunt_h:{de:`Hunter`,en:`Hunter`},
-    hunt_role:{de:`Neugeschäft`,en:`New business`},
-    hunt_p:{de:`Von der leeren Liste zum unterschriebenen Vertrag. Für Elevate habe ich den Standort Österreich aufgebaut, für Adecco die Niederlassung Wiener Neustadt aufgebaut und geleitet.`,en:`From an empty list to a signed contract. I built the Austrian location for Elevate, and built and led the Wiener Neustadt branch for Adecco.`},
-    hunt_l1:{de:`Marktanalyse und Zielkundenrecherche`,en:`Market analysis and target account research`},
-    hunt_l2:{de:`Kaltakquise bis zum richtigen Entscheider`,en:`Cold outreach through to the right decision-maker`},
-    hunt_l3:{de:`Erstgespräch, Angebot, Verhandlung, Abschluss`,en:`First meeting, proposal, negotiation, close`},
-    hunt_proof:{de:`Neukunden pro Monat per Outbound (IVM)`,en:`new customers per month through outbound (IVM)`},
-    farm_h:{de:`Farmer`,en:`Farmer`},
-    farm_role:{de:`Bestandsausbau`,en:`Account growth`},
-    farm_p:{de:`Aus einem Auftrag einen Rahmenvertrag machen, aus einer Abteilung einen Konzern. Bestandskunden wachsen nur, wenn die Lieferung stimmt — deshalb hört meine Verantwortung nicht beim Abschluss auf.`,en:`Turn one order into a framework agreement, one department into a group-wide account. Existing clients only grow when delivery holds up — which is why my responsibility doesn't end at the signature.`},
-    farm_l1:{de:`Rahmen- und Werkverträge, Cross- und Upselling`,en:`Framework and work contracts, cross- and upselling`},
-    farm_l2:{de:`Account-Planung, Forecast und Abrechnung`,en:`Account planning, forecasting and billing`},
-    farm_l3:{de:`Konditions- und Vertragsverhandlung auf Entscheiderebene`,en:`Terms and contract negotiation at decision-maker level`},
-    farm_proof:{de:`Umsatz in betreuten Bestandskunden (IVM; Industrie &amp; Mittelstand)`,en:`revenue in managed existing accounts (IVM; industry &amp; mid-market)`},
-
-    who_label:{de:`Werdegang`,en:`Career path`},
-    who_h2:{de:`Von der Werkbank in den B2B-Vertrieb. Und dann ins Selbstbauen.`,en:`From the workbench to B2B sales. And then to building my own tools.`},
-    who_p:{de:`Ich habe an der Werkbank gelernt, wie Technik funktioniert, im Studium, wie Unternehmen rechnen, und im Vertrieb, wie Entscheidungen fallen. <b>2025 habe ich angefangen, Teile meines Vertriebsprozesses als Software zu bauen</b> — Recherche, Qualifizierung, Compliance-Prüfung. Diese Praxis bringe ich in Gespräche über IT- und AI-Lösungen mit.`,en:`At the workbench I learned how technology works, at university how companies calculate, and in sales how decisions get made. <b>In 2025 I started building parts of my sales process as software</b> — research, qualification, compliance checks. I bring that practice into conversations about IT and AI solutions.`},
-
-    chain_label:{de:`Was dadurch zusammenkommt`,en:`What this brings together`},
-    chain_h2:{de:`Ein Deal läuft durch fünf Stationen. Ich begleite alle fünf.`,en:`A deal runs through five stations. I accompany all five.`},
-    ch1t:{de:`Bedarf erkennen`,en:`Spot the need`},
-    ch1d:{de:`Recherche, Erstkontakt, echte Bedarfsanalyse statt Produktpitch.`,en:`Research, first contact, a real needs analysis instead of a product pitch.`},
-    ch2t:{de:`IT-Landschaft verstehen`,en:`Understand the IT landscape`},
-    ch2d:{de:`Bestehende Systeme, Schnittstellen, Prozesse — mit dem Kunden durchgegangen.`,en:`Existing systems, interfaces, processes — walked through with the client.`},
-    ch3t:{de:`Lösung definieren`,en:`Define the solution`},
-    ch3d:{de:`Gemeinsam mit den Spezialisten: Umfang, Lösungsweg, Umsetzungsplan.`,en:`Together with the specialists: scope, approach, implementation plan.`},
-    ch4t:{de:`Vertrag schließen`,en:`Close the contract`},
-    ch4d:{de:`Rahmen- oder Werkvertrag, Compliance, Preis — mit Blick auf EU AI Act und DSGVO.`,en:`Framework or work contract, compliance, pricing — with an eye on the EU AI Act and GDPR.`},
-    ch5t:{de:`Liefern und ausbauen`,en:`Deliver and grow`},
-    ch5d:{de:`Umsetzung begleiten und den Kunden weiterentwickeln.`,en:`Accompanying implementation and developing the account.`},
-    chain_note:{de:`In vielen Organisationen verteilt sich das auf vier Rollen: SDR, Account Executive, Solution Engineer, Customer Success. <b>Ich halte den Faden von der ersten Recherche bis zum Ausbau — gemeinsam mit den Spezialisten.</b>`,en:`In many organisations this is spread across four roles: SDR, account executive, solution engineer, customer success. <b>I hold the thread from first research to account growth — together with the specialists.</b>`},
-
-    works_label:{de:`Eigene Projekte · 2025 – 2026`,en:`Own projects · 2025 – 2026`},
-    works_h2:{de:`Werkzeuge, die ich für meinen Vertriebsalltag gebaut habe.`,en:`Tools I built for my day-to-day sales work.`},
-    works_intro:{de:`Jedes ist an einer Stelle entstanden, an der meine eigene Arbeit zu langsam war — <b>in meiner Freizeit entwickelt.</b> Sie zeigen, wie ich Technik verstehe: indem ich sie selbst baue. Dazu kommt die Mitgestaltung von Wired Geist (2025 – 2026), einer EU-gehosteten KI-Automatisierungsplattform: Frontend und Prozessketten.`,en:`Each one started where my own work was too slow — <b>developed in my spare time.</b> They show how I get to understand technology: by building it myself. I have also helped shape Wired Geist (2025 – 2026), an EU-hosted AI automation platform: frontend and process chains.`},
-    k_hunter:{de:`Station 1 · Bedarf erkennen`,en:`Station 1 · Spot the need`},
-    k_tb:{de:`Profil-Abgleich`,en:`Profile matching`},
-    k_ws:{de:`Compliance-Werkzeug`,en:`Compliance tool`},
-    hunter_p:{de:`Findet und qualifiziert Firmen und Ansprechpartner, belegt jeden Fakt mit Quelle und lässt einen zweiten Agenten gegenprüfen. Prüft zusätzlich auf Compliance-Pflichten und offene Förderungen — als Gesprächsaufhänger. Von der Recherche bis zur Kundenreise (kalt → warm → heiß → Kunde) mit Dashboard und Forecast. Versendet wird nie automatisch, sondern immer per Klick. <b>In einem Pilotprojekt praktisch erprobt.</b>`,en:`Finds and qualifies companies and contacts, backs every fact with a source and has a second agent cross-check it. Also screens for compliance duties and open subsidies — as conversation hooks. From research to the customer journey (cold → warm → hot → customer) with dashboard and forecast. Nothing is ever sent automatically, always by click. <b>Put to practical test in a pilot project.</b>`},
-    tb_p:{de:`Parst Lebensläufe, gleicht Profile gegen Stellenanforderungen ab und zeigt per Ampel, wo es passt und wo nicht — zweisprachig, DE und EN.`,en:`Parses CVs, matches profiles against role requirements and shows in traffic-light logic where it fits and where it doesn’t — bilingual, DE and EN.`},
-    ws_p:{de:`Prüft Geschäftspartner gegen offizielle Sanktions- und PEP-Listen und begründet jedes Urteil mit der Quelle.`,en:`Checks business partners against official sanctions and PEP lists, and backs every verdict with its source.`},
-    t_sanc:{de:`Sanktionslisten`,en:`Sanctions lists`},t_eulaw:{de:`EU-Recht`,en:`EU law`},
-    num_label:{de:`Track Record`,en:`Track record`},
-    num_h2:{de:`Vier Zahlen aus meiner Praxis.`,en:`Four numbers from my practice.`},
-    num1:{de:`Umsatz in betreuten Bestandskunden (IVM)`,en:`revenue in managed existing accounts (IVM)`},
-    num2:{de:`Neukunden per Outbound (IVM)`,en:`new customers through outbound (IVM)`},
-    num3:{de:`Umsatz der von null aufgebauten Niederlassung Wiener Neustadt (Adecco)`,en:`revenue of the Wiener Neustadt branch built from scratch (Adecco)`},
-    num4:{de:`DACH-Geschäft im Millionenbereich (Elevate)`,en:`DACH business in the millions (Elevate)`},
-    ch_tender:{de:`Ausschreibungs- &amp; Angebotsmanagement (AT &amp; DE)`,en:`Tender &amp; bid management (AT &amp; DE)`},
-    ch_fc:{de:`Pipeline &amp; Forecast`,en:`Pipeline &amp; forecasting`},
-    ch_mapping:{de:`Account Mapping &amp; Cross-Selling`,en:`Account mapping &amp; cross-selling`},
-    per_month:{de:`Monat`,en:`month`},
-    t_beleg:{de:`Belegpflicht`,en:`Source-backed`},t_comp:{de:`Compliance-Prüfer`,en:`Compliance checker`},t_quelle:{de:`Quellenprüfung`,en:`Source check`},t_markt:{de:`Marktdaten AT`,en:`Market data AT`},
-    k_reach:{de:`Werkzeug für meine Agenten`,en:`Tool for my agents`},k_markt:{de:`Station 1 · Markt verstehen`,en:`Station 1 · Understand the market`},markt_h:{de:`Beleg-Prüfer`,en:`Evidence checker`},
-    reach_p:{de:`Gibt meinen Agenten Internetzugriff ohne API-Schlüssel: Websuche, Seiten lesen, GitHub-Suche, YouTube-Transkripte.`,en:`Gives my agents internet access with no API key: web search, page reading, GitHub search, YouTube transcripts.`},
-    markt_p:{de:`Marktanalyse nur mit Beweis: Jede Zahl braucht Quelle, wörtliches Zitat und Rohdatei, sonst fliegt sie raus.`,en:`Market analysis with proof only: every number needs a source, a verbatim quote and the raw file, or it gets dropped.`},
-    proof_close:{de:`Ich verkaufe keine Technologie, die ich nur <span class="hl">erklären</span> kann.`,en:`I don't sell technology I can only <span class="hl">explain</span>.`},
-
-    stack_label:{de:`Werkzeugkasten`,en:`Toolkit`},
-    stack_h2:{de:`Womit ich arbeite — und wie tief.`,en:`What I work with — and how deep it goes.`},
-    stack_intro:{de:`Eine Liste, in der alles gleich gewichtet ist, sagt nichts. Deshalb nach Tiefe sortiert: <b>was täglich läuft, was ich hole wenn die Aufgabe es verlangt, und was fachliches Fundament ist.</b>`,en:`A list that weights everything equally says nothing. So here it is sorted by depth: <b>what runs daily, what I reach for when the task calls for it, and what is professional groundwork.</b>`},
-    d1t:{de:`Täglich im Einsatz`,en:`Daily driver`},
-    d1d:{de:`Damit baue und betreibe ich meine eigenen Werkzeuge.`,en:`This is what I build and run my own tools with.`},
-    d2t:{de:`Sicher im Griff`,en:`Solid command`},
-    d2d:{de:`Setze ich ein, wenn ein Projekt es braucht — gebaut und zum Laufen gebracht.`,en:`I reach for these when a project needs them — built with and got running.`},
-    d3t:{de:`Fachliches Fundament`,en:`Professional groundwork`},
-    d3d:{de:`Aus dem Vertriebsalltag und dem Studium — die Seite, die Technikprojekte zum Abschluss bringt.`,en:`From daily sales work and my degree — the side that gets technical projects signed.`},
-    d3_law:{de:`Dipl.-Kfm. &amp; MBA E-Business`,en:`Dipl.-Kfm. &amp; MBA E-Business`},
-    certs_label2:{de:`Weitere Zertifizierungen`,en:`Further certifications`},
-    certs_label:{de:`Zertifizierungen · Anthropic Claude Academy (Claude Code, AI Fluency, MCP)`,en:`Certifications · Anthropic Claude Academy (Claude Code, AI Fluency, MCP)`},
-    honest:{de:`<b>Meine Rolle: Vertrieb mit technischer Tiefe – die Architektur großer Systeme verantworten Spezialisten.</b> Ich verstehe den Bedarf, spreche die Sprache beider Seiten und bringe die richtigen Menschen zusammen.`,en:`<b>My role: sales with technical depth – specialists own the architecture of large systems.</b> I understand the need, speak both sides’ language and bring the right people together.`},
-
-    c_label:{de:`Kontakt`,en:`Contact`},
-    c_h2:{de:`Lernen wir uns kennen.`,en:`Let’s connect.`},
-    c_sub:{de:`Ich freue mich über den Austausch zu IT-, AI- und Security-Themen im Vertrieb.`,en:`I am always glad to exchange ideas on IT, AI and security in sales.`},
-    btn_talk2:{de:`Kontakt aufnehmen →`,en:`Get in touch →`},
-    modal_label:{de:`Kontakt`,en:`Contact`},
-    modal_h3:{de:`Schreiben Sie mir — ich melde mich.`,en:`Drop me a line — I’ll be in touch.`},
-    modal_sub:{de:`Geht direkt an mich — kein E-Mail-Programm nötig.`,en:`Goes straight to me — no email app needed.`},
-    modal_sent:{de:`Danke! Ich melde mich.`,en:`Thanks! I'll be in touch.`},
-    modal_ok:{de:`Okay`,en:`Okay`},
-    f_name:{de:`Name`,en:`Name`},f_from:{de:`E-Mail`,en:`Email`},
-    f_phone:{de:`Telefon (optional)`,en:`Phone (optional)`},
-    f_company:{de:`Firma &amp; Rolle`,en:`Company &amp; role`},
-    f_msg:{de:`Nachricht an mich`,en:`Message to me`},
-    f_submit:{de:`Senden`,en:`Send`},
-    vt1t:{de:`Werkbank`,en:`Workbench`},
-    vt1d:{de:`Berufsausbildung Werkzeugmechaniker (Stanz- und Umformtechnik) bei der Audi AG (2001 – 2004), danach Werkzeugmechaniker bei Audi AG und Mercedes-Benz Daimler AG (2004 – 2009).`,en:`Toolmaker apprenticeship (stamping and forming technology) at Audi AG (2001 – 2004), then toolmaker at Audi AG and Mercedes-Benz Daimler AG (2004 – 2009).`},
-    vt1p:{de:`Ich kenne die Werkhalle von innen.`,en:`I know the shop floor from the inside.`},
-    vt2t:{de:`Wirtschaft verstehen`,en:`Understanding business`},
-    vt2d:{de:`Diplom-Kaufmann (BWL) &amp; MBA E-Business and E-Entrepreneurship, Universität Duisburg-Essen.`,en:`Diplom-Kaufmann (business administration) &amp; MBA E-Business and E-Entrepreneurship, University of Duisburg-Essen.`},
-    vt2p:{de:`Zahlen, Recht und Digitalisierung als Fundament.`,en:`Numbers, law and digital as the foundation.`},
-    vt3t:{de:`Verkaufen von Grund auf`,en:`Sales from the ground up`},
-    vt3d:{de:`Breakthrough Service GmbH, Wien: Verkaufspromoter → Trainer (österreichweit) → Teamleiter → Projektleiter (ab 12/2018).`,en:`Breakthrough Service GmbH, Vienna: sales promoter → trainer (Austria-wide) → team lead → project lead (from 12/2018).`},
-    vt3p:{de:`Schnittstelle zu rund 100 Elektronikmärkten, Führung von rund 20 Mitarbeitenden.`,en:`Interface to around 100 electronics stores, leading around 20 people.`},
-    vt4t:{de:`Standort aufbauen`,en:`Building a location`},
-    vt4d:{de:`Account Director, Elevate Staffing Austria / Elevate Global DACH, Wien: Standort Österreich aufgebaut, internes Vertriebsteam für Österreich und Deutschland geleitet, Konzernkunden betreut, Ausschreibungen in Österreich und Deutschland.`,en:`Account Director, Elevate Staffing Austria / Elevate Global DACH, Vienna: built the Austrian location, led the internal sales team for Austria and Germany, managed corporate accounts, tenders in Austria and Germany.`},
-    vt4p:{de:`DACH-Geschäft im Millionenbereich · Testzentrum St. Pölten vom Erstkontakt bis zum Vollbetrieb mit rund 150 Mitarbeitenden.`,en:`DACH business in the millions · test centre in St. Pölten from first contact to full operation with around 150 staff.`},
-    vt5t:{de:`Die Kundenseite`,en:`The customer side`},
-    vt5d:{de:`HR Business Partner, Gebr. Heinemann, Flughäfen Wien, Linz und Salzburg: rund 300 Personen, Sales-Trainings im Shop-Betrieb, Rollout von ATOSS mit CRM-Anbindung.`,en:`HR Business Partner, Gebr. Heinemann, Vienna, Linz and Salzburg airports: around 300 people, sales training in shop operations, ATOSS rollout with CRM integration.`},
-    vt5p:{de:`Ich kenne die Kundenseite: wie intern abgewogen und entschieden wird.`,en:`I know the customer side: how things are weighed and decided internally.`},
-    vt6t:{de:`Niederlassung leiten`,en:`Leading a branch`},
-    vt6d:{de:`Key Account Manager, Adecco, Wiener Neustadt: Aufbau und Leitung der Niederlassung als Hunter und Farmer – Neukundenakquise, Rahmenverträge, Budgetplanung und Marktpotenzialanalysen.`,en:`Key Account Manager, Adecco, Wiener Neustadt: built and led the branch as hunter and farmer – new business, framework agreements, budget planning and market potential analyses.`},
-    vt6p:{de:`€300K Umsatz von null.`,en:`€300K revenue from zero.`},
-    vt7t:{de:`IT, AI und Security verkaufen`,en:`Selling IT, AI and security`},
-    vt7d:{de:`Senior Key Account Manager, IVM Technical Consultants, Wien (technischer und IT-Dienstleister): Aufbau eines IT-Consulting-Angebots (AI-Automatisierung, Freelancer im Werkvertrag, Expertenteam), Vertrieb von AI-Automatisierung und Sicherheitslösungen, Neukundengewinnung, Rahmen- und Werkverträge, Ausschreibungen.`,en:`Senior Key Account Manager, IVM Technical Consultants, Vienna (technical and IT service provider): building an IT consulting offering (AI automation, freelancers on work contracts, expert team), selling AI automation and security solutions, new business, framework and work contracts, tenders.`},
-    vt7p:{de:`Umsatz Bestandskunden ~€500K · ~2 Neukunden/Monat.`,en:`Existing-account revenue ~€500K · ~2 new customers/month.`},
-    vt7y:{de:`04/2026 – heute`,en:`04/2026 – today`},
-    ref_legal:{de:`Die genannten Marken gehören ihren jeweiligen Inhabern. Die Darstellung beschreibt meine Kundenbetreuung und impliziert keine Partnerschaft oder Empfehlung.`,en:`The brands named belong to their respective owners. This presentation describes my client work and implies no partnership or endorsement.`},
-    sg_eu:{de:`Datenschutz: läuft auf EU-Infrastruktur (Hetzner).`,en:`Data protection: runs on EU infrastructure (Hetzner).`},
-    mq_tender:{de:`Ausschreibungen`,en:`Tenders`},mq_frame:{de:`Rahmenverträge`,en:`Framework agreements`},mq_gdpr:{de:`DSGVO`,en:`GDPR`},
-    zv:{de:`Was am Ende zählt.`,en:`What counts in the end.`},fx:{de:`Effekte`,en:`Effects`},
-    sat1:{de:`AI-Automatisierung`,en:`AI automation`},sat2:{de:`Security-Lösungen`,en:`Security solutions`},
-    siegel:{de:`Quellen&shy;belegt`,en:`Source&shy;backed`},
-    footer:{de:`Murat Tikic · IT- &amp; AI-Lösungsvertrieb · Wien, Österreich`,en:`Murat Tikic · IT &amp; AI Solution Sales · Vienna, Austria`}
-  };
-  const META={
+  /* Sprache: Deutsch steht im HTML, Englisch im Attribut data-en */
+  const META = {
     de:{title:'Murat Tikic — Senior Key Account Manager · IT- & AI-Lösungsvertrieb · DACH',desc:'IT- und AI-Lösungsvertrieb in Wien: Neukundengewinnung und Bestandsausbau, AI-Automatisierung und Sicherheitslösungen — mit technischer Tiefe und selbst gebauten Werkzeugen.',ogdesc:'Vertrieb mit technischer Tiefe: AI-Automatisierung und Sicherheitslösungen. Hunter und Farmer, mit eigener Werkzeugkiste.',imgalt:'Murat Tikic — Hunter und Farmer im IT- und AI-Lösungsvertrieb, mit eigener Werkzeugkiste'},
     en:{title:'Murat Tikic — Senior Key Account Manager · IT & AI Solution Sales · DACH',desc:'IT and AI solution sales in Vienna: new business and account growth, AI automation and security solutions — with technical depth and self-built tools.',ogdesc:'Sales with technical depth: AI automation and security solutions. Hunter and farmer, with my own toolkit.',imgalt:'Murat Tikic — hunter and farmer in IT and AI solution sales, with his own toolkit'}
   };
-  let LANG='de';
-  function setLang(l){
-    LANG=(l==='en')?'en':'de';
-    document.documentElement.lang=LANG;
-    const M=META[LANG];document.title=M.title;
-    [['meta[name=description]',M.desc],['meta[property="og:title"]',M.title],['meta[property="og:description"]',M.ogdesc],
-     ['meta[name="twitter:title"]',M.title],['meta[name="twitter:description"]',M.ogdesc],['meta[property="og:image:alt"]',M.imgalt],
-     ['meta[property="og:locale"]',LANG==='en'?'en_US':'de_AT']].forEach(([q,v])=>{const e=document.querySelector(q);if(e)e.setAttribute('content',v);});
-    try{localStorage.setItem('mt_lang',LANG);}catch(e){}
-    document.querySelectorAll('[data-i18n]').forEach(el=>{const v=dict[el.dataset.i18n];if(v&&v[LANG]!=null)el.innerHTML=v[LANG];});
-    document.querySelectorAll('.lang').forEach(b=>b.classList.toggle('active',b.dataset.lang===LANG));
-    dispatchEvent(new CustomEvent('mt:lang'));
+  const texte = $$('[data-en]'); texte.forEach(e => e.dataset.de = e.innerHTML);
+  let lang = 'de';
+  function setLang(l) {
+    lang = l === 'en' ? 'en' : 'de'; root.lang = lang;
+    texte.forEach(e => e.innerHTML = e.dataset[lang]);
+    document.title = META[lang].title; $('meta[name=description]').content = META[lang].desc;
+    $$('.lang').forEach(b => b.classList.toggle('on', b.dataset.lang === lang));
+    try { localStorage.setItem('mt_lang', lang); } catch (e) {}
   }
-  let init='de';
-  try{init=localStorage.getItem('mt_lang');}catch(e){}
-  if(!init){init=(navigator.language||'de').slice(0,2).toLowerCase()==='en'?'en':'de';}
-  /* Sprachwechsel als weiche Überblendung, wo der Browser View Transitions kann */
-  const wechsel=l=>(document.startViewTransition&&!reduce)?document.startViewTransition(()=>setLang(l)):setLang(l);
-  document.querySelectorAll('.lang').forEach(b=>b.addEventListener('click',()=>wechsel(b.dataset.lang)));
-  setLang(init);
+  let start; try { start = localStorage.getItem('mt_lang'); } catch (e) {}
+  setLang(start || ((navigator.language || 'de').startsWith('en') ? 'en' : 'de'));
+  $$('.lang').forEach(b => b.onclick = () => setLang(b.dataset.lang));
 
-  /* ---------- agent network canvas ---------- */
-  const canvas=document.getElementById('net'), ctx=canvas.getContext('2d');
-  let W,H,DPR,nodes=[],pulses=[],mouse={x:-999,y:-999},raf;
-  const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
-  let cAccent,cWarm,isDark;
-  function readColors(){cAccent=css('--teal');cWarm=css('--coral');
-    isDark=false;}
-  function hexToRgb(h){h=h.replace('#','');if(h.length===3)h=h.split('').map(c=>c+c).join('');const n=parseInt(h,16);return [n>>16&255,n>>8&255,n&255];}
-  function resize(){DPR=Math.min(devicePixelRatio||1,2);const r=canvas.getBoundingClientRect();W=r.width;H=r.height;
-    canvas.width=W*DPR;canvas.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0);
-    const density=Math.min(84,Math.max(30,Math.floor(W*H/17000)));nodes=[];
-    for(let i=0;i<density;i++)nodes.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.26,vy:(Math.random()-.5)*.26,r:Math.random()*1.6+1.1,warm:Math.random()<0.13});}
-  const DIST=140;
-  function spawnPulse(){if(pulses.length>7||nodes.length<2)return;const a=nodes[(Math.random()*nodes.length)|0];let best=null,bd=DIST;
-    for(const b of nodes){if(b===a)continue;const d=Math.hypot(a.x-b.x,a.y-b.y);if(d<bd){bd=d;best=b;}}if(best)pulses.push({a,b:best,t:0,sp:0.011+Math.random()*0.012});}
-  function frame(){ctx.clearRect(0,0,W,H);const [ar,ag,ab]=hexToRgb(cAccent),[wr,wg,wb]=hexToRgb(cWarm),base=isDark?1:0.8;
-    for(const n of nodes){n.x+=n.vx;n.y+=n.vy;if(n.x<0||n.x>W)n.vx*=-1;if(n.y<0||n.y>H)n.vy*=-1;
-      const dx=n.x-mouse.x,dy=n.y-mouse.y,dm=Math.hypot(dx,dy);if(dm<120){const f=(120-dm)/120*0.6;n.x+=dx/dm*f;n.y+=dy/dm*f;}}
-    for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++){const a=nodes[i],b=nodes[j],d=Math.hypot(a.x-b.x,a.y-b.y);
-      if(d<DIST){const al=(1-d/DIST)*0.45*base;ctx.strokeStyle=`rgba(${ar},${ag},${ab},${al})`;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();}}
-    for(const n of nodes){const [r,g,bl]=n.warm?[wr,wg,wb]:[ar,ag,ab];ctx.fillStyle=`rgba(${r},${g},${bl},${base})`;ctx.beginPath();ctx.arc(n.x,n.y,n.r,0,Math.PI*2);ctx.fill();}
-    for(let k=pulses.length-1;k>=0;k--){const p=pulses[k];p.t+=p.sp;if(p.t>=1){pulses.splice(k,1);continue;}
-      const x=p.a.x+(p.b.x-p.a.x)*p.t,y=p.a.y+(p.b.y-p.a.y)*p.t,g=ctx.createRadialGradient(x,y,0,x,y,6);
-      g.addColorStop(0,`rgba(${wr},${wg},${wb},.95)`);g.addColorStop(1,`rgba(${wr},${wg},${wb},0)`);ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,6,0,Math.PI*2);ctx.fill();}
-    if(Math.random()<0.04)spawnPulse();raf=requestAnimationFrame(frame);}
-  function startNet(){readColors();resize();cancelAnimationFrame(raf);frame();if(reduce)cancelAnimationFrame(raf);}
-  addEventListener('resize',()=>{readColors();resize();});
-  addEventListener('mousemove',e=>{const r=canvas.getBoundingClientRect();mouse.x=e.clientX-r.left;mouse.y=e.clientY-r.top;});
-  addEventListener('mouseleave',()=>{mouse.x=-999;mouse.y=-999;});
-  new MutationObserver(()=>readColors()).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
-  matchMedia('(prefers-color-scheme: dark)').addEventListener('change',readColors);
-  startNet();
+  if (anim) { $('.hero video').play().catch(() => {}); $$('#track .logo').forEach(l => { const c = l.cloneNode(true); c.classList.add('dup'); c.setAttribute('aria-hidden', 'true'); $$('[data-en]', c).forEach(e => texte.push(e)); $('#track').append(c); }); }
 
-  /* ---------- progress ---------- */
-  const bar=document.getElementById('progress');
-  const onScroll=()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight||1)*100)+'%';};
-  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  /* Reiter: Deal-Kette (läuft selbst, bis man klickt), Werdegang, Werkzeugkasten */
+  $$('[data-tabs]').forEach(g => {
+    const tabs = $$('[role=tab]', g), panes = $$('.pane', g), fill = $('.fill', g);
+    let akt = 0, takt;
+    const zeig = i => { akt = i;
+      tabs.forEach((t, k) => { t.setAttribute('aria-selected', k === i); t.classList.toggle('done', k < i); });
+      panes.forEach((p, k) => p.classList.toggle('on', k === i));
+      if (fill) fill.style.transform = 'scaleX(' + i / (tabs.length - 1) + ')'; };
+    tabs.forEach((t, i) => t.onclick = () => { clearInterval(takt); takt = 0; g.removeAttribute('data-auto'); zeig(i); });
+    $$('.chips', g).forEach(c => [...c.children].forEach((s, i) => s.style.setProperty('--i', i)));
+    zeig(g.dataset.start === 'last' ? tabs.length - 1 : 0);
+    if (g.dataset.start === 'last') { const l = $('.years', g); l.scrollLeft = l.scrollWidth; }
+    if (anim && g.hasAttribute('data-auto')) new IntersectionObserver(es => {
+      clearInterval(takt);
+      if (es[0].isIntersecting && g.hasAttribute('data-auto')) takt = setInterval(() => zeig((akt + 1) % tabs.length), 3200);
+    }, { threshold: .3 }).observe($('.chain', g));
+  });
 
-  /* ---------- reveal + count ---------- */
-  const hasIO='IntersectionObserver' in window;
-  /* Endwerte stehen im HTML (Suchmaschinen, Screening-Tools, ohne JS). Nur wenn animiert wird, startet der Zähler optisch bei 0. */
-  if(hasIO&&!reduce)document.querySelectorAll('[data-count]').forEach(el=>{el.textContent='0';});
-  if(hasIO){
-    const io=new IntersectionObserver((es)=>{es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');en.target.querySelectorAll('[data-count]').forEach(runCount);io.unobserve(en.target);}});},{threshold:.16});
-    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-  }else{document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));}
-  function runCount(el){const target=parseFloat(el.dataset.count),dec=parseInt(el.dataset.dec||'0');
-    if(reduce){el.textContent=dec?String(target.toFixed(dec)).replace('.',','):target;return;}
-    const dur=1200,t0=performance.now();(function step(t){const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3),v=target*e;
-      el.textContent=dec?String(v.toFixed(dec)).replace('.',','):Math.round(v);if(p<1)requestAnimationFrame(step);})(t0);}
+  /* Einblenden und Zahlen hochzählen */
+  if (anim) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .08 });
+    $$('.rv').forEach(e => io.observe(e));
+    const z = new IntersectionObserver(es => { if (!es[0].isIntersecting) return; z.disconnect();
+      $$('[data-count]').forEach(el => { const ziel = +el.dataset.count, t0 = performance.now();
+        (function s(t) { const p = Math.max(0, Math.min(1, (t - t0) / 1200)); el.textContent = Math.round(ziel * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(s); })(t0); });
+    }, { threshold: .4 });
+    z.observe($('#figs'));
+    $$('.card').forEach(c => c.onpointermove = e => { const r = c.getBoundingClientRect(); c.style.setProperty('--mx', e.clientX - r.left + 'px'); c.style.setProperty('--my', e.clientY - r.top + 'px'); });
+  }
+  const bar = $('#progress');
+  addEventListener('scroll', () => bar.style.transform = 'scaleX(' + root.scrollTop / (root.scrollHeight - root.clientHeight || 1) + ')', { passive: true });
 
-  /* ---------- contact modal + small thanks confirmation ---------- */
-  const modal=document.getElementById('contactModal');
-  const thanks=document.getElementById('thanksModal');
-  const open=()=>{modal.classList.add('open');modal.setAttribute('aria-hidden','false');
-    const form=document.getElementById('contactForm');form.hidden=false;form.reset();
-    form.querySelector('button[type="submit"]').disabled=false;
-    const f=modal.querySelector('input');if(f)setTimeout(()=>f.focus(),50);};
-  const close=()=>{modal.classList.remove('open');modal.setAttribute('aria-hidden','true');};
-  const openThanks=()=>{thanks.classList.add('open');thanks.setAttribute('aria-hidden','false');};
-  const closeThanks=()=>{thanks.classList.remove('open');thanks.setAttribute('aria-hidden','true');};
-  document.querySelectorAll('.js-contact').forEach(b=>b.addEventListener('click',open));
-  modal.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',close));
-  thanks.querySelectorAll('[data-close-thanks]').forEach(b=>b.addEventListener('click',closeThanks));
-  document.getElementById('thanksOk').addEventListener('click',closeThanks);
-  addEventListener('keydown',e=>{if(e.key==='Escape'){close();closeThanks();}});
-  /* Google Sheet "Murat Landingpage Nachrichten" as the backend — no mail client needed
-     on the visitor's side. SHEET_ENDPOINT is the Apps Script Web App URL deployed from
-     that sheet (Extensions > Apps Script > doPost > Deploy > Web app). fetch fires with
-     mode:'no-cors' because Apps Script web apps don't return CORS headers for a foreign
-     origin like this one — the request still reaches the script and the row still gets
-     appended, we just can't read a response back, so success is assumed once the fetch
-     promise resolves without a network error. */
-  const SHEET_ENDPOINT='https://script.google.com/macros/s/AKfycbxp_eLkpDnR4WroJs-oN-Ko5Ga57HxgUp1-j0G7DIarym194kPoZSSr0TTfbn8bR_CnOQ/exec';
-  document.getElementById('contactForm').addEventListener('submit',(e)=>{
+  /* Kontakt: Nachricht landet im Google Sheet (no-cors, Antwort nicht lesbar) */
+  const dlg = $('#contact'), danke = $('#thanks'), form = $('#contactForm');
+  $$('.js-contact').forEach(b => b.onclick = () => { form.reset(); $('[type=submit]', form).disabled = false; dlg.showModal(); });
+  $$('dialog').forEach(d => d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-close]')) d.close(); }));
+  form.addEventListener('submit', e => {
     e.preventDefault();
-    const form=e.target,d=new FormData(form);
-    const name=(d.get('name')||'').trim(),from=(d.get('from')||'').trim(),phone=(d.get('phone')||'').trim(),comp=(d.get('company')||'').trim(),msg=(d.get('msg')||'').trim();
-    const btn=form.querySelector('button[type="submit"]');
-    btn.disabled=true;
-    fetch(SHEET_ENDPOINT,{method:'POST',mode:'no-cors',body:new URLSearchParams({name,email:from,phone,company:comp,msg,lang:LANG})})
-      .then(()=>{close();openThanks();})
-      .catch(()=>{btn.disabled=false;alert(LANG==='en'?'Something went wrong — please try again.':'Etwas ist schiefgelaufen — bitte nochmal versuchen.');});
+    const d = new FormData(form), v = k => (d.get(k) || '').trim(), btn = $('[type=submit]', form);
+    btn.disabled = true;
+    fetch('https://script.google.com/macros/s/AKfycbxp_eLkpDnR4WroJs-oN-Ko5Ga57HxgUp1-j0G7DIarym194kPoZSSr0TTfbn8bR_CnOQ/exec', { method: 'POST', mode: 'no-cors', body: new URLSearchParams({ name: v('name'), email: v('from'), phone: v('phone'), company: v('company'), msg: v('msg'), lang }) })
+      .then(() => { dlg.close(); danke.showModal(); })
+      .catch(() => { btn.disabled = false; alert(lang === 'en' ? 'Something went wrong, please try again.' : 'Etwas ist schiefgelaufen, bitte nochmal versuchen.'); });
   });
 })();
 </script>
-
-
-<style id="motion-css">
-  /* Bewegungsschicht (GSAP/Lenis) — ?ruhig oder OS „Bewegung reduzieren" schaltet sie ab */
-  #progress{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);
-    background:linear-gradient(90deg,var(--accent,#0F766E),var(--coral,#E0653A));z-index:200;pointer-events:none}
-  .card,.mode,.stat{--mx:50%;--my:0%}
-  .card::before,.mode::before,.stat::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
-    background:radial-gradient(340px circle at var(--mx) var(--my),rgba(15,118,110,.14),transparent 60%);opacity:0;transition:opacity .35s}
-  .card:hover::before,.mode:hover::before,.stat:hover::before{opacity:1}
-  .card,.mode,.stat{position:relative;overflow:hidden}
-  .hero h1 .w{display:inline-block;will-change:transform}
-  .chip{will-change:transform}
-  html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
-  .motion-on .chip:hover{transform:translateY(-2px) scale(1.04);transition:transform .2s}
-</style>
-
-<div id="progress" aria-hidden="true"></div>
-<script src="assets/vendor/gsap.min.js"></script>
-<script src="assets/vendor/ScrollTrigger.min.js"></script>
-<script src="assets/vendor/lenis.min.js"></script>
-<script id="motion-js">
-(() => {
-  const ruhig = window.MT_RUHIG;
-  if (ruhig || !window.gsap || !window.ScrollTrigger) return;
-  document.documentElement.classList.add('motion-on');
-  gsap.registerPlugin(ScrollTrigger);
-
-  // weiches Scrollen
-  if (window.Lenis) {
-    const lenis = new Lenis({ lerp: 0.1, smoothWheel: true });
-    lenis.on('scroll', ScrollTrigger.update);
-    gsap.ticker.add(t => lenis.raf(t * 1000));
-    gsap.ticker.lagSmoothing(0);
-  }
-
-  // Lesefortschritt oben
-  gsap.to('#progress', { scaleX: 1, ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: 0.2 } });
-
-  // Hero: Überschrift wortweise hochfahren (nach dem Schriftladen, wegen i18n erst nach dessen Setzen)
-  const heroH1 = document.querySelector('.hero h1');
-  const wrap = el => {
-    const walk = n => [...n.childNodes].forEach(c => {
-      if (c.nodeType === 3) {
-        const f = document.createDocumentFragment();
-        c.textContent.split(/(\s+)/).forEach(p => {
-          if (!p.trim()) { f.append(p); return; }
-          const o = document.createElement('span'); o.style.cssText = 'display:inline-block;overflow:hidden;vertical-align:top';
-          const i = document.createElement('span'); i.className = 'w'; i.textContent = p; o.append(i); f.append(o);
-        });
-        c.replaceWith(f);
-      } else if (c.nodeType === 1) walk(c);
-    });
-    walk(el);
-  };
-  document.fonts.ready.then(() => {
-    if (heroH1 && !heroH1.dataset.split) {
-      heroH1.dataset.split = '1';
-      wrap(heroH1);
-      gsap.from('.hero h1 .w', { yPercent: 115, rotate: 4, duration: 1, ease: 'power4.out', stagger: 0.07, delay: 0.15 });
-    }
-    gsap.from('.hero-name, .hero .eyebrow, .hero .lead, .hero .cta, .hero .badge', { y: 24, opacity: 0, duration: .9, ease: 'power3.out', stagger: .12, delay: .5, clearProps: 'transform,opacity' });
-  });
-
-  // Karten / Stats: gestaffelt einfahren + Maus-Licht
-  const stagger = (sel, parent) => {
-    const els = gsap.utils.toArray(sel);
-    if (!els.length) return;
-    gsap.from(els, { y: 46, opacity: 0, scale: .97, duration: .9, ease: 'power3.out', stagger: .12,
-      clearProps: 'transform,opacity',
-      scrollTrigger: { trigger: parent ? document.querySelector(parent) : els[0], start: 'top 82%' } });
-  };
-  gsap.utils.toArray('.band').forEach(b => {
-    gsap.from(b.querySelectorAll('.chip'), { y: 16, opacity: 0, duration: .5, ease: 'power2.out', stagger: .035, clearProps: 'transform,opacity',
-      scrollTrigger: { trigger: b, start: 'top 85%' } });
-  });
-  document.addEventListener('pointermove', e => {
-    const t = e.target.closest && e.target.closest('.card,.mode,.stat');
-    if (!t) return;
-    const r = t.getBoundingClientRect();
-    t.style.setProperty('--mx', (e.clientX - r.left) + 'px');
-    t.style.setProperty('--my', (e.clientY - r.top) + 'px');
-  }, { passive: true });
-
-  // Hero-Hintergrund atmet mit dem Scroll (leichte Parallaxe)
-  const bg = document.querySelector('.hero-bg, .hero-bg-video');
-  if (bg) gsap.to(bg, { yPercent: 14, scale: 1.06, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
-
-  // Kennzahlen laufen hoch, wenn sie sichtbar werden (Zähler der Seite selbst bleiben unberührt)
-  window.addEventListener('load', () => ScrollTrigger.refresh());
-})();
-</script>
-
-<style id="v2-css">
-  /* Zahlen */
-  .numbers .stats{margin-top:8px}
-  /* CV-Zeile im Hero */
-  .cvrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:16px;font-size:14px}
-  .cvrow .cvl{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint,#8a97a0)}
-  .cvrow a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;opacity:.85;transition:opacity .2s,color .2s}
-  .cvrow a:hover{opacity:1;color:var(--coral)}
-  .cvrow a[download]{font-family:var(--mono);font-size:11px;border:1px solid currentColor;border-radius:6px;padding:2px 7px;margin-left:-4px}
-  .cvrow .sep{opacity:.4}
-  /* Kontakt: CV-Karten */
-  .cvcards{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:34px}
-  .cvcard{display:flex;align-items:center;gap:18px;padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:var(--surface);box-shadow:0 10px 30px -20px rgba(20,32,28,.35)}
-  .cvcard .k{font-weight:600;font-size:15px}
-  .cvcard .r{display:flex;gap:8px}
-  .cvcard a{font-size:13px;text-decoration:none;color:var(--teal-deep);padding:6px 12px;border-radius:8px;border:1px solid var(--teal);transition:transform .2s,background .2s,color .2s}
-  .cvcard a:hover{transform:translateY(-2px);background:var(--teal);color:#fff}
-  /* Werdegang-Zeitstrahl */
-  .vt{position:relative;padding-left:46px;display:flex;flex-direction:column;gap:30px}
-  .vt-line{position:absolute;left:9px;top:8px;bottom:8px;width:3px;border-radius:3px;background:var(--line,#e2e6e4);overflow:hidden}
-  .vt-line i{position:absolute;inset:0;transform-origin:50% 0;transform:scaleY(0);background:linear-gradient(180deg,var(--teal),var(--violet),var(--coral))}
-  .vt-item{position:relative;padding:20px 22px 20px;background:var(--surface);border:1px solid var(--line);border-radius:18px;transition:box-shadow .3s,border-color .3s,transform .3s}
-  .vt-item::before{content:"";position:absolute;left:-45px;top:26px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--teal);box-shadow:0 0 0 5px var(--bg);transition:background .3s,border-color .3s,box-shadow .3s}
-  .vt-item.on{border-color:var(--teal);box-shadow:0 18px 40px -24px rgba(14,163,148,.55)}
-  .vt-item.on::before{background:var(--teal)}
-  .vt-item.dest.on{border-color:var(--coral);box-shadow:0 18px 44px -22px rgba(255,122,87,.6)}
-  .vt-item.dest::before{border-color:var(--coral)}
-  .vt-item.dest.on::before{background:var(--coral);box-shadow:0 0 0 5px var(--bg),0 0 22px var(--coral)}
-  .vt-yr{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--teal);font-variant-numeric:tabular-nums}
-  .vt-item.dest .vt-yr{color:var(--coral)}
-  .vt-item h3{font-family:var(--serif);font-size:clamp(19px,2vw,23px);margin:6px 0 6px;line-height:1.2}
-  .vt-item p{margin:0;font-size:14.5px;line-height:1.55;color:var(--muted)}
-  .vt-proof{margin-top:12px;padding-left:12px;border-left:3px solid var(--coral);font-size:13.5px;font-weight:600;color:var(--ink)}
-  /* Marquee */
-  .mq{overflow:hidden;background:linear-gradient(96deg,var(--teal),var(--violet) 55%,var(--coral));color:#fff;padding:18px 0;transform:rotate(-1deg);box-shadow:0 18px 40px -24px rgba(14,163,148,.6);margin:44px -2vw}
-  .mq-track{display:flex;gap:44px;width:max-content;animation:mq 38s linear infinite;font-family:var(--serif);font-size:clamp(20px,3vw,34px);font-style:italic}
-  .mq-track span{white-space:nowrap}
-  .mq-track span::after{content:"✦";margin-left:44px;color:rgba(255,255,255,.75);font-style:normal;font-size:.7em}
-  @keyframes mq{to{transform:translateX(-50%)}}
-  @media (prefers-reduced-motion:reduce){html:not(.fx-an) .mq-track{animation:none}}
-  html:not(.motion-on) .mq-track{animation-duration:90s}
-  /* Portrait + Buttons */
-  .portrait .frame{transition:transform .1s}
-  @media (max-width:700px){.vt{padding-left:38px}.vt-item::before{left:-37px}.cvcard{width:100%;justify-content:space-between}}
-</style>
-
-<script id="v2-js">
-(() => {
-  if (document.documentElement.classList.contains('motion-on') === false) {
-    // ohne Bewegung: Zeitstrahl komplett sichtbar und aktiv
-    document.querySelectorAll('.vt-item').forEach(i => i.classList.add('on'));
-    const f = document.querySelector('.vt-line i'); if (f) f.style.transform = 'scaleY(1)';
-    return;
-  }
-  gsap.registerPlugin(ScrollTrigger);
-  const items = gsap.utils.toArray('.vt-item');
-  const vt = document.getElementById('vt');
-  if (vt && items.length) {
-    gsap.to('.vt-line i', { scaleY: 1, ease: 'none', scrollTrigger: { trigger: vt, start: 'top 70%', end: 'bottom 60%', scrub: 0.4 } });
-    items.forEach(it => {
-      gsap.from(it, { x: 40, opacity: 0, duration: .8, ease: 'power3.out', clearProps: 'transform,opacity',
-        scrollTrigger: { trigger: it, start: 'top 88%' } });
-      ScrollTrigger.create({ trigger: it, start: 'top 62%', onEnter: () => it.classList.add('on'), onLeaveBack: () => it.classList.remove('on') });
-    });
-  }
-  // Überschriften wortweise einfahren
-  const wrapWords = el => {
-    const walk = n => [...n.childNodes].forEach(c => {
-      if (c.nodeType === 3) {
-        const f = document.createDocumentFragment();
-        c.textContent.split(/(\s+)/).forEach(p => {
-          if (!p.trim()) { f.append(p); return; }
-          const o = document.createElement('span'); o.style.cssText = 'display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em';
-          const i = document.createElement('span'); i.className = 'w2'; i.style.display = 'inline-block'; i.textContent = p; o.append(i); f.append(o);
-        });
-        c.replaceWith(f);
-      } else if (c.nodeType === 1) walk(c);
-    });
-    walk(el);
-  };
-  document.fonts.ready.then(() => {
-    document.querySelectorAll('section h2').forEach(h => {
-      if (h.closest('.hero') || h.dataset.sp) return;
-      h.dataset.sp = '1'; wrapWords(h);
-      gsap.from(h.querySelectorAll('.w2'), { yPercent: 110, duration: .9, ease: 'power4.out', stagger: .05, scrollTrigger: { trigger: h, start: 'top 88%' } });
-    });
-    ScrollTrigger.refresh();
-  });
-  // Portrait neigt sich zur Maus
-  const fr = document.querySelector('.portrait');
-  if (fr && matchMedia('(pointer:fine)').matches) {
-    const rx = gsap.quickTo(fr, 'rotationX', { duration: .5, ease: 'power3' }), ry = gsap.quickTo(fr, 'rotationY', { duration: .5, ease: 'power3' });
-    gsap.set(fr, { transformPerspective: 900 });
-    addEventListener('pointermove', e => { const r = fr.getBoundingClientRect(); ry(((e.clientX - (r.left + r.width / 2)) / innerWidth) * 16); rx(-((e.clientY - (r.top + r.height / 2)) / innerHeight) * 12); }, { passive: true });
-  }
-  // magnetische Buttons
-  if (matchMedia('(pointer:fine)').matches) {
-    document.querySelectorAll('.btn.primary, .btn.ghost, .cvcard a').forEach(b => {
-      const x = gsap.quickTo(b, 'x', { duration: .4, ease: 'power3' }), y = gsap.quickTo(b, 'y', { duration: .4, ease: 'power3' });
-      b.addEventListener('pointermove', e => { const r = b.getBoundingClientRect(); x((e.clientX - (r.left + r.width / 2)) * .22); y((e.clientY - (r.top + r.height / 2)) * .3); });
-      b.addEventListener('pointerleave', () => { x(0); y(0); });
-    });
-  }
-  // Marquee zieht beim Scrollen mit
-  const mq = document.querySelector('.mq-track');
-  if (mq) gsap.to('.mq', { rotation: 1, ease: 'none', scrollTrigger: { trigger: '.mq', start: 'top bottom', end: 'bottom top', scrub: true } });
-})();
-</script>
-
-<style id="v3-css">
-  /* schräge Kapitelkanten (Muster BurgKebap): Panel bleibt Original-Farbe, nur die Kante kippt */
-  .panel{--sk:clamp(18px,3.2vw,48px);clip-path:polygon(0 var(--sk),100% 0,100% calc(100% - var(--sk)),0 100%);
-    margin-block:calc(var(--sk) * -1);border-block:var(--sk) solid transparent;position:relative}
-  /* Werdegang: laufendes Jahr + leuchtender Punkt */
-  .vt-year{display:none;position:absolute;right:0;top:-12px;margin:0;font-family:var(--mono);font-size:clamp(44px,5.2vw,76px);font-weight:600;letter-spacing:-.05em;line-height:1;
-    background:linear-gradient(96deg,var(--teal),var(--violet),var(--coral));-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
-  .motion-on .vt-year{display:block}
-  .vt-orb{display:none;position:absolute;left:3px;top:0;width:15px;height:15px;margin-left:0;border-radius:50%;z-index:3;
-    background:var(--coral);box-shadow:0 0 0 5px rgba(255,122,87,.22),0 0 26px 6px rgba(255,122,87,.55)}
-  .motion-on .vt-orb{display:block}
-  /* Tilt: CSS-Hover-Transform weicht GSAP */
-  .motion-on .card,.motion-on .stat,.motion-on .mode,.motion-on .vt-item{transition:box-shadow .25s ease,border-color .3s}
-  .motion-on .card:hover,.motion-on .stat:hover{transform:none}
-  /* Pullquote: Wörter erscheinen mit dem Scrollen */
-  .pullquote .pw{display:inline-block}
-  @media (max-width:900px){.vt-year{position:static;font-size:52px;margin-top:16px}}
-</style>
-
-<script id="v3-js">
-(() => {
-  if (!document.documentElement.classList.contains('motion-on')) return;
-  gsap.registerPlugin(ScrollTrigger);
-  const fine = matchMedia('(pointer:fine)').matches;
-
-  // 1) Werdegang: Orb wandert mit, Jahreszahl läuft hoch (und zurück)
-  const vt = document.getElementById('vt'), orb = document.getElementById('vtOrb'), yr = document.getElementById('vtYear');
-  if (vt && orb) {
-    gsap.fromTo(orb, { y: 0 }, { y: () => vt.offsetHeight - 22, ease: 'none',
-      scrollTrigger: { trigger: vt, start: 'top 70%', end: 'bottom 60%', scrub: 0.4, invalidateOnRefresh: true } });
-  }
-  if (vt && yr) {
-    const stops = [2001, 2009, 2014, 2021, 2023, 2025, 2026];
-    const o = { v: 2001 };
-    const go = t => gsap.to(o, { v: t, duration: .9, ease: 'power2.out', snap: { v: 1 }, overwrite: true, onUpdate: () => { yr.textContent = Math.round(o.v); } });
-    gsap.utils.toArray('.vt-item').forEach((it, i) => {
-      ScrollTrigger.create({ trigger: it, start: 'top 62%', onEnter: () => go(stops[i]), onLeaveBack: () => go(stops[Math.max(0, i - 1)]) });
-    });
-  }
-
-  // 2) Pullquote: Wort für Wort scharf (Alexander-Muster „Pin-Reveal-Text")
-  document.querySelectorAll('.pullquote').forEach(q => {
-    const walk = n => [...n.childNodes].forEach(c => {
-      if (c.nodeType === 3) {
-        const f = document.createDocumentFragment();
-        c.textContent.split(/(\s+)/).forEach(p => { if (!p.trim()) { f.append(p); return; } const sp = document.createElement('span'); sp.className = 'pw'; sp.textContent = p; f.append(sp); });
-        c.replaceWith(f);
-      } else if (c.nodeType === 1) walk(c);
-    });
-    walk(q);
-    gsap.fromTo(q.querySelectorAll('.pw'), { opacity: .14, y: 6 }, { opacity: 1, y: 0, ease: 'none', stagger: .12,
-      scrollTrigger: { trigger: q, start: 'top 85%', end: 'bottom 45%', scrub: true } });
-  });
-
-  // 3) Kapitel-Panels: Inhalt wächst aus der schrägen Kante (Reveal)
-  gsap.utils.toArray('.panel').forEach(p => {
-    const w = p.querySelector('.wrap'); if (!w) return;
-    gsap.fromTo(w, { scale: .93, y: 60, opacity: .2 }, { scale: 1, y: 0, opacity: 1, ease: 'none', transformOrigin: '50% 0',
-      scrollTrigger: { trigger: p, start: 'top 92%', end: 'top 35%', scrub: true } });
-  });
-
-  // 4) Hunter ←→ Farmer: von links und rechts hereinfahren
-  const hunt = document.querySelector('.mode.hunt'), farm = document.querySelector('.mode.farm');
-  if (hunt && farm) {
-    gsap.from(hunt, { x: -120, rotate: -3, opacity: 0, duration: 1.1, ease: 'power4.out', clearProps: 'transform,opacity', scrollTrigger: { trigger: hunt, start: 'top 85%' } });
-    gsap.from(farm, { x: 120, rotate: 3, opacity: 0, duration: 1.1, ease: 'power4.out', clearProps: 'transform,opacity', scrollTrigger: { trigger: farm, start: 'top 85%' } });
-  }
-
-  // 5) Kundenkarten kippen ein (Karten-Fächer wie im Döner-Mockup)
-  const pf = gsap.utils.toArray('.pf');
-  if (pf.length) gsap.from(pf, { y: 70, rotate: i => (i % 2 ? 5 : -5), scale: .86, opacity: 0, duration: .8, ease: 'back.out(1.5)', stagger: { each: .06, from: 'start' },
-    clearProps: 'transform,opacity', scrollTrigger: { trigger: pf[0], start: 'top 88%' } });
-
-  // 6) Werkzeugkasten-Bänder: abwechselnd von links/rechts
-  gsap.utils.toArray('.band').forEach((b, i) => gsap.from(b, { x: i % 2 ? 90 : -90, opacity: 0, duration: 1, ease: 'power3.out', clearProps: 'transform,opacity', scrollTrigger: { trigger: b, start: 'top 88%' } }));
-
-  // 7) Hero: Ring dreht, Portrait schwebt beim Scrollen weg
-  const ring = document.querySelector('.portrait .ring'), por = document.querySelector('.portrait .frame');
-  if (ring) gsap.to(ring, { rotate: 200, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
-  if (por) gsap.to('.portrait', { yPercent: -10, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
-
-  // 8) Kontakt: Überschrift + Knopf poppen
-  gsap.from('.contact .big .btn', { scale: .6, opacity: 0, duration: .8, ease: 'back.out(2)', clearProps: 'transform,opacity', scrollTrigger: { trigger: '.contact .big', start: 'top 92%' } });
-
-  // 9) Karten/Kacheln neigen sich zur Maus (3D-Tilt)
-  if (fine) {
-    document.querySelectorAll('.card,.stat,.mode').forEach(el => {
-      gsap.set(el, { transformPerspective: 800 });
-      const rx = gsap.quickTo(el, 'rotationX', { duration: .45, ease: 'power3' }), ry = gsap.quickTo(el, 'rotationY', { duration: .45, ease: 'power3' });
-      el.addEventListener('pointermove', e => { const r = el.getBoundingClientRect(); ry(((e.clientX - r.left) / r.width - .5) * 8); rx(-((e.clientY - r.top) / r.height - .5) * 8); });
-      el.addEventListener('pointerleave', () => { rx(0); ry(0); });
-    });
-  }
-  window.addEventListener('load', () => ScrollTrigger.refresh());
-})();
-</script>
-<style id="polish-css">
-  /* Robustheit: kein horizontales Scrollen (Marquee/Aurora ragen über den Rand), Fokus sichtbar, Tippflächen >= 44 px */
-  html,body{overflow-x:clip;max-width:100%}
-  a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,.cert:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
-  .lang,.li,.modal-x,.cvrow a,.cvcard a,.cert,.btn,.thanks .btn{min-height:44px}
-  .lang,.li,.modal-x{min-width:44px}
-  .cvrow a,.cvcard .r a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;padding-inline:6px}
-  .modal-card input,.modal-card textarea{min-height:44px;font-size:16px}
-  /* Kontrast (WCAG AA): Akzent-Teal als Fließtext auf hellem Grund dunkler, Hinweiszeilen nicht zu blass */
-  .portrait .badge b,.sec-label,.vt-yr,.pullquote .hl{color:#087A6E}
-  .panel .sec-label{color:var(--teal)}
-  .pf-note,footer{color:#5E6B65}
-  .vt-item.dest .vt-yr{color:#B8421F}
-</style>
-<style id="v4-css">
-  /* laufendes Jahr unter dem Text statt quer über der Überschrift */
-  .sticky-head .vt-year{position:static;margin-top:22px}
-  /* Handy: Sprachwahl scrollt mit der Seite weg, statt Text zu verdecken */
-  @media (max-width:700px){.langsw{position:absolute}}
-  #werdegang{scroll-margin-top:70px}
-  /* Headline: der Verlauf muss auf jedem animierten Wort selbst liegen, sonst bleibt der Text unsichtbar */
-  .grad .w{background:linear-gradient(96deg,var(--teal),var(--violet),var(--coral),var(--teal));background-size:280% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:hue 9s ease infinite}
-  .pf{min-width:0}
-  @media (min-width:901px){.hero-scrim{background:linear-gradient(100deg,var(--bg) 34%,color-mix(in srgb,var(--bg) 68%,transparent) 54%,transparent 82%)}}
-  @media (prefers-reduced-motion:reduce){html:not(.fx-an) .grad .w{animation:none}}
-  /* 11 Kundenkarten: letzte Reihe zentriert statt Lücke */
-  .pf-grid{display:flex;flex-wrap:wrap;justify-content:center}
-  .pf{flex:0 0 calc((100% - 42px)/4)}
-  @media (max-width:1000px){.pf{flex-basis:calc((100% - 28px)/3)}}
-  @media (max-width:560px){.pf{flex-basis:calc((100% - 10px)/2)}}
-  .pf-legal{font-size:11.5px;line-height:1.5;color:#5E6B65;max-width:70ch;margin:8px 0 0}
-  .pf .biz svg{transition:transform .35s cubic-bezier(.3,1.8,.5,1)}
-  .pf:hover .biz svg{transform:rotate(-12deg) scale(1.3)}
-  .eu{display:flex;align-items:flex-start;gap:8px;font-size:12.5px;line-height:1.45;color:var(--ink);padding:9px 12px;border-radius:10px;background:color-mix(in srgb,var(--teal) 10%,transparent)}
-  .eu svg{width:16px;height:16px;flex:none;margin-top:1px;color:#087A6E}
-  /* WächterScan vorne: Prüf-Strahl läuft über die Karte */
-  .card.ws{border-color:color-mix(in srgb,var(--teal) 55%,var(--line))}
-  .motion-on .card.ws .kicker{position:relative;display:inline-block;padding-left:18px}
-  .motion-on .card.ws .kicker::before{content:"";position:absolute;left:0;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--teal);animation:ping 2s ease-out infinite}
-  @keyframes ping{0%{box-shadow:0 0 0 0 rgba(14,163,148,.6)}80%,100%{box-shadow:0 0 0 9px rgba(14,163,148,0)}}
-  .motion-on .card.ws .scan{position:absolute;left:0;right:0;top:0;height:70px;pointer-events:none;background:linear-gradient(180deg,transparent,rgba(14,163,148,.16));border-bottom:2px solid rgba(14,163,148,.55);animation:scan 4.5s cubic-bezier(.5,0,.5,1) infinite}
-  @keyframes scan{0%{transform:translateY(-74px);opacity:0}12%{opacity:1}60%{opacity:1}75%,100%{transform:translateY(360px);opacity:0}}
-  /* Deal-Kette: Stationen leuchten nacheinander auf */
-  .motion-on .chain .step::before{transform-origin:0 50%;transform:scaleX(0);transition:transform .45s ease}
-  .motion-on .chain .step.an::before{transform:scaleX(1)}
-  .motion-on .chain .no{transition:background .3s,color .3s,transform .4s cubic-bezier(.3,1.9,.5,1),box-shadow .3s}
-  .motion-on .chain .step.an .no{background:var(--teal);color:#04120F;transform:scale(1.18);box-shadow:0 0 0 6px rgba(14,163,148,.18)}
-  .motion-on .chain .step.an:last-child .no{background:var(--coral);box-shadow:0 0 0 6px rgba(255,122,87,.2)}
-  .chain .step:hover .st{color:var(--teal)}
-  /* Laufband hält beim Darüberfahren an */
-  .mq:hover .mq-track{animation-play-state:paused}
-  .vt-item h3{text-wrap:balance}
-  @media (max-width:900px){.vt-year{font-size:44px}}
-</style>
-<script id="v4-js">
-(() => {
-  if (!document.documentElement.classList.contains('motion-on')) return;
-  const ws = document.querySelector('.card.ws');
-  if (ws) { const sc = document.createElement('span'); sc.className = 'scan'; sc.setAttribute('aria-hidden', 'true'); ws.append(sc); }
-  const steps = [...document.querySelectorAll('.chain .step')];
-  const chain = document.querySelector('.chain');
-  if (chain) {
-    let timer = [];
-    ScrollTrigger.create({ trigger: chain, start: 'top 80%',
-      onEnter: () => { timer = steps.map((s, i) => setTimeout(() => s.classList.add('an'), 250 + i * 380)); },
-      onLeaveBack: () => { timer.forEach(clearTimeout); steps.forEach(s => s.classList.remove('an')); } });
-  }
-  /* Klick in den Hero: Signalwelle im Netz */
-  const hero = document.querySelector('.hero');
-  hero.addEventListener('click', e => {
-    if (e.target.closest('a,button')) return;
-    const r = hero.getBoundingClientRect(), w = document.createElement('span');
-    w.setAttribute('aria-hidden', 'true');
-    w.style.cssText = 'position:absolute;z-index:1;width:24px;height:24px;margin:-12px;border-radius:50%;border:2px solid var(--coral);pointer-events:none;left:' + (e.clientX - r.left) + 'px;top:' + (e.clientY - r.top) + 'px';
-    hero.append(w);
-    gsap.to(w, { scale: 11, opacity: 0, duration: .9, ease: 'power2.out', onComplete: () => w.remove() });
-  });
-})();
-</script>
-<style id="v5-css">
-  .fxbtn{display:flex;align-items:center;gap:6px;min-height:44px;min-width:44px;justify-content:center;border:0;border-left:1px solid var(--line);background:none;cursor:pointer;font-family:var(--mono);font-size:11px;font-weight:600;color:var(--muted);padding:6px 12px;border-radius:0 999px 999px 0}
-  .fxbtn i{font-style:normal;font-size:14px}
-  .fx-an .fxbtn{color:#087A6E}
-  .fx-an .fxbtn i{display:inline-block;animation:spin 5s linear infinite}
-  html:not(.fx-an) .fxbtn{background:var(--coral);color:#2A0D04}
-  @media (max-width:560px){.fxbtn span{display:none}}
-
-  /* schwebende Schlagworte ums Porträt */
-  .portrait .sat{position:absolute;z-index:3;font-family:var(--mono);font-size:11px;font-weight:600;color:#14201C;background:rgba(255,255,255,.94);border-radius:999px;padding:7px 13px;white-space:nowrap;box-shadow:0 10px 26px -12px rgba(0,0,0,.5);border-left:3px solid var(--c)}
-  .sat.s1{--c:var(--teal);top:4%;left:-13%}
-  .sat.s2{--c:var(--coral);top:17%;right:-12%}
-  .sat.s3{--c:var(--violet);bottom:21%;left:-15%}
-  .fx-an .sat{animation:schweb 5.5s ease-in-out infinite}
-  .fx-an .sat.s2{animation-delay:-1.8s}.fx-an .sat.s3{animation-delay:-3.4s}
-  @keyframes schweb{0%,100%{translate:0 0}50%{translate:0 -11px}}
-  @media (max-width:560px){.sat.s1{left:-9%}.sat.s2{right:-11%}.sat.s3{left:-11%}.portrait .sat{font-size:10px;padding:6px 10px}}
-
-  /* Zahlen-Bühne: Kreis öffnet sich */
-  .zv{display:none}
-  .motion-on .numbers.buehne{height:100vh;height:100svh;min-height:520px;padding:0;overflow:hidden}
-  .motion-on .buehne .zv{display:flex;position:absolute;inset:0;align-items:center;justify-content:center;text-align:center;padding:0 24px;font-family:var(--serif);font-weight:600;font-size:clamp(38px,7.4vw,108px);line-height:1.08;text-wrap:balance;color:var(--ink)}
-  .zb{position:absolute;inset:0;display:flex;align-items:center;--ink:var(--panel-ink);--muted:var(--panel-muted);--line:var(--panel-line);--surface:rgba(255,255,255,.06);--bg:var(--panel);color:var(--panel-ink);
-    background:radial-gradient(60% 55% at 15% 10%,rgba(14,163,148,.42),transparent 70%),radial-gradient(55% 55% at 90% 90%,rgba(255,122,87,.34),transparent 70%),radial-gradient(60% 60% at 80% 5%,rgba(123,107,240,.34),transparent 70%),var(--panel)}
-  .zb>.wrap{width:100%}
-  .zb .sec-label{color:var(--teal)}
-  .zb .stat{backdrop-filter:blur(6px)}
-  @media (max-width:900px){.zb .stats{grid-template-columns:1fr 1fr;gap:10px}.zb .stat{padding:18px 14px}.zb .stat .fig{font-size:25px}.zb .stat .lab{font-size:11.5px}.zb h2{font-size:28px;margin-bottom:18px}}
-
-  /* Hunter/Farmer: gegenläufige Riesenschrift */
-  .kin{display:none}
-  .motion-on .kin{display:block;overflow:hidden;font-family:"Segoe UI Variable Display","Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:-.035em;font-size:clamp(46px,9vw,132px);line-height:1.04;white-space:nowrap;margin:0 0 clamp(26px,4vw,48px)}
-  .kin span{display:block;width:max-content;color:transparent;background:linear-gradient(90deg,var(--coral),var(--amber),var(--coral)) 0 0/900px 100% repeat-x;-webkit-background-clip:text;background-clip:text;will-change:transform}
-  .kin span+span{background-image:linear-gradient(90deg,var(--teal),var(--violet),var(--teal));opacity:.88}
-
-  /* Werkzeuge: am großen Bildschirm seitwärts durchscrollen */
-  .qbalken{display:none}
-  .quer.an{min-height:100vh;display:flex;flex-direction:column;justify-content:center;overflow:hidden;padding:40px 0}
-  .quer.an>.wrap{width:100%}
-  .quer.an .sticky-grid{display:block}
-  .quer.an .sticky-head{position:static}
-  .quer.an h2{max-width:34ch;font-size:clamp(28px,3vw,40px);margin-bottom:12px}
-  .quer.an .prose{max-width:92ch;font-size:15.5px}
-  .quer.an .cards{display:flex;gap:24px;width:max-content;margin-top:30px;align-items:stretch}
-  .quer.an .card{width:420px;flex:none}
-  .quer.an .qbalken{display:block;width:min(1072px,90%);height:4px;margin:30px auto 0;border-radius:4px;background:var(--line);overflow:hidden}
-  .qbalken i{display:block;height:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--teal),var(--violet),var(--coral))}
-
-  /* Prüfsiegel auf WächterScan */
-  .siegel{position:absolute;right:16px;top:16px;width:84px;height:84px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;hyphens:manual;font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:1.35;color:#087A6E;border:2px solid currentColor;box-shadow:inset 0 0 0 3px var(--surface),inset 0 0 0 4px currentColor;rotate:-12deg;padding:10px}
-  .card.ws p,.card.ws .kicker{margin-right:92px}
-
-  /* zweites Laufband gegenläufig */
-  .motion-on .mq-track{animation:none}
-  .mq.mq2{margin-top:-30px;background:var(--panel);box-shadow:none}
-
-  /* Kontakt: Funken und Puls */
-  .contact{overflow:hidden}
-  .funken{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-  .contact .wrap{position:relative}
-  .fx-an .contact .big{position:relative}
-  .fx-an .contact .big .btn::after{content:"";position:absolute;inset:0;border-radius:inherit;animation:puls 2.4s ease-out infinite}
-  @keyframes puls{0%{box-shadow:0 0 0 0 rgba(14,163,148,.55)}75%,100%{box-shadow:0 0 0 22px rgba(14,163,148,0)}}
-  .lw{display:inline-block}
-</style>
-<script id="v5-js">
-(() => {
-  document.getElementById('fxBtn').addEventListener('click', () => {
-    try { localStorage.setItem('mt_fx', window.MT_RUHIG ? 'an' : 'aus'); } catch (e) {}
-    const u = new URL(location.href); u.searchParams.delete('ruhig'); u.searchParams.delete('effekte');
-    if (u.href === location.href) location.reload(); else location.replace(u.href);
-  });
-  const fxb = document.getElementById('fxBtn');
-  fxb.setAttribute('aria-pressed', String(!window.MT_RUHIG));
-  fxb.title = window.MT_RUHIG ? 'Effekte einschalten / turn effects on' : 'Effekte ausschalten / turn effects off';
-  if (!document.documentElement.classList.contains('motion-on')) return;
-  gsap.registerPlugin(ScrollTrigger);
-  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
-
-  /* 1) Zahlen-Bühne */
-  const sec = $('.numbers'), zwrap = sec && sec.querySelector('.wrap');
-  if (zwrap) {
-    const box = document.createElement('div'); box.className = 'zb'; sec.append(box); box.append(zwrap); sec.classList.add('buehne');
-    const nums = [...sec.querySelectorAll('[data-count]')];
-    let lief = false;
-    const zaehle = () => nums.forEach(el => { const o = { v: 0 }; gsap.to(o, { v: +el.dataset.count, duration: 1.4, ease: 'power2.out', onUpdate: () => { el.textContent = Math.round(o.v); } }); });
-    const tl = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: sec, start: 'top top', end: () => '+=' + Math.round(innerHeight * 1.35), pin: true, scrub: 0.5, refreshPriority: 20, invalidateOnRefresh: true,
-      onUpdate: st => { if (st.progress > 0.45 && !lief) { lief = true; zaehle(); } else if (st.progress < 0.15) lief = false; } } });
-    tl.to(sec.querySelector('.zv'), { scale: 1.7, opacity: 0, duration: 0.45 }, 0.05)
-      .fromTo(box, { clipPath: 'circle(0% at 50% 50%)' }, { clipPath: 'circle(125% at 50% 50%)', duration: 0.65 }, 0.1)
-      .from(sec.querySelectorAll('.stat'), { y: 90, rotate: i => (i % 2 ? 7 : -7), opacity: 0, stagger: 0.07, duration: 0.25, ease: 'power2.out' }, 0.45)
-      .to({}, { duration: 0.35 });
-  }
-
-  /* 2) Werkzeuge seitwärts */
-  const quer = $('.quer');
-  if (quer) {
-    gsap.matchMedia().add('(min-width: 1024px) and (min-height: 760px)', () => {
-      quer.classList.add('an');
-      const cards = quer.querySelector('.cards');
-      const weite = () => Math.max(0, cards.scrollWidth - cards.parentElement.clientWidth);
-      const neig = gsap.quickTo(cards.querySelectorAll('.card'), 'skewX', { duration: 0.4, ease: 'power3' });
-      let t;
-      const tl = gsap.timeline({ scrollTrigger: { trigger: quer, start: 'top top', end: () => '+=' + (weite() + 300), pin: true, scrub: 0.8, refreshPriority: 10, invalidateOnRefresh: true,
-        onUpdate: st => { neig(gsap.utils.clamp(-6, 6, st.getVelocity() / -320)); clearTimeout(t); t = setTimeout(() => neig(0), 140); } } });
-      tl.to(cards, { x: () => -weite(), ease: 'none' }, 0).to(quer.querySelector('.qbalken i'), { scaleX: 1, ease: 'none' }, 0);
-      return () => { quer.classList.remove('an'); gsap.set(cards, { clearProps: 'transform' }); };
-    });
-  }
-
-  /* 3) Prüfsiegel stempelt, Stoßwelle */
-  const siegel = $('.siegel');
-  if (siegel) {
-    gsap.timeline({ scrollTrigger: { trigger: '.card.ws', start: 'top 65%', toggleActions: 'play none none reset' } })
-      .from(siegel, { scale: 3, rotate: 40, opacity: 0, duration: 0.55, ease: 'power4.in', delay: 0.35 })
-      .fromTo(siegel, { outline: '0px solid rgba(14,163,148,.7)', outlineOffset: '0px' }, { outline: '3px solid rgba(14,163,148,0)', outlineOffset: '26px', duration: 0.7, ease: 'power2.out' })
-      .fromTo('.card.ws h3', { x: -5 }, { x: 0, duration: 0.45, ease: 'elastic.out(1,.3)' }, '<');
-  }
-
-  /* 4) Hunter/Farmer-Riesenschrift */
-  $$('.kin span').forEach((z, i) => gsap.fromTo(z, { xPercent: i ? -38 : 0 }, { xPercent: i ? 0 : -38, ease: 'none', scrollTrigger: { trigger: z.closest('section'), start: 'top bottom', end: 'bottom top', scrub: 0.6 } }));
-
-  /* 5) zwei Laufbänder, die auf das Scrolltempo reagieren */
-  const mq = $('.mq');
-  if (mq) {
-    const zwei = mq.cloneNode(true); zwei.classList.add('mq2'); zwei.removeAttribute('style'); mq.after(zwei);
-    const laeufe = [gsap.to(mq.firstElementChild, { xPercent: -50, duration: 40, ease: 'none', repeat: -1 }),
-      gsap.fromTo(zwei.firstElementChild, { xPercent: -50 }, { xPercent: 0, duration: 48, ease: 'none', repeat: -1 })];
-    laeufe.forEach(l => l.totalTime(l.duration() * 50));
-    ScrollTrigger.create({ onUpdate: st => { const f = (1 + Math.min(Math.abs(st.getVelocity()) / 260, 7)) * st.direction; laeufe.forEach(l => gsap.timeline().to(l, { timeScale: f, duration: 0.2, overwrite: true }).to(l, { timeScale: st.direction, duration: 1.2 })); } });
-    [mq, zwei].forEach((m, i) => { m.addEventListener('mouseenter', () => laeufe[i].pause()); m.addEventListener('mouseleave', () => laeufe[i].resume()); });
-  }
-
-  /* 6) Merksätze leuchten Wort für Wort auf */
-  $$('.chain-note, .honest').forEach(p => {
-    const walk = n => [...n.childNodes].forEach(c => {
-      if (c.nodeType === 3) {
-        const f = document.createDocumentFragment();
-        c.textContent.split(/(\s+)/).forEach(w => { if (!w.trim()) { f.append(w); return; } const x = document.createElement('span'); x.className = 'lw'; x.textContent = w; f.append(x); });
-        c.replaceWith(f);
-      } else if (c.nodeType === 1) walk(c);
-    });
-    walk(p);
-    gsap.fromTo(p.querySelectorAll('.lw'), { opacity: 0.16 }, { opacity: 1, stagger: 0.1, ease: 'none', scrollTrigger: { trigger: p, start: 'top 90%', end: 'bottom 68%', scrub: true } });
-  });
-
-  /* 7) Funken im Kontaktbereich (dezent) */
-  const cv = $('.funken');
-  if (cv) {
-    const c = cv.getContext('2d'); let W = 0, H = 0, P = [], raf = 0;
-    const farben = ['14,163,148', '255,122,87', '123,107,240'];
-    const neu = start => ({ x: Math.random() * W, y: start ? Math.random() * H : H + 8, r: 1 + Math.random() * 2.4, v: 0.35 + Math.random() * 0.9, ph: Math.random() * 6.28, f: farben[(Math.random() * 3) | 0] });
-    const mass = () => { const r = cv.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2); W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; c.setTransform(d, 0, 0, d, 0, 0); P = Array.from({ length: W < 700 ? 28 : 60 }, () => neu(true)); };
-    const bild = () => { c.clearRect(0, 0, W, H); P.forEach((p, i) => { p.y -= p.v; p.x += Math.sin(p.ph += 0.025) * 0.4; if (p.y < -8) P[i] = neu(false); c.fillStyle = 'rgba(' + p.f + ',' + Math.max(0, Math.min(0.75, p.y / H)) + ')'; c.beginPath(); c.arc(p.x, p.y, p.r, 0, 6.283); c.fill(); }); raf = requestAnimationFrame(bild); };
-    new IntersectionObserver(e => { cancelAnimationFrame(raf); if (e[0].isIntersecting) { mass(); bild(); } }).observe(cv);
-  }
-
-  /* 8) Schlagworte ploppen auf */
-  gsap.from('.portrait .sat', { scale: 0, opacity: 0, duration: 0.8, ease: 'back.out(2.2)', stagger: 0.18, delay: 0.9, clearProps: 'transform,opacity' });
-
-  const neuMessen = () => { ScrollTrigger.sort(); ScrollTrigger.refresh(); };
-  document.fonts.ready.then(() => setTimeout(neuMessen, 60));
-  addEventListener('load', () => setTimeout(neuMessen, 120));
-  addEventListener('mt:lang', () => setTimeout(neuMessen, 80));
-})();
-</script>
+</body>
 </html>
